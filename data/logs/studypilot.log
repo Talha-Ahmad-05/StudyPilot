@@ -1,0 +1,294 @@
+2026-12-22 09:55:03,064 [INFO] studypilot.database: Applied schema migration v1 on s.db
+2026-12-22 09:55:03,066 [INFO] studypilot.database: Applied schema migration v2 on s.db
+2026-12-22 09:55:03,066 [INFO] studypilot.database: Applied schema migration v3 on s.db
+2026-12-22 09:55:04,312 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 09:55:05,304 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 09:55:31,593 [INFO] studypilot.database: Applied schema migration v1 on s.db
+2026-12-22 09:55:31,596 [INFO] studypilot.database: Applied schema migration v2 on s.db
+2026-12-22 09:55:31,598 [INFO] studypilot.database: Applied schema migration v3 on s.db
+2026-12-22 09:55:32,954 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 09:55:33,710 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 09:58:52,419 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 09:58:52,421 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 09:58:52,422 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 09:58:52,493 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 09:58:52,494 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 09:58:52,495 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 09:58:52,591 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 09:58:52,592 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 09:58:52,593 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 09:58:52,676 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 09:58:52,677 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 09:58:52,679 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 09:59:22,006 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 09:59:22,009 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 09:59:22,012 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 09:59:22,317 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 09:59:22,318 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 09:59:22,319 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 09:59:22,931 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 09:59:23,226 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 09:59:23,861 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 09:59:35,800 [INFO] studypilot.database: Applied schema migration v1 on s.db
+2026-12-22 09:59:35,801 [INFO] studypilot.database: Applied schema migration v2 on s.db
+2026-12-22 09:59:35,801 [INFO] studypilot.database: Applied schema migration v3 on s.db
+2026-12-22 09:59:37,258 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 09:59:38,415 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 10:05:23,565 [INFO] studypilot.database: Applied schema migration v1 on s.db
+2026-12-22 10:05:23,566 [INFO] studypilot.database: Applied schema migration v2 on s.db
+2026-12-22 10:05:23,566 [INFO] studypilot.database: Applied schema migration v3 on s.db
+2026-12-22 10:05:24,676 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 10:05:25,757 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 10:08:22,852 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 10:08:22,854 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 10:08:22,855 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 10:08:22,925 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 10:08:22,926 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 10:08:22,927 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 10:08:23,021 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 10:08:23,022 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 10:08:23,023 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 10:08:23,117 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 10:08:23,118 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 10:08:23,119 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 10:09:00,421 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 10:09:00,422 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 10:09:00,424 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 10:09:00,669 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 10:09:00,670 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 10:09:00,672 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 10:10:04,750 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 10:10:05,638 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 10:10:06,259 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 12:17:20,195 [INFO] studypilot.auth: Reset password with recovery code for 'talhaahmad05'
+2026-12-22 12:18:05,859 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 12:18:40,150 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 12:19:19,606 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 12:33:03,111 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 12:45:02,782 [INFO] studypilot.database: Applied schema migration v1 on prof.db
+2026-12-22 12:45:02,783 [INFO] studypilot.database: Applied schema migration v2 on prof.db
+2026-12-22 12:45:02,784 [INFO] studypilot.database: Applied schema migration v3 on prof.db
+2026-12-22 12:45:05,239 [INFO] studypilot.auth: Registered local user 'prof_u'
+2026-12-22 12:45:05,670 [INFO] studypilot.auth: User 'prof_u' signed in
+2026-12-22 12:46:40,742 [INFO] studypilot.database: Applied schema migration v1 on prof2.db
+2026-12-22 12:46:40,743 [INFO] studypilot.database: Applied schema migration v2 on prof2.db
+2026-12-22 12:46:40,744 [INFO] studypilot.database: Applied schema migration v3 on prof2.db
+2026-12-22 12:46:42,925 [INFO] studypilot.auth: Registered local user 'prof_u'
+2026-12-22 12:46:43,355 [INFO] studypilot.auth: User 'prof_u' signed in
+2026-12-22 12:51:23,799 [INFO] studypilot.database: Applied schema migration v1 on p.db
+2026-12-22 12:51:23,804 [INFO] studypilot.database: Applied schema migration v2 on p.db
+2026-12-22 12:51:23,813 [INFO] studypilot.database: Applied schema migration v3 on p.db
+2026-12-22 12:51:28,522 [INFO] studypilot.auth: Registered local user 'prof_u'
+2026-12-22 12:51:29,559 [INFO] studypilot.auth: User 'prof_u' signed in
+2026-12-22 12:52:39,710 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 12:52:39,711 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 12:52:39,713 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 12:52:39,801 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 12:52:39,802 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 12:52:39,803 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 12:52:39,906 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 12:52:39,907 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 12:52:39,908 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 12:52:40,001 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 12:52:40,002 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 12:52:40,003 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 12:54:03,185 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 12:54:03,187 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 12:54:03,188 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 12:54:03,544 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 12:54:03,545 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 12:54:03,546 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 12:54:04,641 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 12:54:05,334 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 12:54:06,176 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 13:12:11,078 [INFO] studypilot.database: Applied schema migration v1 on purge_course.db
+2026-12-22 13:12:11,079 [INFO] studypilot.database: Applied schema migration v2 on purge_course.db
+2026-12-22 13:12:11,080 [INFO] studypilot.database: Applied schema migration v3 on purge_course.db
+2026-12-22 13:12:12,687 [INFO] studypilot.auth: Registered local user 'keep_bob_88'
+2026-12-22 13:12:14,677 [INFO] studypilot.database: Applied schema migration v1 on purge_user.db
+2026-12-22 13:12:14,680 [INFO] studypilot.database: Applied schema migration v2 on purge_user.db
+2026-12-22 13:12:14,684 [INFO] studypilot.database: Applied schema migration v3 on purge_user.db
+2026-12-22 13:12:19,194 [INFO] studypilot.auth: Registered local user 'keep_bob_88'
+2026-12-22 13:12:21,770 [INFO] studypilot.database: Applied schema migration v1 on auth.db
+2026-12-22 13:12:21,771 [INFO] studypilot.database: Applied schema migration v2 on auth.db
+2026-12-22 13:12:21,773 [INFO] studypilot.database: Applied schema migration v3 on auth.db
+2026-12-22 13:12:22,936 [INFO] studypilot.auth: Registered local user 'alice_01'
+2026-12-22 13:12:23,998 [INFO] studypilot.auth: Registered local user 'bob_02'
+2026-12-22 13:12:24,820 [INFO] studypilot.auth: User 'alice_01' signed in
+2026-12-22 13:12:24,885 [INFO] studypilot.database: Applied schema migration v1 on lock.db
+2026-12-22 13:12:24,887 [INFO] studypilot.database: Applied schema migration v2 on lock.db
+2026-12-22 13:12:24,890 [INFO] studypilot.database: Applied schema migration v3 on lock.db
+2026-12-22 13:12:26,623 [INFO] studypilot.auth: Registered local user 'talha_55'
+2026-12-22 13:12:30,247 [WARNING] studypilot.auth: Locked login for user 'talha_55' for 60s
+2026-12-22 13:12:30,312 [INFO] studypilot.database: Applied schema migration v1 on recovery.db
+2026-12-22 13:12:30,313 [INFO] studypilot.database: Applied schema migration v2 on recovery.db
+2026-12-22 13:12:30,314 [INFO] studypilot.database: Applied schema migration v3 on recovery.db
+2026-12-22 13:12:31,864 [INFO] studypilot.auth: Registered local user 'rec_user'
+2026-12-22 13:12:34,740 [INFO] studypilot.auth: Reset password with recovery code for 'rec_user'
+2026-12-22 13:12:36,091 [INFO] studypilot.auth: User 'rec_user' signed in
+2026-12-22 13:12:39,851 [INFO] studypilot.auth: Changed password for user_id=1
+2026-12-22 13:12:40,610 [INFO] studypilot.auth: User 'rec_user' signed in
+2026-12-22 13:12:41,772 [INFO] studypilot.auth: Registered local user 'lock_reset'
+2026-12-22 13:12:44,447 [WARNING] studypilot.auth: Locked login for user 'lock_reset' for 60s
+2026-12-22 13:12:45,107 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 13:12:45,285 [INFO] studypilot.database: Applied schema migration v3 on v2_upgrade.db
+2026-12-22 13:12:45,357 [INFO] studypilot.database: Applied schema migration v1 on delete_acc.db
+2026-12-22 13:12:45,358 [INFO] studypilot.database: Applied schema migration v2 on delete_acc.db
+2026-12-22 13:12:45,359 [INFO] studypilot.database: Applied schema migration v3 on delete_acc.db
+2026-12-22 13:12:48,629 [INFO] studypilot.auth: Registered local user 'bob_keep'
+2026-12-22 13:12:49,427 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 13:12:52,805 [INFO] studypilot.database: Applied schema migration v1 on curr.db
+2026-12-22 13:12:52,807 [INFO] studypilot.database: Applied schema migration v2 on curr.db
+2026-12-22 13:12:52,810 [INFO] studypilot.database: Applied schema migration v3 on curr.db
+2026-12-22 13:12:54,576 [INFO] studypilot.auth: Registered local user 'student_1'
+2026-12-22 13:12:55,426 [WARNING] studypilot.curriculum: Skipping malformed template broken.json: Malformed template 'broken.json': Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-12-22 13:12:55,494 [INFO] studypilot.database: Applied schema migration v1 on cascade.db
+2026-12-22 13:12:55,496 [INFO] studypilot.database: Applied schema migration v2 on cascade.db
+2026-12-22 13:12:55,499 [INFO] studypilot.database: Applied schema migration v3 on cascade.db
+2026-12-22 13:12:57,038 [INFO] studypilot.database: Applied schema migration v1 on purge_course.db
+2026-12-22 13:12:57,041 [INFO] studypilot.database: Applied schema migration v2 on purge_course.db
+2026-12-22 13:12:57,043 [INFO] studypilot.database: Applied schema migration v3 on purge_course.db
+2026-12-22 13:12:57,482 [INFO] studypilot.auth: Registered local user 'student_2'
+2026-12-22 13:13:00,559 [INFO] studypilot.auth: Registered local user 'keep_bob_88'
+2026-12-22 13:13:02,999 [INFO] studypilot.database: Applied schema migration v1 on purge_user.db
+2026-12-22 13:13:03,003 [INFO] studypilot.database: Applied schema migration v2 on purge_user.db
+2026-12-22 13:13:03,008 [INFO] studypilot.database: Applied schema migration v3 on purge_user.db
+2026-12-22 13:13:06,631 [INFO] studypilot.auth: Registered local user 'keep_bob_88'
+2026-12-22 13:13:38,248 [INFO] studypilot.database: Applied schema migration v1 on purge_course.db
+2026-12-22 13:13:38,250 [INFO] studypilot.database: Applied schema migration v2 on purge_course.db
+2026-12-22 13:13:38,251 [INFO] studypilot.database: Applied schema migration v3 on purge_course.db
+2026-12-22 13:13:41,295 [INFO] studypilot.auth: Registered local user 'keep_bob_88'
+2026-12-22 13:13:43,713 [INFO] studypilot.database: Applied schema migration v1 on purge_user.db
+2026-12-22 13:13:43,716 [INFO] studypilot.database: Applied schema migration v2 on purge_user.db
+2026-12-22 13:13:43,718 [INFO] studypilot.database: Applied schema migration v3 on purge_user.db
+2026-12-22 13:13:47,097 [INFO] studypilot.auth: Registered local user 'keep_bob_88'
+2026-12-22 14:08:25,151 [INFO] studypilot.database: Applied schema migration v1 on hunt.db
+2026-12-22 14:08:25,152 [INFO] studypilot.database: Applied schema migration v2 on hunt.db
+2026-12-22 14:08:25,153 [INFO] studypilot.database: Applied schema migration v3 on hunt.db
+2026-12-22 14:08:28,087 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 14:08:28,653 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 14:09:10,774 [INFO] studypilot.database: Applied schema migration v1 on hunt.db
+2026-12-22 14:09:10,775 [INFO] studypilot.database: Applied schema migration v2 on hunt.db
+2026-12-22 14:09:10,776 [INFO] studypilot.database: Applied schema migration v3 on hunt.db
+2026-12-22 14:09:13,699 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 14:09:14,225 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 14:11:35,872 [INFO] studypilot.database: Applied schema migration v1 on hunt.db
+2026-12-22 14:11:35,873 [INFO] studypilot.database: Applied schema migration v2 on hunt.db
+2026-12-22 14:11:35,875 [INFO] studypilot.database: Applied schema migration v3 on hunt.db
+2026-12-22 14:11:38,717 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 14:11:39,270 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 14:13:04,319 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 14:13:04,319 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 14:13:04,320 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 14:13:04,375 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 14:13:04,375 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 14:13:04,376 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 14:13:04,453 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 14:13:04,453 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 14:13:04,454 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 14:13:04,524 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 14:13:04,525 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 14:13:04,525 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 14:13:12,241 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 14:13:12,242 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 14:13:12,243 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 14:13:12,428 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 14:13:12,428 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 14:13:12,429 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 14:13:12,824 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 14:13:13,022 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 14:13:13,340 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 14:34:17,926 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 14:45:57,501 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 14:52:49,633 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 14:54:41,787 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 14:56:43,365 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 14:59:27,069 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 17:18:10,437 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 17:18:10,439 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 17:18:10,440 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 17:18:10,499 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 17:18:10,500 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 17:18:10,501 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 17:18:10,576 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 17:18:10,577 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 17:18:10,578 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 17:18:10,646 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 17:18:10,647 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 17:18:10,649 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 17:18:18,380 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 17:18:18,381 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 17:18:18,381 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 17:18:18,569 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 17:18:18,569 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 17:18:18,570 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 17:18:19,018 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 17:18:19,220 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 17:18:19,550 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 17:25:24,302 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 17:25:24,302 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 17:25:24,303 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 17:25:24,362 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 17:25:24,363 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 17:25:24,364 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 17:25:24,440 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 17:25:24,441 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 17:25:24,442 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 17:25:24,517 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 17:25:24,517 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 17:25:24,518 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 17:25:32,275 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 17:25:32,275 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 17:25:32,276 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 17:25:32,445 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 17:25:32,446 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 17:25:32,446 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 17:25:32,921 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 17:25:33,108 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 17:25:33,400 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 17:27:05,300 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-22 17:32:20,208 [INFO] studypilot.database: Applied schema migration v1 on diag.db
+2026-12-22 17:32:20,209 [INFO] studypilot.database: Applied schema migration v2 on diag.db
+2026-12-22 17:32:20,210 [INFO] studypilot.database: Applied schema migration v3 on diag.db
+2026-12-22 17:32:23,455 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 17:32:24,030 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 17:33:54,980 [INFO] studypilot.database: Applied schema migration v1 on diag.db
+2026-12-22 17:33:54,981 [INFO] studypilot.database: Applied schema migration v2 on diag.db
+2026-12-22 17:33:54,981 [INFO] studypilot.database: Applied schema migration v3 on diag.db
+2026-12-22 17:33:59,165 [INFO] studypilot.auth: Registered local user 'demo'
+2026-12-22 17:33:59,757 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-22 17:37:53,029 [INFO] studypilot.database: Applied schema migration v1 on test.db
+2026-12-22 17:37:53,029 [INFO] studypilot.database: Applied schema migration v2 on test.db
+2026-12-22 17:37:53,030 [INFO] studypilot.database: Applied schema migration v3 on test.db
+2026-12-22 17:37:53,088 [INFO] studypilot.database: Applied schema migration v1 on counts.db
+2026-12-22 17:37:53,088 [INFO] studypilot.database: Applied schema migration v2 on counts.db
+2026-12-22 17:37:53,089 [INFO] studypilot.database: Applied schema migration v3 on counts.db
+2026-12-22 17:37:53,167 [INFO] studypilot.database: Applied schema migration v1 on immutable.db
+2026-12-22 17:37:53,167 [INFO] studypilot.database: Applied schema migration v2 on immutable.db
+2026-12-22 17:37:53,168 [INFO] studypilot.database: Applied schema migration v3 on immutable.db
+2026-12-22 17:37:53,244 [INFO] studypilot.database: Applied schema migration v1 on constraints.db
+2026-12-22 17:37:53,245 [INFO] studypilot.database: Applied schema migration v2 on constraints.db
+2026-12-22 17:37:53,245 [INFO] studypilot.database: Applied schema migration v3 on constraints.db
+2026-12-22 17:38:00,667 [INFO] studypilot.database: Applied schema migration v1 on selftest_check.db
+2026-12-22 17:38:00,667 [INFO] studypilot.database: Applied schema migration v2 on selftest_check.db
+2026-12-22 17:38:00,668 [INFO] studypilot.database: Applied schema migration v3 on selftest_check.db
+2026-12-22 17:38:00,870 [INFO] studypilot.database: Applied schema migration v1 on selftest_services.db
+2026-12-22 17:38:00,870 [INFO] studypilot.database: Applied schema migration v2 on selftest_services.db
+2026-12-22 17:38:00,871 [INFO] studypilot.database: Applied schema migration v3 on selftest_services.db
+2026-12-22 17:38:01,295 [INFO] studypilot.auth: Registered local user 'selftest_user'
+2026-12-22 17:38:01,518 [INFO] studypilot.auth: User 'selftest_user' signed in
+2026-12-22 17:38:01,852 [INFO] studypilot.selftest: Selftest passed
+2026-12-22 17:43:11,077 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-23 14:09:46,067 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-23 14:10:55,656 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-23 14:14:53,968 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-23 14:20:37,865 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-23 14:21:39,115 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-23 14:43:10,399 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-23 14:55:05,062 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-24 10:39:18,037 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-24 11:05:21,797 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-24 12:45:23,585 [INFO] studypilot.auth: User 'demo' signed in
+2026-12-24 13:25:32,696 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-24 14:05:51,815 [INFO] studypilot.auth: User 'talhaahmad05' signed in
+2026-12-24 18:17:06,861 [INFO] studypilot.auth: User 'talhaahmad05' signed in

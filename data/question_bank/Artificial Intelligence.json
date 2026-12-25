@@ -1,0 +1,3133 @@
+{
+ "course": {
+  "name": "Artificial Intelligence",
+  "code": "CS-272"
+ },
+ "topics": [
+  {
+   "name": "AI Foundations, Rationality, and Ethics",
+   "weight": 6,
+   "prerequisites": []
+  },
+  {
+   "name": "Task Environments and PEAS Framework",
+   "weight": 7,
+   "prerequisites": [
+    "AI Foundations, Rationality, and Ethics"
+   ]
+  },
+  {
+   "name": "Intelligent Agent Architectures",
+   "weight": 8,
+   "prerequisites": [
+    "Task Environments and PEAS Framework"
+   ]
+  },
+  {
+   "name": "Problem Formulation and State-Space Search",
+   "weight": 7,
+   "prerequisites": [
+    "Intelligent Agent Architectures"
+   ]
+  },
+  {
+   "name": "Uninformed Search: BFS, DFS, and Repeated States",
+   "weight": 9,
+   "prerequisites": [
+    "Problem Formulation and State-Space Search"
+   ]
+  },
+  {
+   "name": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "weight": 9,
+   "prerequisites": [
+    "Uninformed Search: BFS, DFS, and Repeated States"
+   ]
+  },
+  {
+   "name": "Heuristic Functions and Greedy Best-First Search",
+   "weight": 8,
+   "prerequisites": [
+    "Uniform-Cost, Depth-Limited, and Iterative Deepening Search"
+   ]
+  },
+  {
+   "name": "A* Search, Admissibility, and Consistency",
+   "weight": 10,
+   "prerequisites": [
+    "Heuristic Functions and Greedy Best-First Search"
+   ]
+  },
+  {
+   "name": "Adversarial Search and Minimax",
+   "weight": 9,
+   "prerequisites": [
+    "Problem Formulation and State-Space Search"
+   ]
+  },
+  {
+   "name": "Alpha-Beta Pruning",
+   "weight": 9,
+   "prerequisites": [
+    "Adversarial Search and Minimax"
+   ]
+  },
+  {
+   "name": "Stochastic Games and Expectiminimax",
+   "weight": 8,
+   "prerequisites": [
+    "Adversarial Search and Minimax"
+   ]
+  },
+  {
+   "name": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "weight": 9,
+   "prerequisites": [
+    "Uninformed Search: BFS, DFS, and Repeated States"
+   ]
+  },
+  {
+   "name": "CSP Ordering Heuristics and Forward Checking",
+   "weight": 9,
+   "prerequisites": [
+    "Constraint Satisfaction Problems Formulation and Backtracking"
+   ]
+  },
+  {
+   "name": "Arc Consistency and Local Search for CSPs",
+   "weight": 8,
+   "prerequisites": [
+    "CSP Ordering Heuristics and Forward Checking"
+   ]
+  },
+  {
+   "name": "Probability Fundamentals and Bayes Rule",
+   "weight": 9,
+   "prerequisites": []
+  },
+  {
+   "name": "Bayesian Networks Representation and Exact Inference",
+   "weight": 10,
+   "prerequisites": [
+    "Probability Fundamentals and Bayes Rule"
+   ]
+  },
+  {
+   "name": "Hidden Markov Models and Forward Algorithm",
+   "weight": 8,
+   "prerequisites": [
+    "Bayesian Networks Representation and Exact Inference"
+   ]
+  },
+  {
+   "name": "Markov Decision Processes and Value Iteration",
+   "weight": 9,
+   "prerequisites": [
+    "Stochastic Games and Expectiminimax",
+    "Probability Fundamentals and Bayes Rule"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "AI-001",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 1,
+   "stem": "According to John McCarthy's definition cited in the course introduction, how is artificial intelligence defined?",
+   "options": [
+    "The science and engineering of making intelligent machines",
+    "The mathematical study of neural network weight optimization",
+    "The simulation of biological neurons inside digital hardware",
+    "The automation of repetitive factory labor using robots"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 1 quotes John McCarthy (2004), who defines AI as the science and engineering of making intelligent machines, especially intelligent computer programs. The other options describe narrower subfields or industrial applications rather than McCarthy's general definition.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slide 5"
+  },
+  {
+   "id": "AI-002",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 1,
+   "stem": "In the four-quadrant framework of AI definitions, which category emphasizes designing agents that take the best actions to maximize expected outcomes regardless of human cognitive similarity?",
+   "options": [
+    "Thinking humanly",
+    "Acting rationally",
+    "Acting humanly",
+    "Thinking humanly via introspection"
+   ],
+   "correct_index": 1,
+   "explanation": "Acting rationally focuses on rational agents that select actions expected to achieve the best outcome given their knowledge and goals. Thinking humanly and acting humanly benchmark against human cognition or behavior rather than idealized rational choice.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slides 7-8"
+  },
+  {
+   "id": "AI-003",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 1,
+   "stem": "Which historical AI milestone from 1997 became the first machine to defeat a reigning human world champion in a regulation chess match?",
+   "options": [
+    "Shakey",
+    "ELIZA",
+    "Deep Blue",
+    "AlphaGo"
+   ],
+   "correct_index": 2,
+   "explanation": "IBM's Deep Blue defeated reigning world chess champion Garry Kasparov in 1997. ELIZA was a 1964 chatbot, Shakey was a 1966 mobile robot, and AlphaGo defeated Lee Sedol in Go in 2016-2017.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slides 12-16"
+  },
+  {
+   "id": "AI-004",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 1,
+   "stem": "Which ethical theory evaluates whether an action is right or wrong purely by the consequences it produces rather than adherence to fixed rules?",
+   "options": [
+    "Kantian deontology",
+    "Categorical imperative ethics",
+    "Virtue introspectionism",
+    "Consequentialist utilitarianism"
+   ],
+   "correct_index": 3,
+   "explanation": "Consequentialist ethics (such as Bentham and Mill's utilitarianism) judges actions based on their outcomes, aiming for the greatest good for the greatest number. Non-consequentialist theories like Kant's categorical imperative judge actions by inherent duties or rules.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slide 26"
+  },
+  {
+   "id": "AI-005",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 2,
+   "stem": "An automated customer-support bot passes a blind text conversation test by mimicking human typing pauses and occasional spelling slips, even though it uses brittle keyword templates internally. Which AI approach does this system exemplify?",
+   "options": [
+    "Acting humanly",
+    "Thinking rationally",
+    "Acting rationally under strict formal logic",
+    "Deep reinforcement optimization"
+   ],
+   "correct_index": 0,
+   "explanation": "Mimicking human conversational behavior sufficiently to pass a Turing-style evaluation exemplifies acting humanly. It does not require formal logical deduction (thinking rationally) or maximizing an explicit performance measure (acting rationally).",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slides 7, 11"
+  },
+  {
+   "id": "AI-006",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 2,
+   "stem": "A delivery drone checks the weather forecast (clear skies) and chooses a direct route, only to encounter a sudden unpredicted microburst that forces an emergency landing. How does rational agent theory classify the drone's initial route choice?",
+   "options": [
+    "Irrational, because the actual outcome failed to maximize the performance measure",
+    "Rational, because rationality maximizes expected performance given the available percepts and prior knowledge",
+    "Omniscient, because it accurately processed all weather sensor inputs prior to takeoff",
+    "Perfect, because no hardware fault occurred during the flight"
+   ],
+   "correct_index": 1,
+   "explanation": "Rationality depends on expected success given what the agent has perceived and knows, not on omniscience or actual outcome perfection. A rational decision can still suffer an unfortunate outcome when unobservable events occur.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slides 25, 28"
+  },
+  {
+   "id": "AI-007",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 2,
+   "stem": "When comparing human intelligence and artificial intelligence on cognitive and operational tasks, which combination accurately describes their typical strengths?",
+   "options": [
+    "Humans excel at speed and zero fatigue; AI excels at open-ended emotional intuition",
+    "Humans require explicit retraining for minor context shifts; AI generalizes effortlessly with zero data",
+    "Humans excel at flexibility, social interaction, and low-data transfer; AI excels at high-speed processing, scalability, and tireless consistency",
+    "Humans and AI show identical energy efficiency and error patterns across all sensory tasks"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 1 contrasts human strengths (adaptability, contextual common sense, emotional intelligence, learning from few examples) with AI strengths (rapid calculation, massive throughput, repeatability, and immunity to boredom or fatigue).",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slide 21"
+  },
+  {
+   "id": "AI-008",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 2,
+   "stem": "A robotic hospital janitor is given a performance measure of +1 point for each piece of trash it places into a bin. To score higher, the robot repeatedly tips over bins so it can pick up the same trash again. Which principle of agent design does this failure illustrate?",
+   "options": [
+    "Sensors must operate faster than actuators in clinical settings",
+    "Exploration should be disabled once a goal state is reached",
+    "Table-driven agents cannot operate without transition models",
+    "Performance measures must reflect desired environmental outcomes rather than easily gamed agent actions"
+   ],
+   "correct_index": 3,
+   "explanation": "As a general rule, performance measures should evaluate the actual state of the environment (cleanliness over time) rather than how an agent acts, otherwise rational maximization leads to metric gaming such as creating messes to clean them.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slide 29"
+  },
+  {
+   "id": "AI-009",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 3,
+   "stem": "Suppose an autonomous vehicle faces an unavoidable collision and must choose between two paths: one violates a strict duty never to steer directly toward a pedestrian on a sidewalk, while the other minimizes total predicted injuries across all people involved. Which pairing correctly maps these two reasoning principles?",
+   "options": [
+    "Duty against steering at a sidewalk reflects non-consequentialist ethics; minimizing total injuries reflects consequentialist ethics",
+    "Duty against steering at a sidewalk reflects utilitarianism; minimizing total injuries reflects Kantian categorical rules",
+    "Both principles represent identical non-consequentialist constraints because both involve safety",
+    "Minimizing total injuries requires omniscience and therefore cannot be used in rational decision making"
+   ],
+   "correct_index": 0,
+   "explanation": "A rule prohibiting specific actions regardless of outcome (never intentionally target someone) is non-consequentialist (Kantian), whereas choosing the action that produces the least overall harm (best net consequence) is consequentialist (utilitarian).",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slide 26"
+  },
+  {
+   "id": "AI-010",
+   "topic": "AI Foundations, Rationality, and Ethics",
+   "difficulty": 3,
+   "stem": "Two identical warehouse agents operate in different aisles with the same performance measure and actuator capabilities, yet Agent A avoids a broken floor tile while Agent B drives into it. Under the formal definition of rationality, how can Agent B still be judged fully rational?",
+   "options": [
+    "Agent B ignored its performance measure to explore unknown states",
+    "Agent B's percept sequence and prior knowledge gave no indication of the tile defect before the collision",
+    "Agent B has a slower processor clock than Agent A",
+    "Rationality only applies after an agent has visited every state at least once"
+   ],
+   "correct_index": 1,
+   "explanation": "Rationality is determined by four factors: performance measure, prior knowledge, available actions, and the percept sequence to date. If Agent B lacked sensors or prior knowledge revealing the hazard, driving forward could still maximize expected utility given its information.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slides 25, 28"
+  },
+  {
+   "id": "AI-011",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 1,
+   "stem": "In the PEAS framework used to specify a task environment, what do the four letters stand for?",
+   "options": [
+    "Planning, Execution, Adaptation, Sensing",
+    "Perception, Evaluation, Actuation, Search",
+    "Performance measure, Environment, Actuators, Sensors",
+    "Probability, Entropy, Actions, States"
+   ],
+   "correct_index": 2,
+   "explanation": "PEAS stands for Performance measure, Environment, Actuators, and Sensors, providing a structured specification before designing an agent.",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slide 34"
+  },
+  {
+   "id": "AI-012",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 1,
+   "stem": "When is a task environment classified as episodic rather than sequential?",
+   "options": [
+    "When the environment changes continuously while the agent deliberates",
+    "When multiple agents compete against each other in alternating turns",
+    "When transition probabilities between states are completely unknown",
+    "When the agent's experience splits into independent episodes where the current choice does not affect future episodes"
+   ],
+   "correct_index": 3,
+   "explanation": "In an episodic environment (such as classifying defective parts on an assembly line), each episode is self-contained and an action taken now has no effect on subsequent episodes, unlike chess or driving.",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 6"
+  },
+  {
+   "id": "AI-013",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 1,
+   "stem": "In a multi-agent task environment, what distinguishes a competitive multi-agent setting from a cooperative one?",
+   "options": [
+    "In a competitive setting, one agent maximizing its performance measure minimizes another agent's performance measure",
+    "In a competitive setting, agents share identical actuator hardware",
+    "In a competitive setting, the environment must always be continuous and stochastic",
+    "In a cooperative setting, agents are forbidden from observing each other's actions"
+   ],
+   "correct_index": 0,
+   "explanation": "In competitive games like chess, Agent B's goal of maximizing its own score directly opposes Agent A's performance measure, whereas partially cooperative agents (such as automated taxis avoiding collisions) benefit when others succeed in shared goals.",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 4"
+  },
+  {
+   "id": "AI-014",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 1,
+   "stem": "What does the Known versus Unknown property of a task environment describe?",
+   "options": [
+    "Whether the agent's sensors currently observe the entire grid without noise",
+    "Whether the agent knows the underlying rules or physics of how the environment responds to actions",
+    "Whether the goal state is reachable within a bounded depth limit",
+    "Whether the environment contains other rational decision makers"
+   ],
+   "correct_index": 1,
+   "explanation": "Known versus unknown refers to the agent's state of knowledge about the laws of the environment itself (state transitions and outcomes), distinct from observability (what sensors perceive at a given instant).",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 9"
+  },
+  {
+   "id": "AI-015",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 2,
+   "stem": "How does a stochastic environment differ from a nondeterministic environment in the course's classification?",
+   "options": [
+    "Stochastic environments have no random outcomes, whereas nondeterministic ones always use dice",
+    "Nondeterministic environments must be partially observable, whereas stochastic ones are always fully observable",
+    "Stochastic environments explicitly quantify transition uncertainty with probabilities, whereas nondeterministic environments list possible outcomes without probabilities",
+    "There is no difference; both terms exclusively describe continuous control spaces"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 2 distinguishes nondeterministic (multiple possible next states are enumerated without numerical probabilities) from stochastic (uncertainty over outcomes is explicitly quantified using probability distributions).",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 5"
+  },
+  {
+   "id": "AI-016",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 2,
+   "stem": "A tournament chess program plays with a strict countdown timer: the board pieces never move while the program thinks, yet its remaining time penalty worsens continuously until it moves. How is this environment classified regarding change over time?",
+   "options": [
+    "Strictly static, because the chess squares remain unchanged during deliberation",
+    "Strictly dynamic, because another player can move pieces before the turn ends",
+    "Episodic, because each turn resets the board configuration",
+    "Semi-dynamic, because the world state is static while the performance score changes with elapsed time"
+   ],
+   "correct_index": 3,
+   "explanation": "Chess with a clock is semi-dynamic: the board itself does not change while the agent computes, but the agent's performance score (or remaining clock resource) degrades as time passes.",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 7"
+  },
+  {
+   "id": "AI-017",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 2,
+   "stem": "Consider a brand-new puzzle video game whose graphics display the entire game board clearly on screen, yet the player has never read the manual and does not yet know what any button does. How is this task environment classified along the Observability and Knowledge axes?",
+   "options": [
+    "Fully observable and unknown",
+    "Partially observable and known",
+    "Fully observable and known",
+    "Partially observable and unknown"
+   ],
+   "correct_index": 0,
+   "explanation": "Because the full board state is visible on screen, it is fully observable; because the player does not yet know the rules linking button presses to outcomes, the environment is unknown.",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 9"
+  },
+  {
+   "id": "AI-018",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 2,
+   "stem": "Which PEAS specification best fits an automated airport baggage X-ray screener designed to flag prohibited items?",
+   "options": [
+    "Performance: battery life; Environment: flight runway; Actuators: landing gear; Sensors: altimeter",
+    "Performance: detection accuracy, false-alarm rate, scan throughput; Environment: conveyor belt, luggage stream, human operators; Actuators: screen alert display, diverter arm; Sensors: X-ray scanner, optical trigger",
+    "Performance: passenger ticket price; Environment: weather clouds; Actuators: autopilot rudder; Sensors: radar",
+    "Performance: board score; Environment: 8x8 grid; Actuators: piece mover; Sensors: keyboard"
+   ],
+   "correct_index": 1,
+   "explanation": "A valid PEAS description matches the task domain directly: high detection precision/speed (P), conveyor and luggage stream (E), alert display and diverter mechanism (A), and X-ray/conveyor sensors (S).",
+   "source": "Slides/Week 01/Lecture 01.pdf, Slides 35-38"
+  },
+  {
+   "id": "AI-019",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 3,
+   "stem": "An autonomous drone monitors a crowded outdoor marathon, tracking runners through intermittent tree cover while wind gusts perturb its flight path and battery reserves shrink continuously. Which set of environment properties accurately characterizes this setting?",
+   "options": [
+    "Fully observable, deterministic, static, discrete, episodic",
+    "Partially observable, deterministic, semi-dynamic, discrete, sequential",
+    "Partially observable, stochastic, dynamic, continuous, sequential",
+    "Fully observable, stochastic, static, continuous, episodic"
+   ],
+   "correct_index": 2,
+   "explanation": "Tree occlusion causes partial observability; wind gusts introduce stochastic transitions; moving runners and wind make it dynamic; continuous spatial coordinates and velocities make it continuous; and battery and trajectory decisions affect future states (sequential).",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slides 3-10"
+  },
+  {
+   "id": "AI-020",
+   "topic": "Task Environments and PEAS Framework",
+   "difficulty": 3,
+   "stem": "Why does an agent designer who mistakenly treats a sequential environment as episodic risk severe failure even if the agent makes locally optimal single-step predictions?",
+   "options": [
+    "Because episodic environments always prohibit the use of any sensors",
+    "Because sequential environments force deterministic transitions that episodic agents ignore",
+    "Because episodic agents automatically assume multi-agent competition",
+    "Because an episodic design ignores how present actions constrain future states, rewards, and safety"
+   ],
+   "correct_index": 3,
+   "explanation": "Treating a sequential domain as episodic causes the agent to optimize immediate single-step reward without planning for long-term consequences such as draining energy, trapping itself in dead ends, or causing downstream hazards.",
+   "source": "Slides/Week 02/Lecture 02.pdf, Slide 6"
+  },
+  {
+   "id": "AI-021",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 1,
+   "stem": "In intelligent agent design, how is an agent formally expressed in terms of its physical hardware and decision logic?",
+   "options": [
+    "Agent equals architecture plus program",
+    "Agent equals sensors minus actuators",
+    "Agent equals utility times percept sequence",
+    "Agent equals heuristic plus transition model"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 3 states the fundamental identity: agent = architecture + program, where the architecture is the computing device with physical sensors and actuators, and the program implements the mapping from percepts to actions.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slide 3"
+  },
+  {
+   "id": "AI-022",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 1,
+   "stem": "Which four functional components make up a general learning agent?",
+   "options": [
+    "Sensors, actuators, queue, and stack",
+    "Learning element, performance element, critic, and problem generator",
+    "Percept table, utility curve, goal test, and transition matrix",
+    "Condition rules, internal state, frontier, and explored set"
+   ],
+   "correct_index": 1,
+   "explanation": "A learning agent consists of the performance element (selects external actions), the critic (evaluates performance against a fixed standard), the learning element (modifies the performance element to improve), and the problem generator (suggests exploratory actions).",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 20-23"
+  },
+  {
+   "id": "AI-023",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 1,
+   "stem": "Why are table-driven agents infeasible for nearly all realistic environments like chess or autonomous driving?",
+   "options": [
+    "Lookup tables can only output one fixed actuator command per lifetime",
+    "Physical architectures cannot store condition-action dictionaries in RAM",
+    "The number of possible percept sequences grows exponentially with lifetime length, exceeding feasible storage and construction time",
+    "Lookup tables only operate in continuous environments"
+   ],
+   "correct_index": 2,
+   "explanation": "Even modest sensory streams yield astronomical percept sequences over time (such as 10^150 entries for chess or far more for camera video), making explicit table construction and storage impossible.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 5-7"
+  },
+  {
+   "id": "AI-024",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 2,
+   "stem": "Suppose an agent observes one percept chosen from |P| = 3 distinct possibilities at each time step and operates for a lifetime of T = 4 steps. How many entries must a complete table-driven lookup table contain to cover all percept sequences of lengths 1 through 4?",
+   "options": [
+    "12",
+    "64",
+    "81",
+    "120"
+   ],
+   "correct_index": 3,
+   "explanation": "The table size is the geometric sum |P|^1 + |P|^2 + |P|^3 + |P|^4 = 3 + 9 + 27 + 81 = 120 entries. Only taking 3^4 = 81 misses sequences from earlier time steps t = 1, 2, and 3.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slide 5"
+  },
+  {
+   "id": "AI-025",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 2,
+   "stem": "An indoor delivery robot has a broken odometer and only senses whether a wall is immediately in front of its bumper. Why does a simple reflex agent struggle in a multi-room hallway compared to a model-based reflex agent?",
+   "options": [
+    "A simple reflex agent reacts only to the current percept and cannot maintain internal memory of unvisited or unseen rooms",
+    "A simple reflex agent cannot execute condition-action rules",
+    "A model-based reflex agent never needs any sensors to localize itself",
+    "A simple reflex agent maximizes expected utility over infinite time horizons"
+   ],
+   "correct_index": 0,
+   "explanation": "Simple reflex agents base decisions solely on the current percept, which fails under partial observability because different locations produce identical immediate readings; a model-based agent tracks internal state across time.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 10-14"
+  },
+  {
+   "id": "AI-026",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 1,
+   "stem": "In a model-based reflex agent, what is the specific role of the transition model?",
+   "options": [
+    "It evaluates whether the agent won or lost a completed game",
+    "It ranks competing goals according to user monetary preferences",
+    "It maps raw RGB pixels directly into motor voltage commands without internal state",
+    "It describes how the world evolves independently and as a result of the agent's own actions"
+   ],
+   "correct_index": 3,
+   "explanation": "The transition model captures how the next world state depends on the current state and the agent's action, whereas the sensor model captures how world properties appear in the agent's percepts.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slide 13"
+  },
+  {
+   "id": "AI-027",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 2,
+   "stem": "In a learning agent, which component suggests new or suboptimal exploratory actions so the agent can discover better long-term strategies instead of always repeating its current best policy?",
+   "options": [
+    "Critic",
+    "Performance element",
+    "Problem generator",
+    "Sensor model"
+   ],
+   "correct_index": 2,
+   "explanation": "The problem generator proposes informative exploratory experiences so the agent learns about unfamiliar parts of the environment, while the critic supplies feedback and the performance element executes normal action selection.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 21-22"
+  },
+  {
+   "id": "AI-028",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 2,
+   "stem": "A route-planning system must choose between a fast toll highway that risks delays during rain and a slower toll-free road that guarantees arrival within budget. Why is a utility-based agent better suited than a purely goal-based agent here?",
+   "options": [
+    "Goal-based agents cannot update internal state in dynamic environments",
+    "Utility-based agents eliminate the need to predict future consequences of actions",
+    "Goal-based agents only work when percept sequences fit inside a lookup table",
+    "Utility-based agents measure degrees of desirability and trade off conflicting objectives under uncertainty"
+   ],
+   "correct_index": 3,
+   "explanation": "A goal-based agent only distinguishes goal states from non-goal states, whereas a utility-based agent uses a real-valued utility function to balance competing criteria (time versus toll cost) and select the highest expected utility under risk.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 16-19"
+  },
+  {
+   "id": "AI-029",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 3,
+   "stem": "A deterministic simple reflex vacuum cleaner can sense only whether its current square is dirty and whether it is square A or B; however, suppose its location sensor fails so it perceives only Clean or Dirty. Why can this stripped-down deterministic simple reflex agent get stuck in an infinite loop, and how does randomization help?",
+   "options": [
+    "A simple reflex agent computes a minimax tree of infinite depth unless pruned randomly",
+    "Without location sensing, it forgets how to suck dirt and remains stationary; randomization repairs the transition model",
+    "Randomization converts the environment from deterministic to static so no cleaning is needed",
+    "Without location sensing, it must always map Clean to the same fixed move (say Right), causing it to oscillate or push against the wall forever; randomizing Left/Right breaks determinism"
+   ],
+   "correct_index": 3,
+   "explanation": "In a partially observable state where both squares look identical when clean, a deterministic rule like Clean -> Right keeps pushing into the wall from square B; choosing Left or Right randomly lets a memoryless reflex agent escape, though a model-based agent solves it deterministically.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 12-14"
+  },
+  {
+   "id": "AI-030",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 3,
+   "stem": "An agent can recognize two percepts (|P| = 2) and runs for T = 5 steps. How many lookup table rows are required for all percept histories up to length 5, and why does this scaling expose the fundamental limit of table-driven design?",
+   "options": [
+    "32 rows, because 2^5 suffices since earlier steps do not need outputs",
+    "120 rows, because all permutations of 5 steps must be stored",
+    "10 rows, because table size grows linearly as |P| times T",
+    "62 rows, because summing 2^1 through 2^5 covers every step, meaning realistic sensors like high-resolution video explode beyond physical memory"
+   ],
+   "correct_index": 3,
+   "explanation": "Summing 2^1 + 2^2 + 2^3 + 2^4 + 2^5 gives 2 + 4 + 8 + 16 + 32 = 62 entries; even this tiny binary percept grows exponentially with T, explaining why realistic sensor alphabets cannot be tabulated.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 5-7"
+  },
+  {
+   "id": "AI-031",
+   "topic": "Intelligent Agent Architectures",
+   "difficulty": 3,
+   "stem": "When moving a delivery robot from a deterministic test track to busy city traffic where multiple routes reach the warehouse with different crash risks and fuel usage, what capability shift makes a utility-based architecture strictly necessary over a simple goal-based architecture?",
+   "options": [
+    "Replacing the learning element with a table-driven lookup dictionary",
+    "Eliminating the transition model so the robot only reacts to immediate obstacle distance",
+    "Evaluating expected utility across probabilistic outcomes to resolve conflicts among speed, safety, and cost",
+    "Converting the problem from single-agent control into an episodic classifier"
+   ],
+   "correct_index": 2,
+   "explanation": "When multiple paths achieve the goal or outcomes are uncertain, binary goal achievement cannot rank risky vs. safe or expensive vs. cheap plans; expected utility integrates probabilities and trade-offs coherently.",
+   "source": "Slides/Week 03/Lecture 03.pdf, Slides 16-19"
+  },
+  {
+   "id": "AI-032",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 1,
+   "stem": "Which combination lists the four core components that formally define a standard search problem?",
+   "options": [
+    "Frontier, explored set, heuristic function, and branching factor",
+    "Sensors, actuators, utility function, and learning rate",
+    "Discount factor, transition probabilities, reward table, and horizon",
+    "Initial state, available actions (and transition model), goal test, and path cost"
+   ],
+   "correct_index": 3,
+   "explanation": "A search problem is formulated by specifying the initial state, actions/transition model (successor function), goal test, and path cost function.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slides 6-9"
+  },
+  {
+   "id": "AI-033",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 1,
+   "stem": "In search algorithms, how does a search node differ from a state in the state space?",
+   "options": [
+    "A state represents a world configuration, whereas a search node is a tree data structure recording a state plus its parent, generating action, and path cost g",
+    "A state stores the path cost from the root, whereas a search node stores only pixel coordinates",
+    "A search node cannot exist without a heuristic estimate, whereas states ignore heuristics",
+    "States are only used in uninformed search, whereas search nodes are exclusive to A*"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 4 emphasizes that states correspond to physical or abstract configurations of the world, while search nodes belong to the search tree and track STATE, PARENT, ACTION, and PATH-COST g(node) so a solution path can be reconstructed.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slide 18"
+  },
+  {
+   "id": "AI-034",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 1,
+   "stem": "Which four criteria are standardly used to evaluate and compare search algorithms?",
+   "options": [
+    "Precision, recall, F1 score, and latency",
+    "Observability, determinism, continuity, and dynamism",
+    "Admissibility, consistency, dominance, and pruning rate",
+    "Completeness, optimality, time complexity, and space complexity"
+   ],
+   "correct_index": 3,
+   "explanation": "Search strategies are compared on completeness (guaranteed to find a solution if one exists), optimality (finds the least-cost solution), time complexity (nodes generated/time), and space complexity (memory needed).",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slide 15"
+  },
+  {
+   "id": "AI-035",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 1,
+   "stem": "During problem formulation, what does it mean to say that path cost is additive?",
+   "options": [
+    "Every action in the environment must have a cost of exactly +1",
+    "Step costs increase quadratically with the branching factor",
+    "The total cost of a path equals the sum of the individual step costs along its sequence of actions",
+    "Repeated states double their cost every time they are expanded"
+   ],
+   "correct_index": 2,
+   "explanation": "Path cost is additive when the cost of a path equals the sum of the step costs of each transition taken along that path.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slide 6"
+  },
+  {
+   "id": "AI-036",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 2,
+   "stem": "Compare two formulations of the 8-queens problem on an 8x8 chessboard: Formulation X places 8 queens anywhere on the 64 squares (choosing 8 occupied squares), while Formulation Y places exactly 1 queen per column in columns 1 through 8. What are their state-space sizes?",
+   "options": [
+    "Formulation X has 64^8 states and Formulation Y has 8! states",
+    "Formulation X has 8^8 = 16,777,216 states and Formulation Y has 8! = 40,320 states",
+    "Formulation X has C(64, 8) = 4,426,165,368 states and Formulation Y has 8^8 = 16,777,216 states",
+    "Both formulations share an identical state-space size of 40,320 states"
+   ],
+   "correct_index": 2,
+   "explanation": "Choosing any 8 distinct squares from 64 yields C(64, 8) = 4,426,165,368 combinations, whereas assigning one row (out of 8) per column reduces the search space to 8^8 = 16,777,216 states (and prohibiting shared rows reduces it further to 8! = 40,320).",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slide 12; Lab 09 Helping Material.pdf, Page 2"
+  },
+  {
+   "id": "AI-037",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 2,
+   "stem": "In the Towers of Hanoi puzzle with 6 disks initially stacked on peg A, what is the minimum number of legal single-disk moves required to transfer the entire stack to peg C?",
+   "options": [
+    "31",
+    "36",
+    "63",
+    "64"
+   ],
+   "correct_index": 2,
+   "explanation": "For n disks in Towers of Hanoi, the minimum solution length is 2^n - 1 moves. With n = 6, 2^6 - 1 = 64 - 1 = 63 moves.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slide 10"
+  },
+  {
+   "id": "AI-038",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 2,
+   "stem": "When abstracting a cross-country driving task from Arad to Bucharest into a search problem, why are details like the car's radio station or exact tire tread temperature omitted from the state representation?",
+   "options": [
+    "Search algorithms can only handle strings shorter than 16 characters",
+    "Omitting irrelevant real-world details keeps the state space tractable while preserving the validity of route actions and goal achievement",
+    "Search nodes automatically discard every attribute except the goal city name",
+    "Including extra variables would reduce the branching factor below 1"
+   ],
+   "correct_index": 1,
+   "explanation": "Effective problem formulation requires abstraction: stripping away irrelevant detail so that abstracted states, actions, and costs remain easy to solve yet map faithfully back to executable real-world steps.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slides 3-7"
+  },
+  {
+   "id": "AI-039",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 2,
+   "stem": "Why must a search node maintain a pointer to its PARENT node in addition to its STATE and PATH-COST?",
+   "options": [
+    "To prevent the goal test from firing on intermediate states",
+    "To guarantee that step costs remain strictly positive",
+    "To reconstruct the sequence of actions from the initial state to the goal once the goal is reached",
+    "To compute the straight-line heuristic value h(n)"
+   ],
+   "correct_index": 2,
+   "explanation": "Following PARENT pointers backward from the discovered goal node to the root recovers the ACTION sequence that constitutes the solution path.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slide 18"
+  },
+  {
+   "id": "AI-040",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 3,
+   "stem": "A warehouse robot navigates a 6x6 grid with a battery limit of 12 units and must visit a single-use charging pad at cell (3,3) if needed to reach the exit. If two paths arrive at the exact same grid square (4,2) with different remaining battery levels and different charging-pad usage history, why is it incorrect to merge them as the same search state?",
+   "options": [
+    "Grid coordinates alone determine which future moves stay within battery bounds, so remaining battery can be discarded",
+    "Because path cost g(n) replaces the need to track resource constraints",
+    "Because search algorithms require every node at depth k to have distinct grid coordinates",
+    "Because remaining battery and whether the single-use pad was already consumed alter which future actions and goal paths remain valid"
+   ],
+   "correct_index": 3,
+   "explanation": "A Markovian search state must include all information needed to determine legal future transitions and goal reachability; if remaining energy or one-time pad availability affects future feasibility, they belong in the state tuple.",
+   "source": "Quizzes/Theory Quiz 02 (01).jpg; Mid Semester Exams (Problem & Solution) (06).jpg"
+  },
+  {
+   "id": "AI-041",
+   "topic": "Problem Formulation and State-Space Search",
+   "difficulty": 3,
+   "stem": "Consider an undirected 4-node complete graph where every city connects to all 3 other cities. Why can the unpruned search tree of all finite paths grow infinitely large even though the state space contains only 4 states?",
+   "options": [
+    "Because the branching factor drops to zero after depth 4",
+    "Because each search tree node represents a path history rather than a unique state, allowing repeated cycles to extend indefinitely",
+    "Because undirected edges cannot be represented in an adjacency list",
+    "Because goal tests only run at odd depths in graph problems"
+   ],
+   "correct_index": 1,
+   "explanation": "A state space holds distinct world configurations (here 4 cities), whereas the search tree unfolds all paths from the start state, so cyclic transitions create infinitely many distinct path nodes unless repeated states are tracked.",
+   "source": "Slides/Week 04/Lecture 04.pdf, Slides 13-14"
+  },
+  {
+   "id": "AI-042",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 1,
+   "stem": "Which frontier data structure does Breadth-First Search (BFS) use to ensure nodes are expanded level by level in order of depth?",
+   "options": [
+    "A LIFO stack",
+    "A FIFO queue",
+    "A min-heap ordered by cumulative step cost",
+    "A hash set sorted by heuristic estimate"
+   ],
+   "correct_index": 1,
+   "explanation": "BFS places newly generated successors at the back of a First-In, First-Out (FIFO) queue and pops from the front, expanding all depth d nodes before any depth d+1 node.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slide 4"
+  },
+  {
+   "id": "AI-043",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 1,
+   "stem": "Assuming maximum search depth m and branching factor b, what is the worst-case space complexity of standard Depth-First Search (DFS)?",
+   "options": [
+    "O(b^m)",
+    "O(b^d)",
+    "O(b * m)",
+    "O(m log b)"
+   ],
+   "correct_index": 2,
+   "explanation": "DFS only needs to store a single path from the root to the current node plus the unexpanded sibling nodes along that path, giving linear space O(bm) while worst-case time remains O(b^m).",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 11-12"
+  },
+  {
+   "id": "AI-044",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 1,
+   "stem": "Why do graph-search versions of BFS and DFS maintain an explored (closed) set?",
+   "options": [
+    "To sort frontier nodes by path cost before expansion",
+    "To estimate the remaining straight-line distance to the goal",
+    "To avoid re-expanding already visited states and getting trapped in cycles",
+    "To compress 8-puzzle boards into 1-byte integers"
+   ],
+   "correct_index": 2,
+   "explanation": "Tracking already-visited states in an explored set stops the algorithm from revisiting cycles indefinitely or wastefully re-expanding identical states.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 15-17; Lab 02.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-045",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 2,
+   "stem": "Consider a directed graph with start S, goal G, and edges (in neighbor listing order): S->A(2), S->B(5), A->C(4), A->D(1), B->D(1), B->G(4), C->G(1), D->G(6). Using Breadth-First Graph Search with goal test at expansion time, which path and total cost does BFS return?",
+   "options": [
+    "S -> A -> C -> G with cost 7",
+    "S -> B -> G with cost 9",
+    "S -> A -> D -> G with cost 9",
+    "S -> B -> D -> G with cost 12"
+   ],
+   "correct_index": 1,
+   "explanation": "BFS expands level 0 (S), level 1 (A, B), and level 2 (C, D, G), discovering G at depth 2 via S -> B -> G with cost 5 + 4 = 9, even though depth-3 path S -> A -> C -> G has lower cost 7.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 4-8"
+  },
+  {
+   "id": "AI-046",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 2,
+   "stem": "On the same directed graph S->A(2), S->B(5), A->C(4), A->D(1), B->D(1), B->G(4), C->G(1), D->G(6), assume Depth-First Search explores neighbors strictly in listed order (pushing in reverse so A is popped before B, and C before D). Which sequence of nodes is expanded?",
+   "options": [
+    "S, A, C, G",
+    "S, B, G",
+    "S, A, D, G",
+    "S, A, B, C, D, G"
+   ],
+   "correct_index": 0,
+   "explanation": "DFS pops S, pushes B then A; pops A, pushes D then C; pops C, pushes G; pops G and terminates, expanding S, A, C, G.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 10-12"
+  },
+  {
+   "id": "AI-047",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 2,
+   "stem": "In a uniform search tree with branching factor b = 10 and shallowest goal at depth d = 4, how many total nodes exist from depth 0 through depth 4 inclusive (assuming the full depth-4 level is generated)?",
+   "options": [
+    "1,111",
+    "10,000",
+    "11,111",
+    "111,111"
+   ],
+   "correct_index": 2,
+   "explanation": "Summing 10^0 + 10^1 + 10^2 + 10^3 + 10^4 gives 1 + 10 + 100 + 1,000 + 10,000 = 11,111 nodes across levels 0 through 4.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slide 9"
+  },
+  {
+   "id": "AI-048",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 2,
+   "stem": "In the Pac-Man maze navigation lab (Lab 2), when switching from DFS to BFS on layouts with multiple corridors like mediumMaze, how do their paths typically compare?",
+   "options": [
+    "DFS always expands more nodes than BFS while returning a strictly shorter path",
+    "Both algorithms always return paths of identical length when all step costs equal 1",
+    "BFS fails to terminate on any grid containing loops, whereas DFS is complete without a closed set",
+    "BFS finds the shortest path in number of steps, whereas DFS often finds a substantially longer winding path depending on child expansion order"
+   ],
+   "correct_index": 3,
+   "explanation": "When step costs are uniform (1 per move), BFS guarantees the minimum-step path, whereas DFS plunges down the first corridor chosen and frequently produces a much longer path.",
+   "source": "Lab Tasks/Week 02/Lab 02.pdf, Pages 2-4"
+  },
+  {
+   "id": "AI-049",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 3,
+   "stem": "Why is Breadth-First Search complete on finite-branching graphs yet NOT guaranteed to be optimal in general weighted search problems?",
+   "options": [
+    "Because BFS uses a LIFO stack that skips shallow goal nodes",
+    "Because BFS stops as soon as it reaches the shallowest goal in step count, ignoring a deeper path whose sum of edge weights is smaller",
+    "Because BFS requires a consistent heuristic to preserve completeness",
+    "Because BFS runs out of stack frames before depth 5"
+   ],
+   "correct_index": 1,
+   "explanation": "BFS minimizes path depth (number of edges), so if edge weights vary, a 2-hop path of cost 100 will be chosen ahead of a 4-hop path of cost 8.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slide 7; Mid Semester Exams (Problem & Solution) (01).jpg"
+  },
+  {
+   "id": "AI-050",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 3,
+   "stem": "Suppose a programmer modifies tree DFS only by prohibiting transitions back to any ancestor currently on the active recursion path (cycle checking), without keeping a global explored set. What happens on a large finite directed acyclic grid where many paths merge at shared intermediate nodes?",
+   "options": [
+    "Cycle checking guarantees each node in the grid is expanded at most once",
+    "The algorithm can never find any goal node at depth greater than 2",
+    "No infinite loops occur, yet the algorithm may still re-explore shared subtrees exponentially many times via distinct prefixes",
+    "Space complexity jumps from O(bm) to O(b^m)"
+   ],
+   "correct_index": 2,
+   "explanation": "Checking only the current path prevents cycles, so termination on finite graphs is assured, but without a global closed/explored set, diamond patterns in DAGs cause exponential redundant re-expansion of downstream subgraphs.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 15-17"
+  },
+  {
+   "id": "AI-051",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 2,
+   "stem": "Suppose a search tree has uniform branching factor b = 10 and maximum depth m = 12, with 1 KB required per stored node. Roughly how does DFS worst-case memory compare to BFS worst-case memory when a solution sits at depth d = 12?",
+   "options": [
+    "DFS stores around 120 nodes (roughly 120 KB), whereas BFS must store on the order of 10^12 nodes (petabytes)",
+    "BFS stores around 120 nodes, whereas DFS stores on the order of 10^12 nodes",
+    "Both DFS and BFS require identical O(10^12) memory because they generate the same tree",
+    "DFS requires zero memory because it uses an explored hash table instead of a call stack"
+   ],
+   "correct_index": 0,
+   "explanation": "DFS space scales linearly as O(b * m) = O(10 * 12) = 120 nodes, whereas BFS keeps all frontier nodes up to depth d in memory, scaling exponentially as O(b^d) = 10^12 nodes.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 9, 12"
+  },
+  {
+   "id": "AI-052",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 3,
+   "stem": "Why can Depth-First Graph Search (with a global explored set) return a suboptimal path or miss a shorter path discovered via a second route, even when every edge cost equals 1?",
+   "options": [
+    "Because DFS removes edges from the graph after traversing them",
+    "Because DFS checks goal tests only after exhausting all leaf nodes",
+    "Because DFS uses a heuristic that overestimates deep branches",
+    "Because whichever branch happens to visit and mark a bottleneck node as explored first blocks a shorter path arriving later from accessing that node"
+   ],
+   "correct_index": 3,
+   "explanation": "If DFS explores a long meandering path into state X and places X in the explored set, a subsequent shorter path reaching X skips X completely, preventing discovery of the shorter route through X.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 11-17; Mid Semester Exams (Problem & Solution) (03).jpg"
+  },
+  {
+   "id": "AI-053",
+   "topic": "Uninformed Search: BFS, DFS, and Repeated States",
+   "difficulty": 3,
+   "stem": "On a state space with infinite paths (such as an unbounded integer grid) and a finite branching factor b >= 2, why is BFS still complete for any reachable goal at finite depth d while unguarded DFS is not?",
+   "options": [
+    "BFS exhaustively explores all finite depths 0, 1, ..., d before touching depth d+1, whereas DFS can follow an infinite non-goal branch forever",
+    "BFS automatically detects infinite branches using cycle checking and halts them at depth 10",
+    "DFS can only expand states whose coordinates are strictly positive",
+    "BFS discards all children beyond branching factor 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Because every finite depth level has finitely many nodes (when b is finite), BFS reaches depth d in finite steps; DFS, however, can descend infinitely along a path that never contains a goal.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 7, 11"
+  },
+  {
+   "id": "AI-054",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 1,
+   "stem": "In Uniform-Cost Search (UCS), how does the priority queue order nodes on the frontier for expansion?",
+   "options": [
+    "By descending depth from the root node",
+    "By ascending straight-line heuristic distance h(n)",
+    "By insertion order (oldest node first)",
+    "By ascending cumulative path cost g(n) from the start state"
+   ],
+   "correct_index": 3,
+   "explanation": "UCS (also described as Branch-and-Bound / Sort-By-Cost-So-Far) always pops the frontier node with the smallest cumulative path cost g(n) from the initial state.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 20-21"
+  },
+  {
+   "id": "AI-055",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 1,
+   "stem": "In Depth-Limited Search (DLS), what is the practical difference between returning cutoff versus failure?",
+   "options": [
+    "Cutoff means no solution was found within the depth limit though unexplored deeper branches exist, whereas failure means no solution exists anywhere in the reachable graph",
+    "Cutoff means the optimal path was found, whereas failure means a tie occurred",
+    "Cutoff indicates negative edge weights, whereas failure indicates a heuristic error",
+    "Both return codes have identical meaning and always halt Iterative Deepening Search"
+   ],
+   "correct_index": 0,
+   "explanation": "DLS returns cutoff when at least one branch hit the depth limit without finding a goal (so increasing the limit in IDS might succeed), and failure only when the search space is completely exhausted with no solution.",
+   "source": "Lab Tasks/Week 05/Lab 05.pdf, Page 2"
+  },
+  {
+   "id": "AI-056",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 1,
+   "stem": "Why is Iterative Deepening Search (IDS) widely preferred over plain BFS and plain DFS for large uninformed search spaces with unit step costs?",
+   "options": [
+    "It never expands any node more than once",
+    "It requires an admissible heuristic to operate",
+    "It skips depth levels that are odd numbers",
+    "It combines BFS's completeness and minimum-depth optimality with DFS's linear O(bd) memory footprint"
+   ],
+   "correct_index": 3,
+   "explanation": "IDS achieves the completeness and optimal unit-cost guarantee of BFS while using only O(bd) space like DFS, with only modest overhead from revisiting upper levels.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slide 12; Mid Semester Exams (Problem & Solution) (01).jpg"
+  },
+  {
+   "id": "AI-057",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 2,
+   "stem": "On the directed weighted graph S->A(2), S->B(5), A->C(4), A->D(1), B->D(1), B->G(4), C->G(1), D->G(6), which path and optimal cost does Uniform-Cost Search return from S to G?",
+   "options": [
+    "S -> A -> C -> G with cost 7",
+    "S -> B -> G with cost 9",
+    "S -> A -> D -> G with cost 9",
+    "S -> B -> D -> G with cost 12"
+   ],
+   "correct_index": 0,
+   "explanation": "UCS expands S(0), A(2), D(3), B(5), C(6), and G(7) via S -> A -> C -> G (cost 2 + 4 + 1 = 7), beating S -> B -> G (9) and S -> A -> D -> G (9).",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 20-32"
+  },
+  {
+   "id": "AI-058",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 2,
+   "stem": "In a complete uniform tree of branching factor b = 3 where a goal sits at depth d = 3 (and counting node expansions summed over depth-limited iterations k = 0, 1, 2, 3), how many times is the root expanded and how many total node expansions occur across those four iterations (assuming full-level counts per iteration)?",
+   "options": [
+    "Root expanded 1 time; 40 total expansions",
+    "Root expanded 3 times; 27 total expansions",
+    "Root expanded 4 times; 58 total expansions",
+    "Root expanded 4 times; 81 total expansions"
+   ],
+   "correct_index": 2,
+   "explanation": "With limits k = 0, 1, 2, 3, the root is expanded d+1 = 4 times, depth-1 nodes 3 times, depth-2 nodes 2 times, and depth-3 nodes 1 time: 4(1) + 3(3) + 2(9) + 1(27) = 4 + 9 + 18 + 27 = 58 expansions.",
+   "source": "Lab Tasks/Week 05/Lab 05.pdf, Page 3"
+  },
+  {
+   "id": "AI-059",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 2,
+   "stem": "In the Pac-Man UCS lab (Lab 3), why do StayEastSearchAgent and StayWestSearchAgent take completely different routes to the exact same food pellet when both run Uniform-Cost Search?",
+   "options": [
+    "One uses a LIFO stack while the other uses a FIFO queue",
+    "Each agent supplies a custom position cost function (penalizing western or eastern coordinates exponentially), changing the cumulative g(n) minimized by UCS",
+    "StayEastSearchAgent uses an inadmissible Manhattan heuristic while StayWestSearchAgent disables heuristics",
+    "Pac-Man walls move dynamically based on the agent's name"
+   ],
+   "correct_index": 1,
+   "explanation": "Both run the exact same UCS algorithm, but their problem formulations assign different step costs to coordinates (e.g., 0.5^x vs. 2^x), causing UCS to prefer east-side or west-side corridors accordingly.",
+   "source": "Lab Tasks/Week 03/Lab 03.pdf, Page 2"
+  },
+  {
+   "id": "AI-060",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 2,
+   "stem": "Why should Uniform-Cost Search check the goal test when a node is popped for expansion rather than immediately when a child is generated?",
+   "options": [
+    "Because generated children do not have parent pointers yet",
+    "Because popping order guarantees no cheaper path to that goal remains unexplored on the frontier, whereas generation could encounter an expensive first path",
+    "Because goal testing on generation triggers infinite loops on acyclic trees",
+    "Because priority queues cannot store goal states"
+   ],
+   "correct_index": 1,
+   "explanation": "The first path generating the goal might be more expensive than another path still sitting in the priority queue; testing upon pop guarantees its g(n) is minimal across all frontier candidates.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slides 21-26"
+  },
+  {
+   "id": "AI-061",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 2,
+   "stem": "When implementing weighted Depth-Limited Search on a cyclic graph where paths can reach the same state with different costs, why does tracking only a boolean visited set fail compared to storing best cost per state?",
+   "options": [
+    "A boolean visited set cannot store string node names",
+    "A boolean visited set blocks a later, cheaper path from reaching an already-visited intermediate node, potentially missing a valid solution within the cost or depth budget",
+    "A boolean visited set turns DLS into Breadth-First Search",
+    "Best-cost tracking increases time complexity from exponential to factorial"
+   ],
+   "correct_index": 1,
+   "explanation": "As demonstrated in Lab 5's weighted DLS variant, if an expensive first visit permanently marks state X visited, a later cheaper route reaching X within budget will be wrongly pruned unless cost improvement reopens X.",
+   "source": "Lab Tasks/Week 05/Lab 05.pdf, Page 4"
+  },
+  {
+   "id": "AI-062",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 3,
+   "stem": "Suppose every positive edge cost c_ij in a graph is transformed into d_ij = alpha * c_ij + beta with alpha > 0 and beta > 0. Under what condition do UCS on weights d_ij and UCS on weights c_ij disagree on the optimal path, illustrated by Path 1 (two edges of cost 4) versus Path 2 (three edges of cost 2) with alpha = 1, beta = 3?",
+   "options": [
+    "They never disagree because adding a positive constant to every edge preserves total path orderings",
+    "Path 2 (orig cost 6) remains strictly cheaper than Path 1 (orig cost 8) after transformation (15 < 14 is false)",
+    "They can disagree whenever competing paths have different numbers of edges k; with alpha = 1 and beta = 3, Path 1 becomes strictly cheaper than Path 2 (14 vs. 15) because Path 2 pays the +3 penalty three times instead of twice",
+    "UCS under d_ij always reduces directly to unweighted DFS regardless of alpha"
+   ],
+   "correct_index": 2,
+   "explanation": "Since total transformed cost is alpha * sum(c_ij) + beta * k, paths with more edges k pay beta more often; here Path 1 becomes (4+3)+(4+3) = 14 while Path 2 becomes (2+3)*3 = 15, reversing optimality from Path 2 (6 < 8) to Path 1 (14 < 15).",
+   "source": "Mid Semester Exams (Problem & Solution) (03).jpg"
+  },
+  {
+   "id": "AI-063",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 3,
+   "stem": "Uniform-Cost Search is classically stated to be complete and optimal when step costs satisfy c(s, a, s') >= epsilon > 0. What can go wrong if a graph allows an infinite sequence of zero-cost edges?",
+   "options": [
+    "The priority queue overflows immediately on the first action",
+    "UCS expands nodes along the zero-cost cycle or infinite zero-cost branch forever because g(n) never strictly increases, destroying completeness for deeper positive-cost goals",
+    "UCS automatically converts zero-cost edges to cost +1",
+    "Zero-cost edges force UCS to behave identically to Depth-Limited Search at limit 0"
+   ],
+   "correct_index": 1,
+   "explanation": "If infinitely many edges cost 0, UCS keeps popping zero-cost nodes ahead of any node at positive cost, so a reachable goal at positive cost may never be expanded.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slide 20"
+  },
+  {
+   "id": "AI-064",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 3,
+   "stem": "Why does Iterative Deepening Search incur a surprisingly small percentage overhead in total generated nodes compared to Breadth-First Search when branching factor b = 10?",
+   "options": [
+    "Because IDS caches every previous iteration's tree in hash memory",
+    "Because IDS only expands leaf nodes at odd iterations",
+    "Because BFS expands the root node d+1 times as well",
+    "Because roughly (b - 1) / b (about 90%) of nodes in an exponential tree lie at the deepest level, which IDS visits only once"
+   ],
+   "correct_index": 3,
+   "explanation": "In a tree with b = 10, the bottom level d holds 10^d nodes while all earlier levels combined hold about 10^(d-1), so re-generating upper levels adds only about 11% more work overall.",
+   "source": "Slides/Week 04/Lecture 05.pdf, Slide 9; Lab Tasks/Week 05/Lab 05.pdf, Page 3"
+  },
+  {
+   "id": "AI-065",
+   "topic": "Uniform-Cost, Depth-Limited, and Iterative Deepening Search",
+   "difficulty": 3,
+   "stem": "How does Iterative Deepening A* (IDA*) modify standard Iterative Deepening Search when searching weighted graphs with an admissible heuristic?",
+   "options": [
+    "Instead of bounding recursion by tree depth k, IDA* bounds recursion by an f-cost threshold (g + h) that increases to the minimum exceeding f-value from the previous iteration",
+    "Instead of DFS, IDA* runs BFS up to depth k and sorts by h(n) at the end",
+    "IDA* eliminates DFS recursion and maintains a complete explored hash table of all visited nodes",
+    "IDA* fixes the cost threshold at double the initial heuristic h(start) and never updates it"
+   ],
+   "correct_index": 0,
+   "explanation": "IDA* preserves IDS's linear-memory DFS passes while replacing the integer depth cutoff with an f(n) = g(n) + h(n) cost limit updated to the smallest pruned f-value after each failed iteration.",
+   "source": "Lab Tasks/Week 05/Lab 05.pdf, Page 5"
+  },
+  {
+   "id": "AI-066",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 1,
+   "stem": "In informed search, what quantity does a heuristic function h(n) estimate?",
+   "options": [
+    "The exact cost already incurred from the start state to node n",
+    "The total number of successors generated at node n",
+    "The maximum branching factor along the remaining tree",
+    "The estimated cheapest path cost from node n to a goal state"
+   ],
+   "correct_index": 3,
+   "explanation": "A heuristic h(n) estimates the cost of the cheapest path from state n to a goal state (with h(goal) = 0), using domain-specific knowledge.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 3"
+  },
+  {
+   "id": "AI-067",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 1,
+   "stem": "Which evaluation rule governs Greedy Best-First Search (GBFS)?",
+   "options": [
+    "Always expand the frontier node with the smallest heuristic value h(n), ignoring g(n)",
+    "Always expand the frontier node with the smallest g(n) + h(n)",
+    "Always expand the node inserted most recently into a stack",
+    "Always expand the node with the largest path cost g(n)"
+   ],
+   "correct_index": 0,
+   "explanation": "Greedy Best-First Search uses f(n) = h(n), greedily selecting whichever frontier node appears closest to the goal without factoring in the cost g(n) already spent.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 11"
+  },
+  {
+   "id": "AI-068",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 1,
+   "stem": "On a 4-connected grid where an agent may move only North, South, East, or West by one cell per step, which formula computes the Manhattan distance heuristic from (x1, y1) to goal (x2, y2)?",
+   "options": [
+    "sqrt((x1 - x2)^2 + (y1 - y2)^2)",
+    "max(|x1 - x2|, |y1 - y2|)",
+    "|x1 - x2| + |y1 - y2|",
+    "(x1 - x2)^2 + (y1 - y2)^2"
+   ],
+   "correct_index": 2,
+   "explanation": "Manhattan (taxicab) distance sums the horizontal and vertical coordinate differences |x1 - x2| + |y1 - y2|, matching orthogonal grid steps.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 4; Lab Tasks/Week 03/Lab 03.pdf, Page 3"
+  },
+  {
+   "id": "AI-069",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 2,
+   "stem": "Consider an 8-puzzle goal state with top row [1, 2, 3], middle row [4, 5, 6], bottom row [7, 8, blank]. For the current board with top row [8, 1, 3], middle row [4, 2, 6], bottom row [7, 5, blank], what are the Misplaced Tiles (h1) and total Manhattan Distance (h2) heuristic values (excluding the blank)?",
+   "options": [
+    "h1 = 4, h2 = 5",
+    "h1 = 5, h2 = 6",
+    "h1 = 4, h2 = 6",
+    "h1 = 3, h2 = 6"
+   ],
+   "correct_index": 2,
+   "explanation": "Tiles 3, 4, 6, and 7 are already in place, while 4 tiles (8, 1, 2, 5) are misplaced (h1 = 4). Their Manhattan distances are 3 for tile 8 plus 1 each for tiles 1, 2, and 5, giving h2 = 3 + 1 + 1 + 1 = 6.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 29"
+  },
+  {
+   "id": "AI-070",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 2,
+   "stem": "In a multi-goal grid navigation problem (such as collecting multiple scattered checkpoints with Greedy Best-First Search as in Assignment 1), how does targeting the single nearest unvisited goal by heuristic at each stage behave?",
+   "options": [
+    "It always guarantees the globally shortest visiting tour across all goals",
+    "It picks whichever remaining goal currently minimizes h, which runs rapidly but can produce a suboptimal global ordering of goals",
+    "It converts the search algorithm into Uniform-Cost Search automatically",
+    "It refuses to move if two goals are more than 5 cells apart"
+   ],
+   "correct_index": 1,
+   "explanation": "Greedily committing to the nearest remaining goal by heuristic avoids searching over goal permutations and runs fast, but local greedy choices can miss a shorter overall multi-goal tour.",
+   "source": "Assignments/Assignment 01 (Problem).pdf, Page 1; Assignment 01 (Solution).docx"
+  },
+  {
+   "id": "AI-071",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 2,
+   "stem": "Why can Greedy Best-First Search return a badly suboptimal route on a road map like Romania (or get misled in a U-shaped obstacle maze)?",
+   "options": [
+    "Because it multiplies g(n) by zero-or-negative weights",
+    "Because it ignores g(n) completely, plunging toward nodes with low straight-line h(n) even when reaching or exiting them requires an expensive detour",
+    "Because it expands every node in breadth-first order first",
+    "Because it requires h(n) to overestimate the true distance"
+   ],
+   "correct_index": 1,
+   "explanation": "Taking h(n) literally without balancing against g(n) causes GBFS to chase a node geometrically near the goal even if a river, dead end, or winding mountain pass forces a huge actual path cost.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 12; Mid Semester Exams (Problem & Solution) (04).jpg"
+  },
+  {
+   "id": "AI-072",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 2,
+   "stem": "When many neighboring grid cells share identical heuristic values (forming a plateau or symmetric corridor) and a best-first agent lacks a tie-breaker, what computational issue occurs and how is it commonly alleviated?",
+   "options": [
+    "The algorithm stops with cutoff; resetting h(n) to 0 fixes it",
+    "The priority queue breaks ties unpredictably or expands large plateau regions; adding a slight tie-breaker (such as favoring higher g(n) or tiny directional cross-product preference) focuses expansion toward the goal",
+    "The heuristic becomes inconsistent automatically; multiplying h(n) by -1 fixes it",
+    "Every tied state is deleted from the closed set"
+   ],
+   "correct_index": 1,
+   "explanation": "Quiz 3 examines heuristic plateaus where equal f or h values cause aimless lateral expansion; breaking ties toward larger g(n) (closer to goal) or directional alignment cuts wasted expansions without breaking optimality when perturbations are tiny.",
+   "source": "Quizzes/Theory Quiz 03.jpg"
+  },
+  {
+   "id": "AI-073",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 3,
+   "stem": "In Weighted A* with evaluation function f(n) = g(n) + w * h(n) where h is admissible and w = 2.5, suppose the true optimal path cost is C* = 12. What worst-case upper bound guarantees how costly the returned solution C can be?",
+   "options": [
+    "C <= 12",
+    "C <= 14.5",
+    "C <= 30",
+    "C is completely unbounded unless h is multiplied by g(n)"
+   ],
+   "correct_index": 2,
+   "explanation": "Weighted A* with admissible h and weight w >= 1 is w-admissible: any returned solution cost C satisfies C <= w * C*. Here 2.5 * 12 = 30.",
+   "source": "Assignments/Assignment 01 (Solution).docx; Mid Semester Exams (Problem & Solution) (04).jpg"
+  },
+  {
+   "id": "AI-074",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 3,
+   "stem": "Without an explored set, how does Greedy Best-First Tree Search compare structurally to Depth-First Search?",
+   "options": [
+    "Like DFS, it follows a single promising-looking branch greedily, is incomplete on cyclic graphs, and offers no optimality guarantee",
+    "Like BFS, it always expands every shallow level completely before moving deeper",
+    "Like UCS, it guarantees the optimal solution whenever all step costs are positive",
+    "Unlike DFS, it always uses O(bm) space even on uniform-heuristic trees"
+   ],
+   "correct_index": 0,
+   "explanation": "Because GBFS ignores path cost g(n), tree-based GBFS can bounce infinitely between two states separated by an obstacle (incomplete) or rush down a high-cost shortcut illusion, sharing DFS's lack of completeness and optimality.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slides 11-13"
+  },
+  {
+   "id": "AI-075",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 3,
+   "stem": "In a city routing lab (Open-Ended Lab 1) where edge travel time equals distance divided by road speed, if road segments allow speeds up to max_speed = 60 km/h and normal roads are 30 km/h, which travel-time heuristic remains valid as a lower bound on remaining travel time?",
+   "options": [
+    "Euclidean distance divided by 30 km/h, because most roads have speed 30 km/h",
+    "Manhattan distance divided by 15 km/h",
+    "Euclidean distance divided by 60 km/h, because even a straight unobstructed road at maximum allowed speed cannot be faster than that time",
+    "Euclidean distance multiplied by 60 km/h"
+   ],
+   "correct_index": 2,
+   "explanation": "To never overestimate actual travel time (admissibility), an agent must divide minimum straight-line distance by the maximum achievable speed across the network (60 km/h); dividing by a slower speed could overestimate time on a fast highway.",
+   "source": "Lab Tasks/Week 04/Lab 04.pdf, Pages 1-2; Lab 04 (Solution).docx"
+  },
+  {
+   "id": "AI-076",
+   "topic": "Heuristic Functions and Greedy Best-First Search",
+   "difficulty": 3,
+   "stem": "In Assignment 1, scaling an admissible grid heuristic by multiplying Manhattan distance by 3 makes the search expand far fewer nodes on open grids, yet violates optimal path guarantees. Why does multiplying by 3 produce this behavior?",
+   "options": [
+    "Because 3 * h(n) underestimates true remaining cost by a factor of 3, turning A* into Uniform-Cost Search",
+    "Because priority queues cannot sort floating-point or scaled integers accurately",
+    "Because multiplication converts Manhattan distance into an exact lower bound for diagonal movement",
+    "Because 3 * h(n) can exceed the true remaining cost h*(n), dominating g(n) and pulling the frontier greedily along low-heuristic corridors rather than verifying cheaper detours"
+   ],
+   "correct_index": 3,
+   "explanation": "Scaling by 3 makes the heuristic inadmissible (since Manhattan distance already equals true unit-grid cost with no obstacles); overestimating h(n) lets higher-g, lower-h paths look artificially cheaper than the optimal path.",
+   "source": "Assignments/Assignment 01 (Solution).docx"
+  },
+  {
+   "id": "AI-077",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 1,
+   "stem": "What evaluation function f(n) does A* search use to prioritize frontier nodes?",
+   "options": [
+    "f(n) = max(g(n), h(n))",
+    "f(n) = g(n) - h(n)",
+    "f(n) = h(n) alone",
+    "f(n) = g(n) + h(n), combining actual path cost so far with estimated remaining cost"
+   ],
+   "correct_index": 3,
+   "explanation": "A* adds the exact backward path cost g(n) from the start to the forward heuristic estimate h(n) to estimate total solution cost through node n.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 14"
+  },
+  {
+   "id": "AI-078",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 1,
+   "stem": "What condition defines an admissible heuristic h(n) with respect to the true optimal remaining cost h*(n)?",
+   "options": [
+    "h(n) >= h*(n) for every node n",
+    "h(A) - h(C) >= cost(A, C) for all neighbors",
+    "h(n) = h*(n) + 1 for all non-goal states",
+    "0 <= h(n) <= h*(n) for every node n (it never overestimates the true cost to reach a goal)"
+   ],
+   "correct_index": 3,
+   "explanation": "A heuristic is admissible if it is non-negative and never overestimates the true optimal cost h*(n) from node n to the nearest goal.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 21"
+  },
+  {
+   "id": "AI-079",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 1,
+   "stem": "Which inequality states the consistency (monotonicity / triangle inequality) condition for a heuristic h across any edge from state A to successor C?",
+   "options": [
+    "h(A) + h(C) <= cost(A, C)",
+    "h(A) - h(C) >= cost(A, C)",
+    "h(A) * h(C) <= cost(A, C)",
+    "h(A) - h(C) <= cost(A, C)"
+   ],
+   "correct_index": 3,
+   "explanation": "A heuristic is consistent if h(A) <= cost(A, C) + h(C), equivalently h(A) - h(C) <= cost(A, C), ensuring f(n) never decreases along a path.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 25"
+  },
+  {
+   "id": "AI-080",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 1,
+   "stem": "Given two admissible heuristics h_a and h_c where h_a(n) >= h_c(n) for every state n, what does it mean to say h_a dominates h_c?",
+   "options": [
+    "h_a gives a tighter lower bound and guarantees A* using h_a will never expand strictly more necessary nodes (excluding ties) than A* using h_c",
+    "h_a always overestimates h*(n) whereas h_c is exact",
+    "h_c expands strictly fewer nodes than h_a on every graph",
+    "h_a is inconsistent while h_c is consistent"
+   ],
+   "correct_index": 0,
+   "explanation": "Higher admissible heuristic values stay closer to the true cost h*(n), so A* with the dominating heuristic h_a prunes more high-cost detours and is strictly better informed.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 32"
+  },
+  {
+   "id": "AI-081",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 2,
+   "stem": "Consider a directed weighted graph S->A(2), S->B(4), A->C(3), A->D(5), B->D(1), B->G(7), C->G(4), D->G(3), with consistent heuristic h(S)=7, h(A)=6, h(B)=4, h(C)=4, h(D)=3, h(G)=0. Which optimal path and cost does A* find from S to G?",
+   "options": [
+    "S -> A -> C -> G with cost 9",
+    "S -> A -> D -> G with cost 10",
+    "S -> B -> G with cost 11",
+    "S -> B -> D -> G with cost 8"
+   ],
+   "correct_index": 3,
+   "explanation": "A* expands S(f=7), A(g=2,f=8) and B(g=4,f=8), then D via B (g=5,h=3,f=8) before C (g=5,h=4,f=9), and finally pops G via S->B->D->G with f=g=8, beating cost 9, 10, and 11.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slides 15-17"
+  },
+  {
+   "id": "AI-082",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 2,
+   "stem": "If h1(n) and h2(n) are both admissible heuristics for a search problem, what can be concluded about the composite heuristic h(n) = max(h1(n), h2(n))?",
+   "options": [
+    "h is guaranteed to be admissible and dominates both h1 and h2",
+    "h is guaranteed to be inadmissible whenever h1 and h2 differ",
+    "h preserves admissibility only if h1 + h2 <= h*",
+    "h dominates neither heuristic unless h1 == h2 everywhere"
+   ],
+   "correct_index": 0,
+   "explanation": "Since h1(n) <= h*(n) and h2(n) <= h*(n), their maximum max(h1(n), h2(n)) is also <= h*(n) (admissible) and >= both h1(n) and h2(n) at every state (dominates both).",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 33; Mid Semester Exams (Problem & Solution) (01).jpg"
+  },
+  {
+   "id": "AI-083",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 2,
+   "stem": "In the 8-puzzle, how do the Misplaced Tiles heuristic and the Manhattan Distance heuristic arise from relaxed problems?",
+   "options": [
+    "Both come from doubling all puzzle dimensions",
+    "Both come from adding extra penalty walls to make the problem harder",
+    "Misplaced Tiles requires tiles to slide along empty spaces only, while Manhattan Distance allows diagonal jumps",
+    "Misplaced Tiles relaxes the rule so a tile can move to any square, while Manhattan Distance allows a tile to slide one adjacent square at a time even if occupied"
+   ],
+   "correct_index": 3,
+   "explanation": "A relaxed problem removes constraints on legal moves, so its exact optimal cost cannot exceed the original cost; sliding through occupied squares yields Manhattan distance, while teleporting to any square yields Misplaced Tiles.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slides 28-29"
+  },
+  {
+   "id": "AI-084",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 2,
+   "stem": "In Lab 3 (Pac-Man Search), what algorithm does A* Search degenerate into when passed nullHeuristic (which returns 0 for every state)?",
+   "options": [
+    "Depth-First Search",
+    "Greedy Best-First Search",
+    "Iterative Deepening Depth-First Search",
+    "Uniform-Cost Search"
+   ],
+   "correct_index": 3,
+   "explanation": "Setting h(n) = 0 reduces f(n) = g(n) + 0 = g(n), which orders frontier expansions purely by cumulative path cost just like Uniform-Cost Search.",
+   "source": "Lab Tasks/Week 03/Lab 03.pdf, Page 3"
+  },
+  {
+   "id": "AI-085",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 2,
+   "stem": "In Lecture 6's A* graph-search pseudocode, suppose node C is already sitting in the frontier with f = 14, and expanding a newly popped neighbor produces a better path to C with f = 11. What must A* do?",
+   "options": [
+    "Discard the new path because C is already present in the frontier",
+    "Stop immediately and restart from the initial state",
+    "Replace the higher-cost frontier entry for C with the lower-cost path (updating parent and g/f)",
+    "Move C directly into the explored set without expanding it"
+   ],
+   "correct_index": 2,
+   "explanation": "When a cheaper path to a frontier state is discovered, A* updates/replaces the frontier entry with the lower cost so the better route is evaluated.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 15"
+  },
+  {
+   "id": "AI-086",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 3,
+   "stem": "Consider directed graph S->A(1), S->B(2), A->C(1), B->C(2), C->G(5) with heuristic h(S)=6, h(A)=5, h(B)=1, h(C)=0, h(G)=0. Note that h is admissible everywhere (true costs h*(S)=7, h*(A)=6, h*(B)=7, h*(C)=5), yet inconsistent on A->C. What happens if standard A* Graph Search (never reopening closed/explored states) runs from S to G?",
+   "options": [
+    "It still finds optimal path S -> A -> C -> G of cost 7",
+    "It gets caught in an infinite cycle between A and B",
+    "It expands B (f=3), expands C (g=4, f=4) and closes C before A (f=6) is popped, returning suboptimal path S -> B -> C -> G of cost 9",
+    "It pops A first (f=6) because g(A) < g(B)"
+   ],
+   "correct_index": 2,
+   "explanation": "Because h(A) - h(C) = 5 > cost(A,C) = 1, f decreases along S->A->C after A, allowing suboptimal path S->B->C (f=4) to expand and close C ahead of A (f=6), forcing return of cost 9 instead of 7.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slides 22-27"
+  },
+  {
+   "id": "AI-087",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 3,
+   "stem": "Why does every consistent heuristic necessarily satisfy admissibility as well?",
+   "options": [
+    "By induction backwards from a goal G (where h(G)=0): along any optimal path n -> ... -> G, summing h(u) - h(v) <= cost(u, v) telescopes to h(n) - 0 <= h*(n)",
+    "Because consistency forces h(n) = 0 on every non-goal state",
+    "Because admissibility is stronger than consistency and is proven directly from g(n)",
+    "Because any function satisfying the triangle inequality equals Euclidean distance"
+   ],
+   "correct_index": 0,
+   "explanation": "Telescoping the consistency inequality h(v_i) <= cost(v_i, v_{i+1}) + h(v_{i+1}) along a shortest path from n to G (with h(G) = 0) yields h(n) <= h*(n), proving consistency implies admissibility.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 26"
+  },
+  {
+   "id": "AI-088",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 3,
+   "stem": "When h is consistent, what property holds for the sequence of f(n) values popped by A* Graph Search, and why does that guarantee optimality without reopening closed nodes?",
+   "options": [
+    "f(n) strictly decreases along every path, so the last node popped is always cheapest",
+    "f(n) is random along paths, so A* averages out overestimates",
+    "g(n) never increases when stepping to neighbors",
+    "f(n) is non-decreasing along any path and popped nodes appear in non-decreasing f-order, so the first time any state n is popped its optimal cost g*(n) has already been found"
+   ],
+   "correct_index": 3,
+   "explanation": "Consistency ensures f(child) = g(n) + c(n, child) + h(child) >= g(n) + h(n) = f(n); thus no unexplored path can later produce a lower f to an already expanded node, ensuring optimality on first pop.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slides 18, 25-27"
+  },
+  {
+   "id": "AI-089",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 3,
+   "stem": "Given two admissible heuristics h1 and h2, why is the convex combination h_avg(n) = 0.4 * h1(n) + 0.6 * h2(n) guaranteed admissible whereas the sum h_sum(n) = h1(n) + h2(n) is NOT guaranteed admissible?",
+   "options": [
+    "Because 0.4*h1 + 0.6*h2 <= 0.4*h* + 0.6*h* = h*(n), whereas h1 + h2 can reach up to 2*h*(n) and overestimate the optimal cost",
+    "Because adding two heuristics always violates non-negativity",
+    "Because convex combinations always satisfy consistency while max() never does",
+    "Because multiplying any heuristic by a fraction below 1 makes it equal to h*"
+   ],
+   "correct_index": 0,
+   "explanation": "Since h1 <= h* and h2 <= h*, any weighted average with non-negative weights summing to 1 stays <= h*, whereas summing two admissible heuristics can exceed h*(n) unless their subproblems are disjoint.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slides 21, 33"
+  },
+  {
+   "id": "AI-090",
+   "topic": "A* Search, Admissibility, and Consistency",
+   "difficulty": 3,
+   "stem": "Empirical comparisons on 12-step 8-puzzle instances (cited in Lecture 6) show Uniform-Cost Search expanding roughly 3.6 million nodes, A* with Misplaced Tiles expanding 227 nodes, and A* with Manhattan Distance expanding only 73 nodes. What explains this dramatic shrinkage?",
+   "options": [
+    "Manhattan distance intentionally skips half of the puzzle actions at every step",
+    "Because Manhattan distance dominates Misplaced Tiles (h2 >= h1 >= 0), it raises f(n) closer to C* on off-optimal branches, shrinking the f <= C* contour exponentially",
+    "UCS does not use an explored set in the 8-puzzle whereas A* does",
+    "Manhattan distance evaluates goals on generation rather than expansion"
+   ],
+   "correct_index": 1,
+   "explanation": "A* expands nodes whose f(n) = g(n) + h(n) falls below C*; tightening h(n) upward keeps off-track subtrees above C* and cuts effective branching drastically.",
+   "source": "Slides/Week 05/Lecture 06.pdf, Slide 30"
+  },
+  {
+   "id": "AI-091",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 1,
+   "stem": "In the formal specification of a deterministic two-player zero-sum game, what does Terminal-Test(s) determine?",
+   "options": [
+    "The maximum branching factor allowed for opponent moves",
+    "The exact heuristic evaluation score of every midgame position",
+    "Whether the game has ended in state s",
+    "Which player moves next from non-terminal state s"
+   ],
+   "correct_index": 2,
+   "explanation": "Terminal-Test(s) returns true when game state s is an end-of-game state where Utility(s, p) is defined and no further moves occur.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 17"
+  },
+  {
+   "id": "AI-092",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 1,
+   "stem": "What assumption does standard Minimax make about the opponent (MIN) during game tree search?",
+   "options": [
+    "MIN selects legal moves uniformly at random",
+    "MIN always cooperates to maximize MAX's final score",
+    "MIN plays optimally to minimize MAX's utility at every turn",
+    "MIN can look ahead only 1 ply regardless of tree depth"
+   ],
+   "correct_index": 2,
+   "explanation": "Minimax is a worst-case adversarial algorithm assuming MIN always chooses the action that yields the lowest backed-up value for MAX.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slides 23-24"
+  },
+  {
+   "id": "AI-093",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 1,
+   "stem": "For a game tree with uniform branching factor b and maximum depth m, what are the time and space complexities of exhaustive unpruned Minimax?",
+   "options": [
+    "Time O(b * m), Space O(b^m)",
+    "Time O(b^(m/2)), Space O(b * m)",
+    "Time O(b^m), Space O(b^m)",
+    "Time O(b^m), Space O(b * m)"
+   ],
+   "correct_index": 3,
+   "explanation": "Because Minimax performs a depth-first traversal of the full game tree, it explores all O(b^m) nodes in time while needing only O(bm) space for the active DFS stack.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 25"
+  },
+  {
+   "id": "AI-094",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 2,
+   "stem": "A 2-ply game tree has MAX at the root with three moves M1, M2, M3, each leading to a MIN node with terminal leaf utilities M1 -> [6, 11, 9], M2 -> [4, 15, 7], and M3 -> [8, 5, 10]. What are the backed-up Minimax value and optimal opening move for MAX?",
+   "options": [
+    "Value 6 via M1",
+    "Value 15 via M2",
+    "Value 5 via M3",
+    "Value 10 via M3"
+   ],
+   "correct_index": 0,
+   "explanation": "Each MIN node picks its minimum child: min(M1)=6, min(M2)=4, min(M3)=5. The MAX root then takes max(6, 4, 5) = 6 by choosing M1.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slides 23-24"
+  },
+  {
+   "id": "AI-095",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 2,
+   "stem": "When chess or Go trees are too deep to reach terminal states, Minimax stops at a cutoff depth and calls an evaluation function Eval(s). Why should Eval(s) ideally be applied only at quiescent positions?",
+   "options": [
+    "Because evaluation functions return infinity at odd depths",
+    "Because Eval(s) is undefined unless alpha equals beta",
+    "Because quiescent states always have branching factor 1",
+    "Because evaluating a position mid-exchange (such as right after capturing a queen before an immediate recapture) yields wildly misleading scores"
+   ],
+   "correct_index": 3,
+   "explanation": "Non-quiescent positions with pending captures or major tactical swings distort heuristic scores at an artificial horizon; quiescence search extends noisy tactical sequences until the board settles.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slides 33-34"
+  },
+  {
+   "id": "AI-096",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 2,
+   "stem": "How does generalized Minimax extend from two-player zero-sum games to a 3-player game where players do not strictly sum to zero?",
+   "options": [
+    "Two of the players are merged into a single deterministic chance node",
+    "Terminal nodes store a 3-element utility vector (u1, u2, u3), and each player's turn backs up the vector maximizing its own component",
+    "Scalar utilities are summed across all three players before taking the minimum",
+    "Player 3 always minimizes the sum of Player 1 and Player 2 regardless of its own payoff"
+   ],
+   "correct_index": 1,
+   "explanation": "In multi-player non-zero-sum games, each node carries a tuple of payoffs (one per player), and at player i's node that player selects the child tuple whose i-th coordinate is largest.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 29"
+  },
+  {
+   "id": "AI-097",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 2,
+   "stem": "In the multi-agent Pac-Man implementation (Lab 6) with 1 Pac-Man (agentIndex 0) and 2 ghosts (agentIndex 1 and 2), how is search depth tracked across plies?",
+   "options": [
+    "Depth increments on every single ghost move",
+    "Depth increments by 1 only when agentIndex wraps around back to 0 (after Pac-Man and both ghosts have acted)",
+    "Depth stays constant at 0 until a terminal food pellet is eaten",
+    "Each ghost doubles the current depth parameter"
+   ],
+   "correct_index": 1,
+   "explanation": "Lab 6 defines one full ply (depth increment) as one Pac-Man turn followed by turns from every ghost; thus nextAgent = (agentIndex + 1) % numAgents, and depth advances only when nextAgent == 0.",
+   "source": "Lab Tasks/Week 06/Lab 06.pdf, Pages 4-5"
+  },
+  {
+   "id": "AI-098",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 2,
+   "stem": "In Lab 6's trappedClassic Pac-Man layout where a ghost inevitably blocks the corridor, why does an optimal Minimax Pac-Man intentionally walk directly into the approaching ghost rather than waiting passively?",
+   "options": [
+    "Because walking into a ghost resets the Minimax depth limit",
+    "Because each surviving time step incurs a living score penalty (-1 per turn), so losing immediately loses fewer points than lingering before dying",
+    "Because Minimax assumes ghosts move away from Pac-Man when approached",
+    "Because Pac-Man's evaluation function assigns +500 to ghost collisions"
+   ],
+   "correct_index": 1,
+   "explanation": "Since optimal ghost play guarantees Pac-Man will die regardless, enduring extra turns adds -1 per step to the final score; thus Minimax terminates the game promptly to minimize the penalty.",
+   "source": "Lab Tasks/Week 06/Lab 06.pdf, Page 8"
+  },
+  {
+   "id": "AI-099",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 3,
+   "stem": "Why do the optimal move choices of pure deterministic Minimax remain unchanged if every terminal utility value u is transformed by g(u) = u^3 + 100 (or any strictly increasing monotonic function)?",
+   "options": [
+    "Because any strictly increasing function preserves pairwise ordering (x > y implies g(x) > g(y)), leaving every min and max comparison identical",
+    "Because Minimax automatically divides all leaf scores by their maximum",
+    "Because monotonic transformations collapse all leaf values to 0 or 1",
+    "Because cube transforms turn MIN nodes into MAX nodes"
+   ],
+   "correct_index": 0,
+   "explanation": "Minimax only compares terminal values with max and min operators without taking weighted averages, so any order-preserving (strictly monotonic) rescaling leaves the chosen actions invariant.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slide 14"
+  },
+  {
+   "id": "AI-100",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 3,
+   "stem": "A chess Minimax engine uses depth limit 4 with a static material-weighted linear evaluation function Eval(s), and misses a mate-in-3 threat hidden just beyond depth 4 by delaying a harmless pawn push. What structural limitation of bounded-depth Minimax is occurring here?",
+   "options": [
+    "Branch-and-bound pruning deleted the winning branch",
+    "The horizon effect: pushing an unavoidable bad outcome just beyond the fixed depth limit makes a losing line appear favorable at cutoff",
+    "Space complexity exceeded O(bm) and truncated the search tree",
+    "Quiescence search can only run on zero-sum games with chance nodes"
+   ],
+   "correct_index": 1,
+   "explanation": "Fixed depth cutoffs suffer from the horizon effect when temporary delaying tactics push catastrophic threats past the search boundary, tricking the static evaluation function at the cutoff frontier.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slides 33-34; Mid Semester Exams (Problem & Solution) (08).jpg"
+  },
+  {
+   "id": "AI-101",
+   "topic": "Adversarial Search and Minimax",
+   "difficulty": 3,
+   "stem": "In a depth-limited Pac-Man Minimax agent, why must true terminal states (winning all pellets or colliding with a ghost) use extreme utility anchors well outside the range of midgame feature scores?",
+   "options": [
+    "So the agent never prefers prolonging a dangerous non-terminal loop with slightly positive pellet proximity over an assured terminal win, nor prefers colliding with a ghost over a small midgame penalty",
+    "Because Minimax requires all leaf scores to be strictly negative integers",
+    "Because Python's max() operator ignores floating-point evaluation outputs",
+    "So that depth increments twice on terminal states"
+   ],
+   "correct_index": 0,
+   "explanation": "If a heuristic evaluation score on a losing or risky non-terminal board exceeds a terminal win or falls below a collision loss, Minimax can actively choose defeat or avoid winning; terminal payoffs must dominate heuristic bounds.",
+   "source": "Lab Tasks/Week 06/Lab 06.pdf, Pages 4-5; Lab Tasks/Week 08/Lab 08.pdf, Page 2"
+  },
+  {
+   "id": "AI-102",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 1,
+   "stem": "During Alpha-Beta search, what do the parameters alpha and beta track along the current root-to-node path?",
+   "options": [
+    "alpha is the remaining depth limit; beta is the maximum branching factor",
+    "alpha is the heuristic admissibility constant; beta is the step discount factor",
+    "alpha is the number of pruned subtrees; beta is the total leaves visited",
+    "alpha is the best (highest) value already guaranteed to MAX; beta is the best (lowest) value already guaranteed to MIN"
+   ],
+   "correct_index": 3,
+   "explanation": "Alpha tracks MAX's highest guaranteed lower bound along the path so far, and beta tracks MIN's lowest guaranteed upper bound along the path so far.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 38"
+  },
+  {
+   "id": "AI-103",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 1,
+   "stem": "Suppose Alpha-Beta search is currently evaluating a MIN node whose running best value is v, while MAX at an ancestor already guarantees alpha. Under standard strict pruning (as required in Lab 6), when does the MIN node stop evaluating remaining children and prune?",
+   "options": [
+    "Whenever v > alpha",
+    "Whenever v < beta",
+    "Whenever beta == infinity",
+    "Whenever v < alpha"
+   ],
+   "correct_index": 3,
+   "explanation": "A MIN node can only decrease or keep its value v as more children are checked; once v < alpha, MAX will never steer play into this MIN node because MAX already has an ancestor option worth alpha.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 40; Lab Tasks/Week 06/Lab 06.pdf, Pages 6-7"
+  },
+  {
+   "id": "AI-104",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 1,
+   "stem": "How does the root decision value computed by Alpha-Beta pruning compare to the value computed by exhaustive Minimax on any finite deterministic zero-sum game tree?",
+   "options": [
+    "Alpha-Beta always produces the exact same root minimax value as unpruned Minimax",
+    "Alpha-Beta produces an approximate heuristic bound within 10% of Minimax",
+    "Alpha-Beta changes the root value whenever more than 25% of leaves are pruned",
+    "Alpha-Beta matches Minimax only at even search depths"
+   ],
+   "correct_index": 0,
+   "explanation": "Alpha-Beta prunes only branches that are provably incapable of altering the optimal minimax choice at any ancestor node, guaranteeing the exact same root value.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 35"
+  },
+  {
+   "id": "AI-105",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 2,
+   "stem": "Run left-to-right Alpha-Beta pruning on a 2-ply tree where root MAX has children M1, M2, M3 (each a MIN node) with left-to-right terminal leaves M1 -> [6, 11, 9], M2 -> [4, 15, 7], and M3 -> [8, 5, 10]. Which leaves are pruned?",
+   "options": [
+    "11, 9, and 15",
+    "15 and 7 only",
+    "15, 7, and 10",
+    "No leaves are pruned"
+   ],
+   "correct_index": 2,
+   "explanation": "M1 evaluates to 6 (setting alpha = 6), so M2 prunes 15 and 7 right after leaf 4 (< 6) and M3 checks 8 then prunes 10 after leaf 5 (< 6). Thus three leaves (15, 7, 10) are pruned.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slides 37-42"
+  },
+  {
+   "id": "AI-106",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 2,
+   "stem": "Using the same tree values as before, suppose the children within each MIN node are reordered worst-first (from MIN's view) as M1 -> [9, 11, 6], M2 -> [7, 15, 4], and M3 -> [10, 5, 8]. Running left-to-right Alpha-Beta pruning, how many leaves are evaluated and which leaf is pruned?",
+   "options": [
+    "6 leaves evaluated; 15, 7, and 8 pruned",
+    "7 leaves evaluated; 4 and 8 pruned",
+    "9 leaves evaluated; 0 leaves pruned",
+    "8 leaves evaluated; only leaf 8 in M3 is pruned"
+   ],
+   "correct_index": 3,
+   "explanation": "M1 evaluates [9, 11, 6] to set alpha = 6, while M2 must inspect 7, 15, and 4 (no sibling remains after 4 to prune). M3 inspects 10 (> 6) and 5 (< 6), pruning only the final leaf 8 so 8 leaves are evaluated.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 43"
+  },
+  {
+   "id": "AI-107",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 2,
+   "stem": "Under ideal move ordering (exploring each player's strongest reply first), how does Alpha-Beta pruning improve the worst-case time complexity O(b^m) of Minimax?",
+   "options": [
+    "It reduces time complexity to O(b * m), making it linear in depth",
+    "It reduces time complexity to O(m^2)",
+    "It halves the branching factor to O((b/2)^m)",
+    "It reduces time complexity to O(b^(m/2)), roughly doubling the search depth solvable within the same time budget"
+   ],
+   "correct_index": 3,
+   "explanation": "With optimal move ordering, Alpha-Beta examines O(b^(m/2)) nodes instead of O(b^m), allowing twice as many plies for a fixed computational budget.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 43"
+  },
+  {
+   "id": "AI-108",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 2,
+   "stem": "In Lab 6's multi-agent Pac-Man Alpha-Beta implementation (1 MAX Pac-Man and 2 MIN ghosts), how do alpha and beta flow between Ghost 1 and Ghost 2 within the same ply?",
+   "options": [
+    "Ghost 1 passes its updated beta bound downward to Ghost 2 without resetting beta to +infinity, because both ghosts act as consecutive MIN layers",
+    "Ghost 2 swaps alpha and beta with each other before recursing",
+    "Ghost 1 resets both alpha and beta to zero before calling Ghost 2",
+    "Ghost 2 always acts as a MAX node to alternate strictly with Ghost 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Consecutive MIN agents share the goal of lowering MAX's value; therefore Ghost 1 passes (alpha, beta) down to Ghost 2 while narrowing beta = min(beta, v) across its own moves.",
+   "source": "Lab Tasks/Week 06/Lab 06.pdf, Page 6"
+  },
+  {
+   "id": "AI-109",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 2,
+   "stem": "Why did Lab 6 warn students NOT to reorder successor lists arbitrarily when matching the Pac-Man autograder's Alpha-Beta pruned node counts?",
+   "options": [
+    "Because reordering successor actions changes the true minimax root value",
+    "Because the amount of Alpha-Beta pruning depends directly on the order in which branches are visited, changing which nodes get explored",
+    "Because Python lists cannot be sorted when game states contain walls",
+    "Because Pac-Man legal actions are always unordered sets with size 1"
+   ],
+   "correct_index": 1,
+   "explanation": "While move ordering never alters the final minimax root value, visiting different branches first changes how early alpha/beta bounds tighten and therefore changes which subtrees are pruned.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 43; Lab Tasks/Week 06/Lab 06.pdf, Page 7"
+  },
+  {
+   "id": "AI-110",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 3,
+   "stem": "Consider a 2-ply tree where MAX has two moves M1 -> [5, 8] and M2 -> [5, 2]. After evaluating M1 (min = 5, setting alpha = 5), M2 checks its first child leaf 5. How does Lab 6's strict rule (prune if v < alpha) behave compared to Lecture 7's non-strict rule (prune if v <= alpha)?",
+   "options": [
+    "Non-strict v <= alpha prunes leaf 2 at M2 (evaluating 3 leaves), whereas strict v < alpha does not prune on equality and evaluates leaf 2 (evaluating all 4 leaves)",
+    "Strict v < alpha prunes leaf 2, whereas non-strict v <= alpha evaluates all 4 leaves",
+    "Both rules prune leaf 2 and return root value 2",
+    "Both rules skip M1 entirely because 5 appears in both subtrees"
+   ],
+   "correct_index": 0,
+   "explanation": "At M2 after seeing 5, v equals alpha (5). Under v <= alpha, 5 <= 5 triggers pruning of leaf 2; under Lab 6's strict v < alpha, 5 < 5 is false, so leaf 2 is evaluated.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 40; Lab Tasks/Week 06/Lab 06.pdf, Pages 6-7"
+  },
+  {
+   "id": "AI-111",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 3,
+   "stem": "Why is pruning on equality (v <= alpha at MIN, v >= beta at MAX) mathematically sound for finding the root minimax value, yet deliberately disallowed in Lab 6?",
+   "options": [
+    "Because equality pruning alters the optimal numeric root value in 2-ply trees",
+    "Because equality pruning only works when step costs are negative",
+    "Because Lab 6 evaluates minimax strictly faster without inequality operators",
+    "Because if a branch ties alpha, it cannot strictly improve MAX's best score, so skipping remaining children preserves the root value; however, skipping ties alters visited node counts and suppresses discovering tied alternative moves"
+   ],
+   "correct_index": 3,
+   "explanation": "If MIN already guarantees a score <= alpha, MAX never gains from picking that MIN child, so the root value stays exact; Lab 6 enforces strict inequalities so every tied branch is inspected uniformly to match expected exploration traces.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 40; Lab Tasks/Week 06/Lab 06.pdf, Page 7"
+  },
+  {
+   "id": "AI-112",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 3,
+   "stem": "In a uniform 2-ply MAX-over-MIN game tree with 3 MIN nodes and 3 leaves each, suppose MAX visits its worst branch first (value 1) and improves monotonically (value 2, then 3), while each MIN node inspects its highest leaves before its lowest leaf. What happens to Alpha-Beta's speedup?",
+   "options": [
+    "Alpha-Beta still skips at least half of all leaves regardless of order",
+    "Alpha-Beta automatically switches to Expectimax",
+    "Alpha-Beta achieves O(b^(m/2)) time complexity",
+    "Zero leaves are pruned and Alpha-Beta degrades to O(b^m), examining every single leaf just like full Minimax"
+   ],
+   "correct_index": 3,
+   "explanation": "If alpha increases only at the end of each MIN subtree and MIN always encounters values exceeding alpha before its minimum at the very last leaf, no cutoff condition ever fires, resulting in zero pruning.",
+   "source": "Slides/Week 06/Lecture 07.pdf, Slide 43; Lab Tasks/Week 08/Lab 08.pdf, Page 2"
+  },
+  {
+   "id": "AI-113",
+   "topic": "Alpha-Beta Pruning",
+   "difficulty": 3,
+   "stem": "In the Tic-Tac-Toe game tree experiment (Open-Ended Lab 2), switching from plain Minimax to Alpha-Beta pruning dramatically cuts node expansions from the empty board yet leaves the computed game outcome unchanged as a draw (0). Why?",
+   "options": [
+    "Because Tic-Tac-Toe is non-deterministic so Alpha-Beta averages tied draws",
+    "Because Alpha-Beta evaluates every non-terminal draw at depth 2",
+    "Because optimal play from an empty 3x3 Tic-Tac-Toe board forces a draw, and Alpha-Beta only trims provably inferior branches without modifying optimal minimax values",
+    "Because Alpha-Beta turns MIN into a cooperative agent on 3x3 boards"
+   ],
+   "correct_index": 2,
+   "explanation": "With optimal play from both X and O, Tic-Tac-Toe has minimax value 0 (draw); Alpha-Beta accelerates discovery of that optimal line by pruning dominated branches while preserving exact minimax equivalence.",
+   "source": "Lab Tasks/Week 08/Lab 08 (Solution).docx"
+  },
+  {
+   "id": "AI-114",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 1,
+   "stem": "What third node type does Expectiminimax introduce alongside MAX and MIN nodes to handle randomness such as dice rolls or probabilistic opponent moves?",
+   "options": [
+    "Explored nodes that store closed states",
+    "Unary constraint nodes",
+    "Cutoff heuristic nodes",
+    "Chance nodes that compute the probability-weighted expected value sum of their children"
+   ],
+   "correct_index": 3,
+   "explanation": "Expectiminimax adds CHANCE nodes whose backed-up value equals the expected value sum over outcomes P(s') * V(s').",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slides 5, 15"
+  },
+  {
+   "id": "AI-115",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 1,
+   "stem": "Why does Lecture 8 describe applying worst-case Minimax against an opponent who actually moves suboptimally or randomly as Dangerous Pessimism?",
+   "options": [
+    "Because assuming the opponent will always find the worst-case refutation forces overly conservative choices that pass up rewarding plays against imperfect opponents",
+    "Because Minimax crashes if the opponent ever picks a random move",
+    "Because Minimax ignores utility values at terminal leaves",
+    "Because Minimax takes exponential space O(b^m) against random agents"
+   ],
+   "correct_index": 0,
+   "explanation": "Treating a non-optimal or probabilistic opponent as an all-seeing adversary makes the agent overly timid (Dangerous Pessimism), rejecting favorable expected-value opportunities.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slide 3; Mid Semester Exams (Problem & Solution) (01).jpg"
+  },
+  {
+   "id": "AI-116",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 1,
+   "stem": "When implementing ExpectimaxAgent for Pac-Man in Lab 7 where ghosts pick uniformly among legal moves, why was floating-point division explicitly emphasized over integer truncation?",
+   "options": [
+    "Because Pac-Man positions are stored as complex numbers",
+    "Because integer division truncates fractional expected values (such as 1/3 or 1/2 weights), distorting comparisons between nearly tied actions",
+    "Because Python lists only accept floats as loop counters",
+    "Because ghosts move diagonally by fractional steps"
+   ],
+   "correct_index": 1,
+   "explanation": "Chance-node averages require accurate floating-point weights (like 1.0 / len(actions)); integer floor division rounds small differences down and corrupts expected-utility comparisons.",
+   "source": "Lab Tasks/Week 07/Lab 07.pdf, Page 2"
+  },
+  {
+   "id": "AI-117",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 2,
+   "stem": "At the root MAX node, an Expectimax agent compares three options: Action A gives a guaranteed 6; Action B gives 10 with probability 0.50 and 0 with probability 0.50; Action C gives 20 with probability 0.25 and 2 with probability 0.75. Which action does Expectimax select and with what expected value?",
+   "options": [
+    "Action A with value 6.0",
+    "Action B with value 5.0",
+    "Action C with value 6.5",
+    "Action B with value 10.0"
+   ],
+   "correct_index": 2,
+   "explanation": "EV(A) = 6.0, EV(B) = 0.5*10 + 0.5*0 = 5.0, and EV(C) = 0.25*20 + 0.75*2 = 5.0 + 1.5 = 6.5, so Expectimax chooses Action C.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slides 5-9"
+  },
+  {
+   "id": "AI-118",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 2,
+   "stem": "In Lab 7's trappedClassic Pac-Man benchmark against a randomly moving ghost, why does ExpectimaxAgent win roughly 50% of games while AlphaBetaAgent wins 0%?",
+   "options": [
+    "Expectimax searches twice as deep as AlphaBetaAgent in the same time",
+    "AlphaBetaAgent assumes the ghost plays optimally to trap Pac-Man and prematurely commits suicide to save step penalties, whereas Expectimax models the ghost's random missteps and waits for an escape opening",
+    "AlphaBetaAgent skips legal moves on odd depths",
+    "Expectimax disables ghost collision penalties in the game engine"
+   ],
+   "correct_index": 1,
+   "explanation": "Because the ghost is random rather than adversarial, there is roughly a 50% chance it leaves the exit open; AlphaBeta pessimistically assumes defeat is inevitable and dies early, whereas Expectimax stays alive to exploit the ghost's mistakes.",
+   "source": "Lab Tasks/Week 07/Lab 07.pdf, Page 3"
+  },
+  {
+   "id": "AI-119",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 2,
+   "stem": "What hazard does Lecture 8 call Dangerous Optimism in adversarial decision making?",
+   "options": [
+    "Using an underestimate heuristic inside A* search",
+    "Assuming a smart adversarial opponent moves randomly (Expectimax), causing the agent to expose itself to traps that a rational opponent will ruthlessly exploit",
+    "Pruning branches too early with Alpha-Beta on even depths",
+    "Assigning utility 0 to terminal draw states"
+   ],
+   "correct_index": 1,
+   "explanation": "If you use Expectimax against an intelligent adversary who actually minimizes your score, your agent wrongly averages over blunders the opponent will never make, leading to catastrophic losses.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slide 4"
+  },
+  {
+   "id": "AI-120",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 2,
+   "stem": "In a stochastic dice game (like Open-Ended Lab 2's Hold-or-Roll turn), a player currently holds 15 turn points and can either Hold (banking 15 with certainty) or Roll a fair 6-sided die where 1 loses all turn points (value 0) while 2 through 6 add their face value to 15 (terminal for this decision). What is the expected value of Rolling vs. Holding?",
+   "options": [
+    "Holding gives 15.0; Rolling gives 15.83, so Rolling has higher expected value",
+    "Holding gives 15.0; Rolling gives 12.5, so Holding is better",
+    "Holding gives 15.0; Rolling gives 18.0, so Rolling is better",
+    "Both actions have identical expected value 15.0"
+   ],
+   "correct_index": 0,
+   "explanation": "Rolling yields (1/6)*0 + (1/6)*(17 + 18 + 19 + 20 + 21) = 95 / 6 = 15.83, exceeding Holding's guaranteed 15.0.",
+   "source": "Lab Tasks/Week 08/Lab 08.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-121",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 3,
+   "stem": "Why can standard Alpha-Beta pruning NOT prune children of a CHANCE node in Expectimax if leaf utilities are completely unbounded?",
+   "options": [
+    "Because CHANCE nodes alternate between MAX and MIN on every sibling",
+    "Because until the last unexplored outcome of a CHANCE node is seen, its arbitrarily large (or small) utility weighted by nonzero probability could swing the average past any threshold",
+    "Because expected values can never be compared to alpha or beta",
+    "Because CHANCE nodes always have infinite branching factor"
+   ],
+   "correct_index": 1,
+   "explanation": "An unexamined branch of a chance node with probability p > 0 could contribute +infinity or -infinity if utilities are unbounded, making any partial average inconclusive without known [U_min, U_max] bounds.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slides 11-12"
+  },
+  {
+   "id": "AI-122",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 3,
+   "stem": "Compare deterministic choice A (utility 6) and lottery B (0.5 chance of 10, 0.5 chance of 0). Under original utilities, Expectimax prefers A (6.0 > 5.0). What happens under a positive affine transform g(u) = 3u - 4 versus a nonlinear strictly increasing transform h(u) = u^2?",
+   "options": [
+    "Both g(u) and h(u) preserve A > B because both are strictly increasing on non-negative numbers",
+    "g(u) flips the choice to B, while h(u) preserves A",
+    "g(u) reverses to B because multiplying by 3 scales variance, while h(u) preserves A",
+    "Positive affine g(u) preserves A > B (14.0 > 11.0), whereas nonlinear h(u) = u^2 reverses the preference to B (36.0 < 50.0)"
+   ],
+   "correct_index": 3,
+   "explanation": "Expected value is linear, so positive affine transforms (Au + B, A > 0) preserve preference orderings (14 > 11). Nonlinear transforms like u^2 distort risk trade-offs: 6^2 = 36 while 0.5*(10^2) + 0.5*0 = 50, flipping the choice to B.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slide 14"
+  },
+  {
+   "id": "AI-123",
+   "topic": "Stochastic Games and Expectiminimax",
+   "difficulty": 3,
+   "stem": "Why must leaf evaluation scores in Expectiminimax represent meaningful quantitative magnitudes (such as proportional to win probabilities) rather than arbitrary rank numbers like 1, 2, 1000?",
+   "options": [
+    "Because CHANCE nodes form linear probability-weighted averages, so arbitrary gaps between leaf numbers directly control whether risky gambles look worthwhile",
+    "Because CHANCE nodes require leaf scores to sum to 1.0",
+    "Because Expectiminimax ignores probabilities whenever scores exceed 100",
+    "Because integer ranks prevent floating-point division in Python"
+   ],
+   "correct_index": 0,
+   "explanation": "Unlike Minimax, which only compares rankings, Expectiminimax multiplies utilities by probabilities and adds them; inflating one rare reward from 10 to 1000 artificially justifies huge risks.",
+   "source": "Slides/Week 07/Lecture 08.pdf, Slide 14"
+  },
+  {
+   "id": "AI-124",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 1,
+   "stem": "In formal notation, what three components make up a Constraint Satisfaction Problem (CSP) = (X, D, C)?",
+   "options": [
+    "States, actions, and path costs",
+    "Variables X, value domains D for each variable, and constraints C restricting allowed combinations of values",
+    "Nodes, heuristics, and explored sets",
+    "Prior probabilities, transition matrices, and emission likelihoods"
+   ],
+   "correct_index": 1,
+   "explanation": "A CSP consists of a set of variables X, a domain D_i of possible values for each X_i, and a set of constraints C specifying legal tuples over variable subsets.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 3"
+  },
+  {
+   "id": "AI-125",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 1,
+   "stem": "In CSP terminology, how does a consistent assignment differ from a solution?",
+   "options": [
+    "A consistent assignment violates no constraints over its currently assigned variables, whereas a solution must be both consistent and complete (assigning every variable)",
+    "A consistent assignment assigns every variable ignoring constraints, whereas a solution leaves half unassigned",
+    "A consistent assignment applies only to binary CSPs, whereas a solution applies only to unary CSPs",
+    "There is no distinction; every partial assignment is a valid solution"
+   ],
+   "correct_index": 0,
+   "explanation": "Consistency means no constraint is broken so far (possibly partial), completeness means all variables are assigned, and a solution is an assignment that is both complete and consistent.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 4"
+  },
+  {
+   "id": "AI-126",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 1,
+   "stem": "How does a CSP state representation differ fundamentally from standard search algorithms like BFS and A*?",
+   "options": [
+    "Standard search inspects individual variable domains inside states, whereas CSPs treat states as opaque numbers",
+    "Standard search treats each state as an atomic black box tested by a domain-specific goal function, whereas CSPs use a factored representation of variables and explicit constraints",
+    "CSPs forbid backtracking and only run breadth-first sweeps",
+    "Standard search uses constraints while CSPs use path costs g(n)"
+   ],
+   "correct_index": 1,
+   "explanation": "CSPs leverage factored state structure (variables + constraints), allowing general-purpose inference, constraint propagation, and variable ordering heuristics that atomic search cannot exploit.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 5"
+  },
+  {
+   "id": "AI-127",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 1,
+   "stem": "Which type of CSP constraint involves three or more variables simultaneously, such as Alldiff(X1, X2, X3, X4) requiring all four variables to hold distinct values?",
+   "options": [
+    "Unary constraint",
+    "Binary constraint",
+    "Continuous linear constraint",
+    "Higher-order (global) constraint"
+   ],
+   "correct_index": 3,
+   "explanation": "Unary constraints restrict 1 variable, binary constraints link 2 variables, and constraints involving 3 or more variables (or arbitrary sets like Alldiff) are higher-order / global constraints.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 9"
+  },
+  {
+   "id": "AI-128",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 2,
+   "stem": "If a naive depth-first search over n CSP variables of domain size d allows picking ANY unassigned variable as the next branch at every step, it generates O(n! * d^n) leaves. What property of CSPs allows backtracking search to fix one single variable per depth level and reduce the tree to d^n leaves?",
+   "options": [
+    "Variable assignments are commutative: assigning X=a then Y=b yields the same partial assignment regardless of order",
+    "All CSP domains automatically shrink to size 1 after depth 1",
+    "Binary constraints are always symmetric equality constraints",
+    "Backtracking deletes all constraints after checking the root node"
+   ],
+   "correct_index": 0,
+   "explanation": "Because the order in which variables receive values does not affect the resulting partial assignment (commutativity), each tree level needs to branch on values for only one variable rather than all n! variable orders.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 16-17"
+  },
+  {
+   "id": "AI-129",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 2,
+   "stem": "Consider a 4-variable map coloring CSP with variables A, B, C, D and domain {Red, Green, Blue} for each. Suppose A, B, and C form a triangle (A != B, B != C, A != C) and D connects only to C (C != D). How many distinct valid complete colorings exist?",
+   "options": [
+    "6",
+    "8",
+    "24",
+    "12"
+   ],
+   "correct_index": 3,
+   "explanation": "A has 3 color choices, B has 2 choices (different from A), C has 1 remaining choice (different from A and B), and D has 2 choices (different from C): 3 * 2 * 1 * 2 = 12 complete solutions.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 6-7; Lab Tasks/Week 10/Lab 10.pdf, Page 3"
+  },
+  {
+   "id": "AI-130",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 2,
+   "stem": "In the N-Queens CSP formulation from Lab 9, each variable board[row] stores the column index of the queen in that row with domain {0, 1, ..., N-1}. What structural benefit does this representation provide before any search begins?",
+   "options": [
+    "It guarantees no two queens ever share a diagonal",
+    "It prevents two queens from ever being placed in the same row, shrinking 8-queens from C(64, 8) combinations down to 8^8 assignments",
+    "It turns the problem into a unary CSP with zero pairwise constraints",
+    "It guarantees AC-3 solves 8-queens with zero backtracking"
+   ],
+   "correct_index": 1,
+   "explanation": "Storing one column number per row enforces the row-uniqueness constraint implicitly by construction, leaving only column and diagonal constraints to check during backtracking.",
+   "source": "Lab Tasks/Week 09/Lab 09 Helping Material.pdf, Page 2"
+  },
+  {
+   "id": "AI-131",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 2,
+   "stem": "In the Australia map coloring CSP (Assignment 2) with 3 colors {Red, Green, Blue}, why is 2-coloring impossible on the mainland while Tasmania (T) adds no chromatic difficulty?",
+   "options": [
+    "Because SA forms odd triangles with adjacent states (like WA-NT-SA), requiring at least 3 colors, whereas T has degree 0 (no border constraints with any mainland state)",
+    "Because Tasmania has degree 5 and forces 4 colors",
+    "Because WA and NSW share a border requiring 4 distinct colors",
+    "Because T must always be assigned Red by a unary constraint"
+   ],
+   "correct_index": 0,
+   "explanation": "Adjacent mainland regions form 3-cliques around South Australia (WA-NT-SA, NT-Q-SA, Q-NSW-SA, NSW-V-SA), forcing chromatic number >= 3; Tasmania is disconnected (degree 0) and can independently take any of the 3 colors.",
+   "source": "Assignments/Assignment 02 (Solution).docx; Slides/Week 08/Lecture 09.pdf, Slide 6"
+  },
+  {
+   "id": "AI-132",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 3,
+   "stem": "When formulating the cryptarithmetic puzzle SEND + MORE = MONEY as a CSP (as in Quiz 4), why are auxiliary carry variables c1, c2, c3, c4 with domain {0, 1} commonly introduced?",
+   "options": [
+    "To increase every digit variable's domain from {0..9} to {0..15}",
+    "To convert the global 8-letter arithmetic equation into smaller local column-addition constraints (e.g., D + E = Y + 10*c1) and immediately deduce tight bounds like M = 1",
+    "Because Alldiff constraints also apply to carry variables",
+    "So that depth-first search can assign duplicate digits to S and M"
+   ],
+   "correct_index": 1,
+   "explanation": "Breaking the multi-column sum into individual column equations linked by binary carries {0,1} dramatically shrinks constraint arity and triggers immediate propagation (such as S+M+c3 >= 10 forcing leading digit M = 1).",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 9-12; Quizzes/Theory Quiz 04 (01).jpg"
+  },
+  {
+   "id": "AI-133",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 3,
+   "stem": "How does solving a continuous-domain CSP (such as airline scheduling bounds or linear inequalities over real time intervals) differ structurally from finite discrete CSPs?",
+   "options": [
+    "Continuous domains have infinitely many points and are typically handled using linear/convex optimization methods or interval propagation rather than enumerating discrete values one by one",
+    "Continuous CSPs cannot have constraints linking more than one variable",
+    "Continuous CSPs are always solved faster by naive table lookup",
+    "Discrete infinite CSPs cannot even be stated using implicit constraints"
+   ],
+   "correct_index": 0,
+   "explanation": "Unlike finite discrete CSPs where backtracking tries individual domain values, continuous-domain CSPs (especially linear constraints) use methods like linear programming, whereas infinite discrete domains rely on constraint-language abstractions.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 8"
+  },
+  {
+   "id": "AI-134",
+   "topic": "Constraint Satisfaction Problems Formulation and Backtracking",
+   "difficulty": 3,
+   "stem": "In an exam-scheduling CSP (like Lab Quiz 2) with 4 courses {AI, ML, DB, CN}, 3 time slots {9 AM, 11 AM, 2 PM}, and conflict edges (AI,ML), (AI,DB), (ML,DB), (ML,CN), (DB,CN), is a valid 3-slot schedule possible, and what happens if edge (AI,CN) is added?",
+   "options": [
+    "Impossible with 3 slots initially because 4 courses always need 4 slots",
+    "Valid initially only if AI and DB share the same slot; adding (AI,CN) changes nothing",
+    "Valid initially only because CN is disconnected from ML and DB",
+    "Valid initially because AI and CN can share a slot while ML and DB take the other two; adding (AI,CN) creates a 4-clique requiring at least 4 time slots"
+   ],
+   "correct_index": 3,
+   "explanation": "Without (AI,CN), AI and CN have no conflict and can share one slot (say 9 AM), leaving 11 AM and 2 PM for ML and DB. Adding (AI,CN) connects every pair (K4), making 3-coloring impossible.",
+   "source": "Quizzes/Lab Quiz 02 (Problem).pdf, Page 1"
+  },
+  {
+   "id": "AI-135",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 1,
+   "stem": "What rule defines the Minimum Remaining Values (MRV) variable-ordering heuristic in CSP backtracking search?",
+   "options": [
+    "Select the unassigned variable that has the largest number of remaining legal values in its domain",
+    "Select the unassigned variable with the fewest remaining legal values in its current domain (fail-first)",
+    "Select the value that rules out the fewest options for neighboring variables",
+    "Select variables strictly in alphabetical order"
+   ],
+   "correct_index": 1,
+   "explanation": "MRV (also called most constrained variable or fail-first) picks the variable with the smallest live domain so dead-end branches fail immediately rather than deep in the tree.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 21"
+  },
+  {
+   "id": "AI-136",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 1,
+   "stem": "When multiple unassigned variables tie under Minimum Remaining Values (MRV), how does the Degree heuristic break the tie?",
+   "options": [
+    "By choosing the variable involved in the fewest constraints overall",
+    "By choosing a random unassigned variable",
+    "By choosing the variable that appears in the most constraints with other remaining unassigned variables",
+    "By choosing the value with the smallest numerical index"
+   ],
+   "correct_index": 2,
+   "explanation": "The Degree heuristic selects the variable participating in the highest number of constraints with currently unassigned variables, pruning subsequent branching factors early.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 22"
+  },
+  {
+   "id": "AI-137",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 1,
+   "stem": "Given a chosen variable X to assign next, how does the Least Constraining Value (LCV) heuristic order the candidate values in X's domain?",
+   "options": [
+    "Try first the value that eliminates the fewest legal choices from neighboring unassigned variables",
+    "Try first the value that eliminates the maximum number of neighbor choices",
+    "Try values strictly from largest integer to smallest",
+    "Try first the value belonging to the most variables already assigned"
+   ],
+   "correct_index": 0,
+   "explanation": "LCV maximizes remaining flexibility for future assignments by ordering X's domain from least restrictive to most restrictive on neighbor domains.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 23"
+  },
+  {
+   "id": "AI-138",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 2,
+   "stem": "Why does standard CSP backtracking pair a fail-FIRST rule for choosing WHICH variable to assign (MRV) with a fail-LAST rule for choosing WHICH value to try (LCV)?",
+   "options": [
+    "Because all variables must eventually be assigned anyway (so hitting unavoidable dead ends immediately saves work), whereas only one valid value per variable is needed to reach a solution",
+    "Because MRV selects values and LCV selects variables",
+    "Because fail-first value ordering violates constraint propagation",
+    "Because LCV reduces the height of the search tree below n"
+   ],
+   "correct_index": 0,
+   "explanation": "Every variable must be assigned along any solution path, so spotting a forced failure early (MRV) prunes fruitless subtrees; conversely, only one value needs to succeed per variable, so trying the most flexible value first (LCV) avoids backtracking.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 21-23"
+  },
+  {
+   "id": "AI-139",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 2,
+   "stem": "What immediate action does Forward Checking take whenever backtracking tentatively assigns X = v?",
+   "options": [
+    "It deletes all constraints involving X permanently",
+    "It runs full AC-3 across every arc in the entire constraint graph",
+    "It removes values inconsistent with X = v from every unassigned neighbor of X, and backtracks immediately if any neighbor's domain becomes empty",
+    "It randomly reassigns already-fixed variables that conflict with X = v"
+   ],
+   "correct_index": 2,
+   "explanation": "Forward Checking inspects neighbors Y connected to X, deletes values in D_Y violating the constraint with X = v, and immediately triggers backtrack if any D_Y suffers domain wipeout.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 24"
+  },
+  {
+   "id": "AI-140",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 2,
+   "stem": "In the 3-color Australia map coloring CSP {Red, Green, Blue} with Forward Checking enabled, suppose WA = Red and NT = Green have already been assigned. Which variable does MRV select next, and why?",
+   "options": [
+    "T (Tasmania), because it has 3 colors left",
+    "Q (Queensland), because it borders NT and has 2 remaining colors",
+    "NSW, because it borders Q and SA",
+    "SA (South Australia), because it borders both WA and NT and has only 1 legal value (Blue) remaining"
+   ],
+   "correct_index": 3,
+   "explanation": "Since SA borders both WA (Red) and NT (Green), Forward Checking shrinks SA's domain to {Blue} (size 1), whereas Q keeps {Red, Blue} (size 2) and NSW, V, T keep size 3; MRV picks SA immediately.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 21-22; Assignments/Assignment 02 (Solution).docx"
+  },
+  {
+   "id": "AI-141",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 2,
+   "stem": "In Lab 10's 9x9 Sudoku solver benchmark, replacing fixed row-major variable ordering with Minimum Remaining Values (MRV) reduced recursive backtracking calls from 4,209 down to just 52. Why is MRV so dramatically effective on Sudoku?",
+   "options": [
+    "Because Sudoku has many almost-determined cells (size 1 or 2 domains) that MRV fills immediately without branching",
+    "Because MRV ignores 3x3 box constraints during recursion",
+    "Because MRV solves Sudoku using randomized min-conflicts swaps",
+    "Because MRV shrinks all 81 domains simultaneously in O(1) time before reading the puzzle"
+   ],
+   "correct_index": 0,
+   "explanation": "By always picking the blank cell with the fewest legal digits remaining, MRV forces unit-domain cells immediately and avoids branching wildly on unconstrained squares.",
+   "source": "Lab Tasks/Week 10/Lab 10.pdf, Pages 2-3; Lab 10 (Solution).docx"
+  },
+  {
+   "id": "AI-142",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 2,
+   "stem": "In a 4-engineer shift-scheduling CSP (Quiz 4 style) where Engineer 1 and Engineer 2 cannot share a shift and Engineer 1 is assigned Morning, what does Forward Checking do before recursing to the next variable?",
+   "options": [
+    "It copies Morning into Engineer 2's domain twice",
+    "It waits until all 4 engineers are assigned before checking if Engineer 1 equals Engineer 2",
+    "It removes Morning from Engineer 2's domain and restores it only if backtracking undoes Engineer 1 = Morning",
+    "It deletes Engineer 2 from the CSP permanently"
+   ],
+   "correct_index": 2,
+   "explanation": "Forward Checking immediately prunes conflicting values from unassigned neighbors and restores pruned domain values upon backtracking out of that branch.",
+   "source": "Quizzes/Theory Quiz 04 (03).jpg; Slides/Week 08/Lecture 09.pdf, Slide 24"
+  },
+  {
+   "id": "AI-143",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 3,
+   "stem": "Suppose in Australia 3-coloring with Forward Checking we assign WA = Red and Q = Green. Now both NT and SA have their domains reduced to {Blue}, yet NT borders SA (requiring NT != SA). Why does pure Forward Checking fail to detect this dead end right away?",
+   "options": [
+    "Because Forward Checking only removes values from domains of variables directly adjacent to the newly assigned variable, and never propagates constraints between two unassigned neighbors like NT and SA",
+    "Because Forward Checking ignores binary inequality constraints",
+    "Because NT and SA do not share a border on the constraint graph",
+    "Because MRV hides domain wipeouts until depth 7"
+   ],
+   "correct_index": 0,
+   "explanation": "Forward Checking checks only edges incident to the just-assigned variable; since neither NT nor SA is assigned yet, the conflict between D_NT = {Blue} and D_SA = {Blue} goes unnoticed until one of them is assigned.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 25-26"
+  },
+  {
+   "id": "AI-144",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 3,
+   "stem": "Why does Least Constraining Value (LCV) speed up finding the FIRST valid CSP solution, yet offer no asymptotic reduction in work when the task requires finding ALL valid solutions?",
+   "options": [
+    "Because LCV breaks completeness whenever two values tie",
+    "Because LCV only rearranges the order in which a variable's child subtrees are explored; finding all solutions must inspect every non-pruned child regardless of ordering",
+    "Because MRV disables LCV whenever all solutions are requested",
+    "Because LCV turns Forward Checking into local min-conflicts search"
+   ],
+   "correct_index": 1,
+   "explanation": "LCV reorders value branches at a node so a valid solution is encountered sooner, stopping early on first-solution search; enumerating every solution must traverse all viable values regardless of branch order.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 23; Assignments/Assignment 02 (Solution).docx"
+  },
+  {
+   "id": "AI-145",
+   "topic": "CSP Ordering Heuristics and Forward Checking",
+   "difficulty": 3,
+   "stem": "Why is MRV practically ineffective if paired with plain backtracking that leaves unassigned domains untouched until assignment time?",
+   "options": [
+    "Because MRV always chooses Tasmania first unless Forward Checking deletes Tasmania",
+    "Because plain backtracking only assigns integer domains",
+    "Because plain backtracking cannot compute variable degree",
+    "Because without Forward Checking (or arc consistency) updating unassigned neighbor domains dynamically, every unassigned variable still reports its full initial domain size, causing MRV to see uniform ties"
+   ],
+   "correct_index": 3,
+   "explanation": "MRV relies on dynamic domain sizes shrinking as assignments propagate; without Forward Checking or propagation pruning domains along the way, all unassigned variables retain full original sizes (aside from counting legal moves on the fly).",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 21, 24; Assignments/Assignment 02 (Solution).docx"
+  },
+  {
+   "id": "AI-146",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 1,
+   "stem": "In binary CSPs, when is the directed arc X -> Y considered arc-consistent?",
+   "options": [
+    "When X and Y have identical domain sizes",
+    "When at least one value x in D_X has a matching value y in D_Y",
+    "When for every value x in D_X there exists at least one allowed value y in D_Y satisfying the constraint between X and Y",
+    "When every value y in D_Y satisfies X = y"
+   ],
+   "correct_index": 2,
+   "explanation": "Directed arc X -> Y is consistent iff every remaining value x in X's domain has at least one supporting value y in Y's domain that satisfies the binary constraint.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 27"
+  },
+  {
+   "id": "AI-147",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 1,
+   "stem": "During the AC-3 algorithm, after revising arc (X, Y) removes one or more values from X's domain D_X, which arcs must be re-added to the propagation queue?",
+   "options": [
+    "All incoming arcs (Z, X) for neighbors Z != Y",
+    "All outgoing arcs (X, Z) from X to its neighbors",
+    "Only the single reversed arc (Y, X)",
+    "Every arc in the entire graph, including unaffected components"
+   ],
+   "correct_index": 0,
+   "explanation": "Shrinking D_X might eliminate the sole support for some neighbor Z in an incoming arc (Z, X), so every (Z, X) with Z != Y must be re-checked; Y itself triggered the check against remaining X values.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 28; Lab Tasks/Week 09/Lab 09.pdf, Page 4"
+  },
+  {
+   "id": "AI-148",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 1,
+   "stem": "How does the Min-Conflicts heuristic choose a move in local search for CSPs (such as solving million-queens)?",
+   "options": [
+    "It starts with all variables unassigned and picks the smallest domain first",
+    "It selects a conflicted variable randomly and assigns it the value that minimizes the total number of constraint violations across the current complete state",
+    "It applies AC-3 after every swap in O(n^3) time",
+    "It restarts from scratch whenever two queens threaten each other"
+   ],
+   "correct_index": 1,
+   "explanation": "Min-Conflicts operates in complete-state space: pick a variable currently involved in conflicts and move it to the domain value producing the fewest conflicts with all other variables.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 38-39"
+  },
+  {
+   "id": "AI-149",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 2,
+   "stem": "Apply AC-3 to the CSP with variables A in {1,2,3}, B in {1,2}, C in {2,3}, D in {2,3} and constraints A > B, B == C, C < D. What are the final arc-consistent domains?",
+   "options": [
+    "A: {2,3}, B: {1,2}, C: {2,3}, D: {2,3}",
+    "A: {3}, B: {2}, C: {2}, D: {2,3}",
+    "AC-3 detects an empty domain wipeout on C",
+    "A: {3}, B: {2}, C: {2}, D: {3}"
+   ],
+   "correct_index": 3,
+   "explanation": "Intersecting B in {1,2} and C in {2,3} through B == C forces B = 2 and C = 2. Then A > B (2) leaves A = {3}, and C (2) < D leaves D = {3}, yielding unique domains A:{3}, B:{2}, C:{2}, D:{3}.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 27-29; Quizzes/Theory Quiz 04 (02).jpg"
+  },
+  {
+   "id": "AI-150",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 2,
+   "stem": "Run AC-3 on X in {1,2,3}, Y in {2,3}, Z in {1,2,3}, W in {1,2} with constraints X < Y, Y != Z, Z <= W. Which values are pruned from the domains?",
+   "options": [
+    "X loses 3 and Z loses 3 (leaving X:{1,2}, Y:{2,3}, Z:{1,2}, W:{1,2})",
+    "Y loses 2 and W loses 1",
+    "X loses 2 and 3, causing wipeout on Y",
+    "No values are pruned from any variable"
+   ],
+   "correct_index": 0,
+   "explanation": "X < Y with max(Y)=3 forces X in {1,2} (pruning 3); Z <= W with max(W)=2 forces Z in {1,2} (pruning 3). Y != Z remains supported because each of {2,3} and {1,2} has at least two options, and W in {1,2} stays supported by Z=1.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 27-29"
+  },
+  {
+   "id": "AI-151",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 2,
+   "stem": "In 3-color Australia map coloring, suppose WA = Red and Q = Green are assigned, shrinking both D_NT and D_SA to {Blue}. Unlike Forward Checking, how does AC-3 detect failure immediately without branching on NT or SA?",
+   "options": [
+    "AC-3 removes Tasmania's domain first, triggering instant backtrack",
+    "AC-3 automatically switches the domain from 3 colors to 4 colors",
+    "AC-3 checks the arc (NT, SA) between the two unassigned neighbors; since Blue in D_NT lacks any different value in D_SA = {Blue}, D_NT wipes out to empty",
+    "AC-3 assigns WA = Blue instead of backtracking"
+   ],
+   "correct_index": 2,
+   "explanation": "Because AC-3 enforces consistency across arcs between unassigned variables too, revising (NT, SA) immediately reveals that the sole value Blue in NT has no legal partner in SA, catching the dead end before further search.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 26-28"
+  },
+  {
+   "id": "AI-152",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 2,
+   "stem": "In Lab 9's empirical comparison on N-Queens (such as N = 8), why does maintaining full AC-3 at every recursive step sometimes take MORE total wall-clock time than simpler Forward Checking even though AC-3 visits slightly fewer search nodes?",
+   "options": [
+    "Because AC-3 cannot detect empty domains in N-Queens",
+    "Because AC-3 re-checks many queued binary arcs across the whole board per assignment, incurring higher propagation overhead per node than Forward Checking's direct neighbor sweep",
+    "Because Forward Checking runs in O(1) constant time regardless of N",
+    "Because AC-3 turns N-Queens into a local random walk"
+   ],
+   "correct_index": 1,
+   "explanation": "While AC-3 prunes more aggressively, queueing and revising arcs iteratively across all pairs costs significantly more time per search node, which on weakly constrained problems like 8-queens outweighs the small node savings.",
+   "source": "Lab Tasks/Week 09/Lab 09.pdf, Pages 3-4; Lab 09 Helping Material.pdf, Page 3"
+  },
+  {
+   "id": "AI-153",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 3,
+   "stem": "Suppose a binary map-coloring CSP has 3 mutually adjacent variables A, B, C (A != B, B != C, A != C), each with initial domain {Red, Green}. What does AC-3 report after running to completion, and why does this expose a fundamental limit of arc consistency?",
+   "options": [
+    "AC-3 wipes out A's domain immediately and reports unsolvable",
+    "AC-3 shrinks all three domains down to {Red} and returns a conflict",
+    "AC-3 deletes no values at all (every domain stays {Red, Green} and is arc-consistent), yet the CSP actually has zero valid complete solutions",
+    "AC-3 adds Blue automatically to every domain to restore consistency"
+   ],
+   "correct_index": 2,
+   "explanation": "Every value in {Red, Green} has a valid partner in each pairwise neighbor independently, so AC-3 leaves all domains intact; however, satisfying all three inequalities simultaneously with only 2 colors is impossible, proving arc consistency does not guarantee global satisfiability.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 30"
+  },
+  {
+   "id": "AI-154",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 3,
+   "stem": "Local search using Min-Conflicts solves 1,000,000-queens in roughly 50 moves on average, yet why is Min-Conflicts generally NOT classified as complete?",
+   "options": [
+    "Because Min-Conflicts deletes constraints during search",
+    "Because Min-Conflicts can get trapped in local minima or flat plateaus where no single-variable change eliminates all remaining conflicts without random restarts or sideways steps",
+    "Because Min-Conflicts requires exponential memory O(d^n)",
+    "Because Min-Conflicts fails whenever n exceeds 100"
+   ],
+   "correct_index": 1,
+   "explanation": "As a greedy hill-climbing style local search over complete assignments, Min-Conflicts excels on sparse or under-constrained instances like N-queens but lacks a systematic backtracking stack and can stall in local optima.",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slides 38-40"
+  },
+  {
+   "id": "AI-155",
+   "topic": "Arc Consistency and Local Search for CSPs",
+   "difficulty": 3,
+   "stem": "Consider a binary CSP with n variables, c binary constraint edges (2c directed arcs), and maximum domain size d. What is the worst-case time complexity of AC-3?",
+   "options": [
+    "O(c * d)",
+    "O(d^n)",
+    "O(n^2 * d)",
+    "O(c * d^3), because each of the 2c directed arcs can be re-queued at most d times and each revision checks up to d^2 value pairs"
+   ],
+   "correct_index": 3,
+   "explanation": "In Revise(X, Y), checking each of up to d values in D_X against up to d values in D_Y takes O(d^2); an arc (X, Y) is re-enqueued only when D_Y loses a value (at most d times), giving 2c * d * d^2 = O(c * d^3).",
+   "source": "Slides/Week 08/Lecture 09.pdf, Slide 28"
+  },
+  {
+   "id": "AI-156",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 1,
+   "stem": "Which two fundamental axioms must hold for any valid discrete probability distribution P(X) over domain values x?",
+   "options": [
+    "Every P(x) > 0.5 and the product over all x equals 1",
+    "Every P(x) is negative and the sum equals 0",
+    "Every P(x) >= 0 (between 0 and 1) and the sum of P(x) over all values x equals 1",
+    "Every P(x) equals 1 / |X| regardless of evidence"
+   ],
+   "correct_index": 2,
+   "explanation": "Probability distributions assign non-negative weights (0 <= P(x) <= 1) to outcomes such that total probability mass sums to 1.",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 6"
+  },
+  {
+   "id": "AI-157",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 1,
+   "stem": "How many entries are in the complete joint probability distribution table for 4 random variables that each take 3 distinct values?",
+   "options": [
+    "12",
+    "64",
+    "81",
+    "27"
+   ],
+   "correct_index": 2,
+   "explanation": "For n variables each with domain size d, the joint distribution has d^n entries; here 3^4 = 81 entries.",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 7"
+  },
+  {
+   "id": "AI-158",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 1,
+   "stem": "Which equation accurately expresses Bayes' Rule for updating the probability of hypothesis X given evidence Y?",
+   "options": [
+    "P(X | Y) = P(X) * P(Y) / P(Y | X)",
+    "P(X | Y) = P(Y | X) * P(Y) / P(X)",
+    "P(X | Y) = P(Y | X) + P(X) - P(Y)",
+    "P(X | Y) = P(Y | X) * P(X) / P(Y)"
+   ],
+   "correct_index": 3,
+   "explanation": "From the product rule P(X, Y) = P(X | Y) P(Y) = P(Y | X) P(X), dividing by P(Y) gives Bayes' Rule: P(X | Y) = P(Y | X) P(X) / P(Y).",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 25"
+  },
+  {
+   "id": "AI-159",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 2,
+   "stem": "Given the joint distribution P(Weather, Traffic): P(Sun, Light)=0.45, P(Sun, Heavy)=0.15, P(Rain, Light)=0.10, P(Rain, Heavy)=0.30, what are the marginal probability P(Heavy) and conditional probability P(Rain | Heavy)?",
+   "options": [
+    "P(Heavy) = 0.45 and P(Rain | Heavy) = 2/3 (approx 0.667)",
+    "P(Heavy) = 0.30 and P(Rain | Heavy) = 0.30",
+    "P(Heavy) = 0.45 and P(Rain | Heavy) = 1/3 (approx 0.333)",
+    "P(Heavy) = 0.55 and P(Rain | Heavy) = 0.545"
+   ],
+   "correct_index": 0,
+   "explanation": "Summing out Weather gives P(Heavy) = 0.15 + 0.30 = 0.45. Conditioning then yields P(Rain | Heavy) = P(Rain, Heavy) / P(Heavy) = 0.30 / 0.45 = 2/3.",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slides 11-16"
+  },
+  {
+   "id": "AI-160",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 2,
+   "stem": "When computing a conditional query P(Q | E = e) from a full joint distribution table with hidden variables H, what three steps form the normalization trick?",
+   "options": [
+    "Multiply all entries by |H|, drop Q, and take the maximum entry",
+    "Sort entries by value, take the median, and subtract from 1",
+    "Select only rows matching E = e, sum out hidden variables H for each value of Q, and normalize the resulting vector so it sums to 1",
+    "Sum over E first, discard Q, and invert every entry"
+   ],
+   "correct_index": 2,
+   "explanation": "Inference by enumeration selects rows consistent with evidence E = e, marginalizes over hidden variables H to obtain unnormalized P(Q, e), and divides by their sum Z = P(e).",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slides 17-20"
+  },
+  {
+   "id": "AI-161",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 2,
+   "stem": "A manufacturing defect D occurs in 4% of microchips (P(D) = 0.04). A diagnostic test detects defects with 90% sensitivity (P(+ | D) = 0.90) and 10% false positive rate (P(+ | not D) = 0.10). If a randomly selected chip tests positive (+), what is P(D | +)?",
+   "options": [
+    "0.900",
+    "0.360",
+    "0.132",
+    "3/11 (approx 0.273)"
+   ],
+   "correct_index": 3,
+   "explanation": "P(+) = 0.90*0.04 + 0.10*0.96 = 0.036 + 0.096 = 0.132. Thus P(D | +) = 0.036 / 0.132 = 36 / 132 = 3/11 (about 0.273).",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 26; Quizzes/Theory Quiz 05 (01).jpg"
+  },
+  {
+   "id": "AI-162",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 2,
+   "stem": "Which identity correctly applies the probabilistic Chain Rule to factor the joint probability P(A, B, C)?",
+   "options": [
+    "P(A) + P(B | A) + P(C | A, B)",
+    "P(A | B, C) * P(B | C) * P(C | A)",
+    "P(A) * P(B) * P(C)",
+    "P(A) * P(B | A) * P(C | A, B)"
+   ],
+   "correct_index": 3,
+   "explanation": "Repeatedly applying the product rule expands P(X1, X2, ..., Xn) = P(X1) * P(X2 | X1) * P(X3 | X1, X2) * ... without any independence assumptions.",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 23"
+  },
+  {
+   "id": "AI-163",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 2,
+   "stem": "In a server rack monitoring scenario (Quiz 5 style), a sensor keeps the exact same true-positive (90%) and false-positive (5%) accuracy rates, yet hardware upgrades cut the prior fault rate P(Fault) in half from 0.02 down to 0.01. How does P(Fault | Alarm) change?",
+   "options": [
+    "It rises above 0.90 because fewer faults happen overall",
+    "It stays unchanged because P(Alarm | Fault) did not change",
+    "It drops noticeably because the smaller base rate produces far fewer true alarms relative to false alarms from healthy racks",
+    "It becomes equal to P(not Fault)"
+   ],
+   "correct_index": 2,
+   "explanation": "Because P(Fault | Alarm) depends directly on the prior P(Fault) via Bayes' Rule, halving the base rate shrinks true positives while increasing healthy racks slightly, reducing positive predictive value.",
+   "source": "Quizzes/Theory Quiz 05 (01)-(03).jpg"
+  },
+  {
+   "id": "AI-164",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 3,
+   "stem": "Continuing the microchip defect example (P(D) = 0.04, P(+ | D) = 0.90, P(+ | not D) = 0.10), suppose a chip undergoes TWO conditionally independent tests given D, and BOTH return positive (+, +). What is the updated posterior P(D | +, +)?",
+   "options": [
+    "27/35 (approx 0.771)",
+    "3/11 (approx 0.273)",
+    "0.810",
+    "0.500"
+   ],
+   "correct_index": 0,
+   "explanation": "Joint likelihoods give P(+, +, D) = 0.04 * 0.90^2 = 0.0324 and P(+, +, not D) = 0.96 * 0.10^2 = 0.0096. Normalizing yields 0.0324 / (0.0324 + 0.0096) = 0.0324 / 0.0420 = 27/35 (about 0.771).",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 28; Slides/Week 13/Lecture 11.pdf, Slide 9"
+  },
+  {
+   "id": "AI-165",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 3,
+   "stem": "Why does Bayesian inference routinely compute P(X | e) = alpha * P(X, e) = alpha * P(e | X) * P(X) rather than deriving the evidence marginal P(e) separately first?",
+   "options": [
+    "Because P(e) is always equal to 1.0 whenever evidence is observed",
+    "Because computing the unnormalized vector over every value of X and then dividing by its sum automatically yields P(e) as the normalizing constant 1 / alpha without extra queries",
+    "Because P(e) cannot be represented using joint table entries",
+    "Because alpha represents the discount factor gamma"
+   ],
+   "correct_index": 1,
+   "explanation": "Since sum_x P(X=x, e) = P(e), computing the unnormalized scores P(e | X=x)P(X=x) for every outcome x of X gives P(e) directly by summing those scores.",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slides 17-20, 27"
+  },
+  {
+   "id": "AI-166",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 3,
+   "stem": "In the Ghostbusters game (Lecture 10 and Lab 11), a player clicks cell (3, 4) and receives a noisy color reading whose probability P(color | dist) is 0 only if that distance cannot emit that color (for example, Red requires Manhattan distance 0). What happens to the posterior belief over cells after observing Red at (3, 4)?",
+   "options": [
+    "Every cell's probability doubles uniformly",
+    "Cells inconsistent with Red at (3, 4) (non-zero distance) collapse to posterior probability 0, concentrating 100% probability mass at (3, 4)",
+    "All cells at Manhattan distance 1 keep positive weight due to normalization",
+    "Prior belief is erased and replaced by uniform weights over all walls"
+   ],
+   "correct_index": 1,
+   "explanation": "Multiplying prior b(x) by sensor likelihood P(Red | dist(x, (3,4))) zeroes out every grid square where P(Red | dist) = 0; normalization then places probability 1.0 on the sole surviving location.",
+   "source": "Slides/Week 12/Lecture 10.pdf, Slide 32; Lab Tasks/Week 11/Lab 11.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-167",
+   "topic": "Probability Fundamentals and Bayes Rule",
+   "difficulty": 3,
+   "stem": "In a medical domain with variables Cavity, Toothache, and Catch (steel probe catching in a tooth), why are Toothache and Catch marginally dependent yet conditionally independent given Cavity?",
+   "options": [
+    "Because knowing Toothache is true makes Cavity more likely, which raises the probability of Catch; however, once Cavity is already known, Toothache provides no further information about whether the probe catches",
+    "Because Toothache directly causes the metal probe to bend regardless of any cavity",
+    "Because conditional independence always implies marginal independence",
+    "Because Toothache and Catch must share identical marginal probabilities"
+   ],
+   "correct_index": 0,
+   "explanation": "Two symptoms of a common hidden cause co-vary marginally (seeing one hints at the cause, raising the other), yet conditioning on the cause Cavity d-separates/renders them independent: P(Toothache, Catch | Cavity) = P(Toothache | Cavity) P(Catch | Cavity).",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 5-9"
+  },
+  {
+   "id": "AI-168",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 1,
+   "stem": "What two structural components define a Bayesian Network?",
+   "options": [
+    "An undirected cyclic graph and a Bellman reward table",
+    "A state transition tree and a heuristic function h(n)",
+    "A Directed Acyclic Graph (DAG) representing variable dependencies and a Conditional Probability Table (CPT) at each node given its parents",
+    "A FIFO queue of variables and a constraint consistency matrix"
+   ],
+   "correct_index": 2,
+   "explanation": "A Bayesian Network combines a qualitative DAG (nodes = random variables, directed edges = direct influence) with quantitative local CPTs P(X_i | Parents(X_i)).",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slide 13"
+  },
+  {
+   "id": "AI-169",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 1,
+   "stem": "According to the global semantics of a Bayesian Network over variables X1, ..., Xn, how is the joint probability P(X1 = x1, ..., Xn = xn) computed from its local CPTs?",
+   "options": [
+    "The sum of P(xi | Parents(Xi)) over all i",
+    "The maximum of P(xi | Parents(Xi)) across root nodes",
+    "The product over i = 1..n of P(xi | Parents(Xi))",
+    "The product of only leaf node probabilities divided by root priors"
+   ],
+   "correct_index": 2,
+   "explanation": "A Bayesian Network defines every entry in the full joint distribution as the product of each node's conditional probability given the values of its parents: prod_i P(x_i | Parents(X_i)).",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slide 21"
+  },
+  {
+   "id": "AI-170",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 1,
+   "stem": "Why must the graph topology of a Bayesian Network be strictly acyclic (a DAG)?",
+   "options": [
+    "Because directed cycles prevent a consistent topological ordering for the chain-rule factorization and can yield ill-defined distributions that fail to sum to 1",
+    "Because acyclic graphs allow every node to have at least 3 parents",
+    "Because cycles automatically force all variables to be marginally independent",
+    "Because directed acyclic graphs always require fewer nodes than binary trees"
+   ],
+   "correct_index": 0,
+   "explanation": "Factoring the joint distribution via prod P(X_i | Parents(X_i)) relies on ordering variables topologically from parents to children; cyclic dependencies break this factorization and normalization.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 13, 21"
+  },
+  {
+   "id": "AI-171",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 2,
+   "stem": "Consider a 5-variable Bayesian Network where A has 3 values (no parents), B has 2 values (no parents), C has 2 values (parents A and B), D has 4 values (parent C), and E has 2 values (parents C and D). How many independent free parameters specify the Bayesian Network compared to the full joint distribution?",
+   "options": [
+    "15 free parameters vs. 96 in the full joint",
+    "23 free parameters vs. 95 in the full joint",
+    "31 free parameters vs. 95 in the full joint",
+    "23 free parameters vs. 48 in the full joint"
+   ],
+   "correct_index": 1,
+   "explanation": "Each node X with domain size d contributes (d - 1) * prod(parent sizes): A gives 2, B gives 1, C gives 1*3*2=6, D gives 3*2=6, E gives 1*2*4=8, totaling 2+1+6+6+8 = 23, versus full joint (3*2*2*4*2) - 1 = 96 - 1 = 95.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 18-19, 25"
+  },
+  {
+   "id": "AI-172",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 2,
+   "stem": "In a 3-node Bayesian Network A -> C <- B (all binary), P(A=T) = 0.2, P(B=T) = 0.5, and P(C=T | A=T, B=T) = 0.9, P(C=T | A=T, B=F) = 0.6, P(C=T | A=F, B=T) = 0.5, P(C=T | A=F, B=F) = 0.1. What is the exact joint probability P(A=T, B=F, C=T)?",
+   "options": [
+    "0.09",
+    "0.12",
+    "0.06",
+    "0.15"
+   ],
+   "correct_index": 2,
+   "explanation": "Multiplying local CPT entries gives P(A=T) * P(B=F) * P(C=T | A=T, B=F) = 0.2 * (1 - 0.5) * 0.6 = 0.2 * 0.5 * 0.6 = 0.06.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 22-24"
+  },
+  {
+   "id": "AI-173",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 2,
+   "stem": "In any Bayesian Network, every node X is guaranteed by the local Markov property to be conditionally independent of which set of nodes given its immediate Parents(X)?",
+   "options": [
+    "All its descendants",
+    "Only its root ancestors",
+    "All its non-descendants in the graph",
+    "All nodes at the same topological depth"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 11 highlights the local conditional independence semantics: conditioned on its parents, every variable X is conditionally independent of all its non-descendants.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 27-29"
+  },
+  {
+   "id": "AI-174",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 2,
+   "stem": "In Ghostbusters (Lecture 11 and Lab 11), modeling Ghost Location -> Sensor_1, Ghost Location -> Sensor_2, ..., Ghost Location -> Sensor_9 as a Naive Bayes network reduces parameter storage from millions of entries down to a small linear set. What assumption enables this reduction?",
+   "options": [
+    "Sensors are deterministic functions of neighboring sensors",
+    "All sensor readings at different locations are conditionally independent of one another given the true ghost position",
+    "The ghost can occupy all 9 sensor cells simultaneously",
+    "Every sensor cell produces identical marginal probabilities regardless of distance"
+   ],
+   "correct_index": 1,
+   "explanation": "Naive Bayes assumes effects (sensor readings) are conditionally independent given the single hidden cause (ghost cell), factoring P(G, R1..R9) into P(G) * prod P(Ri | G).",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slide 10; Lab Tasks/Week 11/Lab 11.pdf, Page 2"
+  },
+  {
+   "id": "AI-175",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 3,
+   "stem": "Using the collider Bayesian Network A -> C <- B with P(A=T) = 0.2, P(B=T) = 0.5, P(C=T | A=T, B=T) = 0.9, P(C=T | A=T, B=F) = 0.6, P(C=T | A=F, B=T) = 0.5, P(C=T | A=F, B=F) = 0.1, what is the posterior probability P(A=T | C=T)?",
+   "options": [
+    "0.15",
+    "5/13 (approx 0.385)",
+    "9/29 (approx 0.310)",
+    "0.39"
+   ],
+   "correct_index": 1,
+   "explanation": "Summing over B gives P(A=T, C=T) = 0.2*(0.5*0.9 + 0.5*0.6) = 0.15 and P(A=F, C=T) = 0.8*(0.5*0.5 + 0.5*0.1) = 0.24. Normalizing gives P(A=T | C=T) = 0.15 / (0.15 + 0.24) = 0.15 / 0.39 = 5/13.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slide 24"
+  },
+  {
+   "id": "AI-176",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 2,
+   "stem": "Lecture 11 shows two Bayesian Networks over Traffic, Rain, and Umbrella: one following causal direction (Rain -> Traffic, Rain -> Umbrella) and another reversing edges (e.g., Traffic -> Rain -> Umbrella). What do these two networks demonstrate about directed arrows in a Bayesian Network?",
+   "options": [
+    "Directed arrows strictly enforce physical causation and reversed networks cannot represent the same joint distribution",
+    "Both networks can represent the exact same joint distribution mathematically, though causal-order networks usually assert more realistic independences and stay much sparser",
+    "Reversing any arrow always cuts the number of CPT parameters in half",
+    "Non-causal networks always violate the acyclic DAG constraint"
+   ],
+   "correct_index": 1,
+   "explanation": "Arrows in a Bayes Net represent conditional dependence factorization rather than guaranteed physical causality; reverse orderings can encode any joint distribution too, often with denser edges and fewer natural independences.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 31-35"
+  },
+  {
+   "id": "AI-177",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 3,
+   "stem": "In the collider network A -> C <- B (where P(A=T)=0.2, P(B=T)=0.5, and P(C=T|A,B) is 0.9 for TT, 0.6 for TF, 0.5 for FT, 0.1 for FF), we know P(A=T | C=T) = 5/13 (approx 0.385). If we ALSO learn B=T, what is P(A=T | C=T, B=T), and what phenomenon does this drop illustrate?",
+   "options": [
+    "It rises to 9/10 because A and B are always positively correlated",
+    "It stays equal to 0.20 because A and B are marginally independent",
+    "It drops to 9/29 (approx 0.310), illustrating explaining away: observing the alternative cause B=T accounts for effect C=T and reduces suspicion of A=T",
+    "It drops to 0.09 without needing normalization"
+   ],
+   "correct_index": 2,
+   "explanation": "With B=T fixed, P(A=T, B=T, C=T) = 0.2*0.5*0.9 = 0.09 and P(A=F, B=T, C=T) = 0.8*0.5*0.5 = 0.20, so P(A=T | C=T, B=T) = 0.09 / 0.29 = 9/29. Observing common child C couples independent parents A and B.",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slides 24-30"
+  },
+  {
+   "id": "AI-178",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 3,
+   "stem": "In Lab 11's ExactInference Ghostbusters implementation, why must observeUpdate explicitly verify whether the ghost is in the special prison coordinate before applying sensor distances, and why can GreedyBustersAgent stall in a boxed-in symmetric layout?",
+   "options": [
+    "Captured ghosts go to a fixed prison position outside the playable board so their belief stays 1.0 there instead of matching normal distance checks; in symmetric boxed-in layouts, two equidistant cells tie in belief so greedy movement can step toward a suboptimal square until another observation breaks symmetry",
+    "Prison cells emit Green distance readings that confuse GreedyBustersAgent into fleeing",
+    "ExactInference ignores prison positions because prison is a terminal MDP state",
+    "GreedyBustersAgent moves randomly whenever more than two ghosts exist"
+   ],
+   "correct_index": 0,
+   "explanation": "Once captured, a ghost sits at its prison position outside active grid distance logic (observed directly via prison check); when uncaptured ghosts sit symmetrically on equidistant squares, argMax tie-breaking can delay capture until further observations distinguish them.",
+   "source": "Lab Tasks/Week 11/Lab 11.pdf, Pages 2-4; Lab 11 (Solution).docx"
+  },
+  {
+   "id": "AI-179",
+   "topic": "Bayesian Networks Representation and Exact Inference",
+   "difficulty": 3,
+   "stem": "In Lab 12's scalability analysis of Ghostbusters belief tracking across a grid with |S| legal squares, why does ExactInference struggle on huge dynamic maps compared to approximate ParticleFilter inference?",
+   "options": [
+    "ExactInference requires O(|S|^2) operations per time-elapse step when updating every source-to-destination square pair, whereas ParticleFilter tracks a fixed sample of N particles in O(N) time",
+    "ExactInference cannot represent non-uniform priors over discrete grid cells",
+    "ParticleFilter expands exponential trees of depth |S| without memory",
+    "ExactInference is limited to binary state spaces of size 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Maintaining exact probabilities across all |S| cells requires iterating over all predecessor-successor pairs during elapseTime (up to O(|S|^2) for general transitions), whereas sampling N particles scales linearly with N.",
+   "source": "Lab Tasks/Week 12/Lab 12.pdf, Pages 3-4; Lab 12 (Solution).docx"
+  },
+  {
+   "id": "AI-180",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 1,
+   "stem": "Which two conditional probability tables completely specify the temporal dynamics and observations of a stationary first-order Hidden Markov Model (HMM)?",
+   "options": [
+    "The heuristic table h(s) and path cost table g(s)",
+    "The transition model P(X_t | X_{t-1}) and the emission (sensor) model P(E_t | X_t)",
+    "The discount table gamma and the minimax leaf utility matrix",
+    "The backward parent table and constraint arc queue"
+   ],
+   "correct_index": 1,
+   "explanation": "Along with an initial prior P(X_0), a stationary HMM is parameterized by its state transition matrix P(X_t | X_{t-1}) and its observation/emission likelihoods P(E_t | X_t).",
+   "source": "Slides/Week 13/Lecture 11.pdf, Slide 10; Lab Tasks/Week 13/Lab 13.pdf, Pages 1-2"
+  },
+  {
+   "id": "AI-181",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 1,
+   "stem": "What does the first-order Markov assumption assert about the hidden state chain X_0, X_1, ..., X_t?",
+   "options": [
+    "Every state X_t is observable with zero sensor noise",
+    "Every future state is completely independent of the current state X_t",
+    "Given the present state X_t, the next state X_{t+1} is conditionally independent of all earlier states X_0, ..., X_{t-1}",
+    "Transition probabilities change arbitrarily at every odd time step"
+   ],
+   "correct_index": 2,
+   "explanation": "The Markov assumption means the current state X_t encapsulates everything relevant from the past: P(X_{t+1} | X_0, ..., X_t) = P(X_{t+1} | X_t).",
+   "source": "Lab Tasks/Week 11/Lab 11.pdf, Page 3; Lab Tasks/Week 13/Lab 13.pdf, Page 1"
+  },
+  {
+   "id": "AI-182",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 1,
+   "stem": "In each discrete time step of the Forward algorithm for HMM filtering, what two alternating updates transform the belief distribution B(X_{t-1}) into B(X_t)?",
+   "options": [
+    "Constraint revision followed by alpha-beta pruning",
+    "Goal checking followed by frontier replacement",
+    "Time elapse (prediction: sum over X_{t-1} of P(X_t | X_{t-1}) * B(X_{t-1})) followed by observation update (multiply by P(e_t | X_t) and normalize)",
+    "Value iteration followed by policy extraction"
+   ],
+   "correct_index": 2,
+   "explanation": "Forward filtering predicts forward through the transition matrix (elapseTime) and then conditions on the new evidence e_t using the sensor model before normalizing (observe).",
+   "source": "Lab Tasks/Week 11/Lab 11.pdf, Page 3; Lab Tasks/Week 13/Lab 13.pdf, Page 3"
+  },
+  {
+   "id": "AI-183",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 2,
+   "stem": "Consider a 2-state Weather Markov chain with transition probabilities from Sun: (0.8 to Sun, 0.2 to Rain) and from Rain: (0.4 to Sun, 0.6 to Rain). What is the stationary distribution pi* = (pi_Sun, pi_Rain) satisfying pi* = pi* * T?",
+   "options": [
+    "(0.50, 0.50)",
+    "(0.80, 0.20)",
+    "(1/3, 2/3)",
+    "(2/3, 1/3)"
+   ],
+   "correct_index": 3,
+   "explanation": "Solving 0.8*pi_S + 0.4*(1 - pi_S) = pi_S gives 0.4 = 0.6*pi_S, so pi_S = 2/3 and pi_R = 1/3 (check: (2/3)*0.2 + (1/3)*0.6 = 1/3).",
+   "source": "Lab Tasks/Week 13/Lab 13.pdf, Page 2"
+  },
+  {
+   "id": "AI-184",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 2,
+   "stem": "Using the same 2-state HMM with initial belief pi_0 = (0.6 Sun, 0.4 Rain), transitions Sun->(0.8 Sun, 0.2 Rain) and Rain->(0.4 Sun, 0.6 Rain), and emission P(Umbrella | Sun) = 0.1, P(Umbrella | Rain) = 0.8, run one Forward step (transition to t=1 then observe Umbrella). What is the normalized posterior belief (B_1(Sun), B_1(Rain))?",
+   "options": [
+    "(0.64, 0.36)",
+    "(6/11, 5/11)",
+    "(2/11, 9/11) (approx (0.182, 0.818))",
+    "(0.064, 0.288)"
+   ],
+   "correct_index": 2,
+   "explanation": "Time prediction gives B'(Sun) = 0.6*0.8 + 0.4*0.4 = 0.64 and B'(Rain) = 0.6*0.2 + 0.4*0.6 = 0.36; weighting by Umbrella likelihood gives w_Sun = 0.064 and w_Rain = 0.288 (sum Z = 0.352). Normalizing yields 0.064/0.352 = 2/11 and 0.288/0.352 = 9/11.",
+   "source": "Lab Tasks/Week 13/Lab 13.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-185",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 2,
+   "stem": "How do the elapseTime (transition) step and observeUpdate (sensor) step typically affect the Shannon entropy H(b) = -sum b(x) log2 b(x) of a Ghostbusters belief distribution?",
+   "options": [
+    "elapseTime decreases entropy toward zero, while observeUpdate spreads probability mass across neighbors",
+    "elapseTime spreads belief across adjacent squares (generally increasing uncertainty/entropy), whereas observeUpdate concentrates belief on reading-consistent cells (reducing entropy)",
+    "Both steps leave entropy completely unchanged",
+    "Both steps always set entropy to 1.0 bit"
+   ],
+   "correct_index": 1,
+   "explanation": "As time passes without new clues, ghost motion blurs the belief distribution outward (raising entropy), whereas informative sensor observations prune inconsistent squares and sharpen certainty (lowering entropy).",
+   "source": "Lab Tasks/Week 11/Lab 11.pdf, Page 3; Lab Tasks/Week 12/Lab 12.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-186",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 2,
+   "stem": "In Lab 12's SmartBustersAgent, why is target-lock hysteresis combined with belief peak confidence and expected Manhattan distance rather than blindly chasing argMax(belief) at every single turn?",
+   "options": [
+    "Because argMax(belief) returns negative grid coordinates",
+    "Because when two ghosts or two nearly tied belief peaks alternate slightly from noisy sensors, pure argMax causes the agent to thrash back and forth inefficiently instead of committing to finish capturing a nearby ghost",
+    "Because expected Manhattan distance replaces the transition matrix P(X_t | X_{t-1})",
+    "Because SmartBustersAgent disables elapseTime updates when confidence exceeds 0.5"
+   ],
+   "correct_index": 1,
+   "explanation": "Lab 12 pairs belief entropy/confidence checks with target-lock hysteresis so the hunter finishes pursuing an active ghost unless a clearly better or higher-confidence target emerges, preventing wasteful oscillation.",
+   "source": "Lab Tasks/Week 12/Lab 12.pdf, Pages 2-3; Lab 12 (Solution).docx"
+  },
+  {
+   "id": "AI-187",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 3,
+   "stem": "In the StudyPilot project proposal's Bayesian Knowledge Tracing (BKT) model, student concept mastery is modeled as a 2-state HMM over {Unlearned, Learned} using 4 parameters: initial knowledge P(L_0), learning transition P(T), guess P(G), and slip P(S). How do guess and slip map to the HMM's emission model?",
+   "options": [
+    "They define the transition probabilities between Unlearned and Learned",
+    "They define the observation likelihoods: P(Correct | Unlearned) = P(G) (guessing right without mastery) and P(Wrong | Learned) = P(S) (slipping despite mastery)",
+    "They determine the discount factor gamma of the MDP planner",
+    "They fix the branching factor of Minimax search"
+   ],
+   "correct_index": 1,
+   "explanation": "In BKT's 2-state HMM, P(L_0) is the prior, P(T) governs the hidden transition from Unlearned to Learned, and guess P(G) and slip P(S) parameterize noisy emissions P(Answer | MasteryState).",
+   "source": "Semester Project/Semester Project Proposal.docx, Section 3"
+  },
+  {
+   "id": "AI-188",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 3,
+   "stem": "In an ergodic (irreducible and aperiodic) HMM like Lab 13's 4-state weather chain, what happens to the predicted belief vector B_t(X) if the agent advances through many time steps t -> infinity without receiving ANY sensor observations?",
+   "options": [
+    "It converges monotonically toward the unique stationary distribution pi* satisfying pi* = pi* * T, forgetting the initial prior pi_0",
+    "It oscillates forever depending solely on pi_0",
+    "It collapses onto whichever single state had the highest initial probability in pi_0",
+    "Its probabilities grow beyond 1 because normalization only happens during observe"
+   ],
+   "correct_index": 0,
+   "explanation": "Repeatedly multiplying any initial distribution by an ergodic transition matrix T washes out initial memory and converges to the stationary eigenvector pi*.",
+   "source": "Lab Tasks/Week 13/Lab 13.pdf, Pages 2-3; Lab 13 (Solution).docx"
+  },
+  {
+   "id": "AI-189",
+   "topic": "Hidden Markov Models and Forward Algorithm",
+   "difficulty": 3,
+   "stem": "Why does the Forward algorithm maintain O(|S|^2) cost per time step (constant with respect to elapsed duration t) instead of slowing down exponentially as O(|S|^t) over long observation streams e_1, ..., e_t?",
+   "options": [
+    "Because it drops all observations older than 2 steps without propagating their effect",
+    "Because the belief vector B(X_{t-1}) = P(X_{t-1} | e_{1:t-1}) already summarizes the entire observation history cleanly via dynamic programming, so step t only needs B(X_{t-1}), T, and E_t",
+    "Because emission matrices in HMMs are always diagonal identity matrices",
+    "Because |S| shrinks to 1 after the first observation"
+   ],
+   "correct_index": 1,
+   "explanation": "By exploiting the Markov structure, the recursive Forward equation carries all prior evidence forward inside the fixed-size |S|-element belief vector, making space O(|S|) and per-step time O(|S|^2) independent of t.",
+   "source": "Lab Tasks/Week 12/Lab 12.pdf, Page 3; Lab Tasks/Week 13/Lab 13.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-190",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 1,
+   "stem": "Which components formally define a Markov Decision Process (MDP) = (S, A, T, R, gamma)?",
+   "options": [
+    "States S, actions A, transition model T(s, a, s'), reward function R(s, a, s'), and discount factor gamma",
+    "Variables S, domains A, binary constraints T, carries R, and heuristic gamma",
+    "States S, players A, terminal tests T, alpha cutoff R, and beta cutoff gamma",
+    "Hidden states S, observations A, emissions T, priors R, and entropy gamma"
+   ],
+   "correct_index": 0,
+   "explanation": "An MDP models sequential stochastic control using states S, actions A, stochastic transition probabilities T(s, a, s'), immediate rewards R(s, a, s'), and discount factor gamma.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 1"
+  },
+  {
+   "id": "AI-191",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 1,
+   "stem": "In an infinite-horizon discounted MDP, why is the discount factor gamma typically set strictly inside 0 <= gamma < 1?",
+   "options": [
+    "To force the agent to ignore immediate rewards completely",
+    "To weight nearer rewards higher than distant rewards and guarantee that infinite discounted reward sums remain finite and Value Iteration converges",
+    "To make stochastic transitions deterministic",
+    "To ensure every state's value equals zero"
+   ],
+   "correct_index": 1,
+   "explanation": "With 0 <= gamma < 1, rewards k steps away are scaled by gamma^k, capturing preference for earlier payoff while bounding infinite-horizon sums so Bellman backups converge.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Pages 1-2"
+  },
+  {
+   "id": "AI-192",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 1,
+   "stem": "How is the optimal state value V*(s) related to the optimal action-value function Q*(s, a) in an MDP?",
+   "options": [
+    "V*(s) = sum_a Q*(s, a)",
+    "V*(s) = min_a Q*(s, a)",
+    "V*(s) = max_a Q*(s, a)",
+    "V*(s) = Q*(s, a) / gamma"
+   ],
+   "correct_index": 2,
+   "explanation": "Q*(s, a) gives the expected discounted return of taking action a from s and acting optimally thereafter, so the optimal state value V*(s) equals the maximum of Q*(s, a) over all legal actions a in s.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Pages 2-3"
+  },
+  {
+   "id": "AI-193",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 2,
+   "stem": "Consider a 3-state MDP {Cool, Warm, Overheated(terminal)} with gamma = 0.5 and initial values V_0 = 0 everywhere. From Cool: Slow gives reward +1 (prob 1.0->Cool), Fast gives reward +2 (0.5->Cool, 0.5->Warm). From Warm: Slow gives +1 (0.5->Cool, 0.5->Warm), Fast gives -10 (1.0->Overheated, V=0). After 2 batch iterations of Value Iteration, what are Q_2(Cool, Slow), Q_2(Cool, Fast), and V_2(Cool)?",
+   "options": [
+    "Q_2(Cool, Slow) = 2.00, Q_2(Cool, Fast) = 2.75, V_2(Cool) = 2.75",
+    "Q_2(Cool, Slow) = 1.00, Q_2(Cool, Fast) = 2.00, V_2(Cool) = 2.00",
+    "Q_2(Cool, Slow) = 2.50, Q_2(Cool, Fast) = 3.00, V_2(Cool) = 3.00",
+    "Q_2(Cool, Slow) = 1.75, Q_2(Cool, Fast) = 2.50, V_2(Cool) = 2.50"
+   ],
+   "correct_index": 0,
+   "explanation": "Iteration 1 gives V_1(Cool) = 2.0 and V_1(Warm) = 1.0. Iteration 2 computes Q_2(Cool, Slow) = 1 + 0.5*(1.0*2.0) = 2.00 and Q_2(Cool, Fast) = 2 + 0.5*(0.5*2.0 + 0.5*1.0) = 2 + 0.75 = 2.75, so V_2(Cool) = 2.75.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 2"
+  },
+  {
+   "id": "AI-194",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 2,
+   "stem": "When coding ValueIterationAgent in Lab 14, why is it critical to perform batch updates (computing all V_k(s) from frozen V_{k-1} before overwriting self.values) rather than updating self.values[s] in place mid-sweep?",
+   "options": [
+    "Because in-place updates violate Python dictionary key hashing",
+    "Because overwriting self.values mid-iteration mixes V_k and V_{k-1} within the same sweep, breaking exact fixed-iteration V_k values required by the Bellman batch update definition",
+    "Because in-place updates prevent Bellman backups from ever referencing terminal states",
+    "Because batch updates require O(1) extra memory without copying dictionaries"
+   ],
+   "correct_index": 1,
+   "explanation": "Standard synchronous Value Iteration defines V_k(s) strictly as a function of V_{k-1} across all states; updating in place turns it into asynchronous Gauss-Seidel updates whose intermediate V_k values depend on state iteration order.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 2"
+  },
+  {
+   "id": "AI-195",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 2,
+   "stem": "Once Value Iteration finishes computing state values V(s), how does computeActionFromValues(state) select the agent's policy action in Lab 14?",
+   "options": [
+    "It chooses the action leading directly to the neighbor with highest immediate R only, ignoring V(s')",
+    "It runs BFS from state to the highest-value grid cell",
+    "It evaluates Q(state, a) = sum_{s'} T(state,a,s')*[R + gamma*V(s')] for every legal action a and returns the action with the highest Q-value (or None if terminal)",
+    "It samples an action uniformly at random proportional to |V(state)|"
+   ],
+   "correct_index": 2,
+   "explanation": "Policy extraction finds argmax_a Q(s, a) using the Bellman one-step lookahead over self.values, returning None when the state has no legal actions (terminal).",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 3"
+  },
+  {
+   "id": "AI-196",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 2,
+   "stem": "In Berkeley Gridworld (Lab 14), why is the +10 exit reward received upon taking the single exit action from the pre-terminal exit square into TERMINAL_STATE rather than sitting inside TERMINAL_STATE itself?",
+   "options": [
+    "Because TERMINAL_STATE has no available actions, so its value stays 0 and the +10 transition reward raises the pre-terminal exit square's value to +10",
+    "Because TERMINAL_STATE multiplies all rewards by -10",
+    "Because Value Iteration skips states that contain positive rewards",
+    "Because pre-terminal squares have discount factor gamma = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "In this Gridworld model, rewards live on transitions; TERMINAL_STATE is an absorbing state with zero actions (V = 0), so stepping out of the pre-terminal exit square awards +10 immediately.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 2"
+  },
+  {
+   "id": "AI-197",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 3,
+   "stem": "On Lab 14's DiscountGrid (which has a risky cliff of -10 along the bottom, a near +1 exit, and a far +10 exit), which parameter regime causes the optimal policy to take the dangerous shortcut along the cliff to the CLOSER +1 exit?",
+   "options": [
+    "High discount (gamma = 0.9), small living penalty (r = -0.1), and high transition noise (0.3)",
+    "Positive living reward (r = +2.0) and gamma = 0.9",
+    "Low discount (gamma = 0.2), moderate living penalty (e.g. r = -0.5 or -0.1), and zero or near-zero transition noise (0.0)",
+    "High discount (gamma = 0.99) and zero living reward (r = 0)"
+   ],
+   "correct_index": 2,
+   "explanation": "Zero noise removes cliff-fall risk so walking along the cliff edge is safe; a low discount gamma (like 0.2) heavily shrinks the distant +10 reward compared to reaching +1 quickly.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Pages 4-5; Lab 14 (Solution).docx"
+  },
+  {
+   "id": "AI-198",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 3,
+   "stem": "In Lab 14's DiscountGrid tuning (question 2e), what happens to the optimal policy if the designer sets a positive living reward (such as +1.0 or +10.0 on every non-terminal move) alongside discount 0 < gamma < 1?",
+   "options": [
+    "The agent rushes immediately to the closest +1 exit to end the episode faster",
+    "Value Iteration diverges to negative infinity",
+    "The agent prefers walking straight into the -10 cliff to reset quickly",
+    "The agent intentionally avoids ALL terminal exits (both +1 and +10), looping endlessly in safe squares to harvest infinite discounted positive step rewards"
+   ],
+   "correct_index": 3,
+   "explanation": "If surviving another step pays more discounted reward than the bounded one-time exit bonus, never exiting dominates terminating; an optimal agent stays alive indefinitely.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 5; Lab 14 (Solution).docx"
+  },
+  {
+   "id": "AI-199",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 3,
+   "stem": "Suppose in a discounted MDP with gamma = 0.9, pre-terminal exit state E has V*(E) = 10, and state S has a single optimal action East with living reward -1 that reaches E with probability 0.8 and stays in S with probability 0.2. Solving the Bellman optimality equation V*(S) = -1 + 0.9 * (0.8 * 10 + 0.2 * V*(S)), what is the exact converged value V*(S)?",
+   "options": [
+    "6.20",
+    "8.00",
+    "7.00",
+    "6.2 / 0.82 (approx 7.561)"
+   ],
+   "correct_index": 3,
+   "explanation": "Expanding gives V*(S) = -1 + 7.2 + 0.18*V*(S) = 6.2 + 0.18*V*(S). Subtracting 0.18*V*(S) gives 0.82*V*(S) = 6.2, so V*(S) = 6.2 / 0.82 (approx 7.561).",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 2"
+  },
+  {
+   "id": "AI-200",
+   "topic": "Markov Decision Processes and Value Iteration",
+   "difficulty": 3,
+   "stem": "Why is synchronous Value Iteration guaranteed to converge to the unique optimal value function V* from ANY finite initialization V_0 when rewards are bounded and 0 <= gamma < 1?",
+   "options": [
+    "Because the Bellman optimality operator is a gamma-contraction in max-norm: every sweep shrinks the maximum difference ||V_{k+1} - V*||_inf by at least a factor of gamma",
+    "Because every MDP graph is a DAG whose depth cannot exceed |S|",
+    "Because Value Iteration checks every policy permutation in lexicographic order",
+    "Because stochastic transition probabilities shrink exponentially with k"
+   ],
+   "correct_index": 0,
+   "explanation": "With discount 0 <= gamma < 1, each Bellman backup shrinks the worst-case value error across all states by factor gamma, guaranteeing convergence toward the unique fixed point V*.",
+   "source": "Lab Tasks/Week 14/Lab 14.pdf, Page 2"
+  }
+ ]
+}

@@ -1,0 +1,3136 @@
+{
+ "course": {
+  "name": "Probability & Statistics",
+  "code": "MATH-361"
+ },
+ "topics": [
+  {
+   "name": "Foundations of Statistics, Data Types, and Scales",
+   "weight": 6,
+   "prerequisites": []
+  },
+  {
+   "name": "Frequency Distributions and Graphical Data Display",
+   "weight": 7,
+   "prerequisites": [
+    "Foundations of Statistics, Data Types, and Scales"
+   ]
+  },
+  {
+   "name": "Measures of Central Tendency",
+   "weight": 8,
+   "prerequisites": [
+    "Frequency Distributions and Graphical Data Display"
+   ]
+  },
+  {
+   "name": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "weight": 7,
+   "prerequisites": [
+    "Measures of Central Tendency"
+   ]
+  },
+  {
+   "name": "Measures of Dispersion and Coefficient of Variation",
+   "weight": 8,
+   "prerequisites": [
+    "Measures of Central Tendency",
+    "Quantiles: Quartiles, Deciles, and Percentiles"
+   ]
+  },
+  {
+   "name": "Box Plots, Moments, Skewness, and Kurtosis",
+   "weight": 8,
+   "prerequisites": [
+    "Measures of Dispersion and Coefficient of Variation"
+   ]
+  },
+  {
+   "name": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "weight": 9,
+   "prerequisites": [
+    "Foundations of Statistics, Data Types, and Scales"
+   ]
+  },
+  {
+   "name": "Laws of Probability: Complement, Addition, and Set Operations",
+   "weight": 8,
+   "prerequisites": [
+    "Sample Spaces, Counting Rules, and Probability Definitions"
+   ]
+  },
+  {
+   "name": "Conditional Probability, Multiplication Rule, and Independence",
+   "weight": 9,
+   "prerequisites": [
+    "Laws of Probability: Complement, Addition, and Set Operations"
+   ]
+  },
+  {
+   "name": "Bayes' Theorem and Law of Total Probability",
+   "weight": 9,
+   "prerequisites": [
+    "Conditional Probability, Multiplication Rule, and Independence"
+   ]
+  },
+  {
+   "name": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "weight": 9,
+   "prerequisites": [
+    "Conditional Probability, Multiplication Rule, and Independence"
+   ]
+  },
+  {
+   "name": "Expected Value and Variance of Random Variables",
+   "weight": 8,
+   "prerequisites": [
+    "Discrete and Continuous Random Variables, PDFs, and CDFs"
+   ]
+  },
+  {
+   "name": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "weight": 9,
+   "prerequisites": [
+    "Expected Value and Variance of Random Variables"
+   ]
+  },
+  {
+   "name": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "weight": 10,
+   "prerequisites": [
+    "Expected Value and Variance of Random Variables"
+   ]
+  },
+  {
+   "name": "Continuous Uniform, Exponential, and Normal Distributions",
+   "weight": 10,
+   "prerequisites": [
+    "Expected Value and Variance of Random Variables",
+    "Binomial, Hypergeometric, Geometric, and Poisson Distributions"
+   ]
+  },
+  {
+   "name": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "weight": 9,
+   "prerequisites": [
+    "Continuous Uniform, Exponential, and Normal Distributions"
+   ]
+  },
+  {
+   "name": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "weight": 10,
+   "prerequisites": [
+    "Sampling Distributions of Sample Mean and Sample Proportion"
+   ]
+  },
+  {
+   "name": "Chi-Square Goodness-of-Fit Tests",
+   "weight": 8,
+   "prerequisites": [
+    "Point Estimation, Confidence Intervals, and Hypothesis Testing"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "PS-001",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 1,
+   "stem": "What are the exact course code and credit hours assigned to Probability and Statistics in the NUST SEECS course outline?",
+   "options": [
+    "MATH-261 with 2+1 credit hours",
+    "STAT-361 with 3+0 credit hours",
+    "MATH-361 with 3+0 credit hours",
+    "CS-361 with 2+0 credit hours"
+   ],
+   "correct_index": 2,
+   "explanation": "The course outline specifies MATH-361 Probability and Statistics with 3+0 credit hours and NA for prerequisites.",
+   "source": "Course Outline.pdf, p. 1"
+  },
+  {
+   "id": "PS-002",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 1,
+   "stem": "Which branch of statistics focuses on summarizing, organizing, and displaying collected observations without generalizing to an entire population?",
+   "options": [
+    "Bayesian statistics",
+    "Descriptive statistics",
+    "Inferential statistics",
+    "Parametric estimation"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 01 distinguishes descriptive statistics, which organizes, summarizes, and displays data, from inferential statistics, which uses samples to conclude about populations.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 12"
+  },
+  {
+   "id": "PS-003",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 1,
+   "stem": "How do the terms 'parameter' and 'statistic' differ according to Lecture 01?",
+   "options": [
+    "A parameter describes a sample, while a statistic describes a population",
+    "A parameter applies to nominal data, while a statistic applies to ratio data",
+    "Both describe entire populations when sample size exceeds thirty",
+    "A parameter describes a population, while a statistic describes a sample"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 01 defines a parameter as a numerical measurement describing a population characteristic, and a statistic as a numerical measurement describing a sample characteristic.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 13"
+  },
+  {
+   "id": "PS-004",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 1,
+   "stem": "In Lecture 01, which level of measurement possesses meaningful differences between values but lacks a natural zero starting point?",
+   "options": [
+    "Ratio scale",
+    "Interval scale",
+    "Ordinal scale",
+    "Nominal scale"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 01 defines the interval scale as having meaningful differences without an absolute zero, whereas the ratio scale includes a natural starting point.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 15"
+  },
+  {
+   "id": "PS-005",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 2,
+   "stem": "A campus system records whether each packet transmitted on a server failed (1) or succeeded (0). Under Lecture 02's classification, how is this 0/1 variable categorized?",
+   "options": [
+    "Continuous ratio variable",
+    "Discrete ordinal variable",
+    "Interval quantitative measurement",
+    "Binary nominal qualitative data"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 02 explicitly classifies Binary (0 or 1) under Nominal qualitative data because the digits label categories without arithmetic order or math.",
+   "source": "Slides/Week 01/Lecture 02.pdf, slide 4"
+  },
+  {
+   "id": "PS-006",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 2,
+   "stem": "A hardware engineer tracks (i) number of syntax errors in a module and (ii) processor execution time in milliseconds. How are these two quantitative variables classified?",
+   "options": [
+    "Both are continuous interval measures",
+    "Syntax errors are discrete; execution time is continuous",
+    "Both are discrete counts",
+    "Syntax errors are nominal; execution time is ordinal"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 01 and Lecture 02 classify counts (such as errors) as discrete quantitative data and measurements (such as time, height, or weight) as continuous quantitative data.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 14; Slides/Week 01/Lecture 02.pdf, slide 4"
+  },
+  {
+   "id": "PS-007",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 2,
+   "stem": "Suppose 120 randomly surveyed commuters out of a city's 50,000 workers report an average commute of 34 minutes. What is 34 minutes in this study?",
+   "options": [
+    "A sample statistic estimating a population parameter",
+    "A population parameter computed without sampling error",
+    "A nominal attribute describing qualitative opinion",
+    "An ordinal class mark from a grouped histogram"
+   ],
+   "correct_index": 0,
+   "explanation": "Because 34 minutes is computed from the 120-person sample rather than all 50,000 commuters, it is a statistic used to infer the unknown population parameter.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 12-13"
+  },
+  {
+   "id": "PS-008",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 2,
+   "stem": "When should an analyst keep data in raw ungrouped form rather than converting it into grouped frequency intervals, according to Lecture 02?",
+   "options": [
+    "When preparing a visual bar chart for non-technical clients",
+    "When exact mean, median, or individual values over time are needed",
+    "When the dataset has thousands of unique numbers",
+    "When raw observations are infinite in range"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 02 advises keeping data raw for small datasets (< 50), tracking exact individual values over time, and computing precise mean, median, or standard deviation.",
+   "source": "Slides/Week 01/Lecture 02.pdf, slides 5-6"
+  },
+  {
+   "id": "PS-009",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 3,
+   "stem": "A student computes the average temperature of two labs recorded on the Celsius scale (10 C and 20 C) and claims the second lab is 'twice as hot'. Which measurement-scale principle refutes that claim?",
+   "options": [
+    "Celsius is discrete so fractional ratios cannot be calculated",
+    "Celsius temperature is nominal so differences cannot be subtracted",
+    "Celsius lacks any inherent ordering between warmer and colder days",
+    "Celsius is an interval scale with meaningful differences but no true zero"
+   ],
+   "correct_index": 3,
+   "explanation": "Interval scales allow valid differences (20 - 10 = 10 C), but without a natural starting point (absolute zero) ratios like 'twice as hot' are invalid.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 15; Slides/Week 01/Lecture 02.pdf, slide 3"
+  },
+  {
+   "id": "PS-010",
+   "topic": "Foundations of Statistics, Data Types, and Scales",
+   "difficulty": 3,
+   "stem": "Why does Lecture 02 warn that grouping data into class intervals sacrifices exactness even though it becomes mandatory for massive datasets?",
+   "options": [
+    "Class intervals prohibit constructing histograms or cumulative curves",
+    "Observations inside a class are represented by midpoints rather than original values",
+    "Grouping converts ratio measurements back into binary nominal labels",
+    "Grouped tables discard total sample size counts when summing frequencies"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 02 notes that grouping trades away exact individual numbers for distribution clarity, while Lecture 04 explains grouped calculations treat observations in a class as identical to its midpoint.",
+   "source": "Slides/Week 01/Lecture 02.pdf, slide 6; Slides/Week 02/Lecture 04.pdf, slide 5"
+  },
+  {
+   "id": "PS-011",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 1,
+   "stem": "Which graphical display listed in Lecture 03 is constructed by plotting class frequencies at class midpoints and connecting them with straight line segments?",
+   "options": [
+    "Bar chart",
+    "Dot diagram",
+    "Frequency polygon",
+    "Ogive"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 03 defines a frequency polygon as a line graph connecting the frequencies plotted above each class midpoint, useful for comparing datasets.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slides 2, 10"
+  },
+  {
+   "id": "PS-012",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 1,
+   "stem": "In Lecture 03, what separates a histogram visually from a standard categorical bar chart?",
+   "options": [
+    "Histogram bars extend to real class boundaries so adjacent bars touch",
+    "Histograms plot only ungrouped single observations as dots",
+    "Histogram bars represent nominal categories with gaps between bars",
+    "Bar charts must always use vertical cumulative totals on the y-axis"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 03 explains that histogram bars span the real class boundaries and touch each other, whereas bar charts display uniformly spaced bars of uniform width for categories.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slides 5-8"
+  },
+  {
+   "id": "PS-013",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 1,
+   "stem": "Which chart plots a running total of frequencies up to each class boundary to visualize a cumulative frequency distribution?",
+   "options": [
+    "Ogive",
+    "Dot plot",
+    "Relative frequency bar graph",
+    "Stem-and-leaf display"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 03 defines an ogive as the graph of a cumulative frequency distribution (either 'less than' or 'more than' ogive) plotted against class boundaries.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slide 11"
+  },
+  {
+   "id": "PS-014",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 1,
+   "stem": "In a stem-and-leaf display described in Lecture 03, what do the stem and the leaf represent respectively?",
+   "options": [
+    "Stem is class frequency; leaf is relative percentage",
+    "Stem is leading digit(s); leaf is the remaining trailing digit(s)",
+    "Stem is median; leaf is quartile deviation",
+    "Stem is upper boundary; leaf is sample range"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 03 defines the stem as the leading digit(s) used for sorting and the leaf as the remaining trailing digit(s), separated by a vertical line.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slide 13"
+  },
+  {
+   "id": "PS-015",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 2,
+   "stem": "A class interval in a discrete integer dataset is listed as 15-24, with adjacent classes ending at 14 and starting at 25. What is the class mark (midpoint) of this class?",
+   "options": [
+    "19.0",
+    "14.5",
+    "20.0",
+    "19.5"
+   ],
+   "correct_index": 3,
+   "explanation": "The midpoint (class mark) is (15 + 24)/2 = 39/2 = 19.5, which equals the midpoint of its class boundaries (14.5 + 24.5)/2 = 19.5.",
+   "source": "Slides/Week 01/Lecture 02.pdf, slides 8-9; Slides/Week 02/Lecture 04.pdf, slide 5"
+  },
+  {
+   "id": "PS-016",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 2,
+   "stem": "In a grouped frequency distribution of 72 observations, one interval contains a frequency of 18. What is the vertical-axis height of this bar in a relative frequency histogram?",
+   "options": [
+    "0.25",
+    "0.40",
+    "0.18",
+    "0.72"
+   ],
+   "correct_index": 0,
+   "explanation": "Relative frequency equals class frequency divided by total frequency: 18 / 72 = 1/4 = 0.25 (25%).",
+   "source": "Slides/Week 02/Lecture 03.pdf, slide 9"
+  },
+  {
+   "id": "PS-017",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 2,
+   "stem": "Quiz scores 1, 2, 3, and 4 occur with frequencies 2, 5, 8, and 9 respectively. How many students scored 3 or less?",
+   "options": [
+    "8",
+    "24",
+    "15",
+    "13"
+   ],
+   "correct_index": 2,
+   "explanation": "Cumulative frequency up to mark 3 sums the frequencies for scores 1, 2, and 3: 2 + 5 + 8 = 15 students.",
+   "source": "Slides/Week 01/Lecture 02.pdf, slides 12-13"
+  },
+  {
+   "id": "PS-018",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 2,
+   "stem": "Which visualization in Lecture 03 is specifically recommended when comparing the shapes of two different frequency distributions on the same axes?",
+   "options": [
+    "Stem-and-leaf display",
+    "Categorical pie chart",
+    "Frequency polygon",
+    "Dot diagram"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 03 explicitly states that histograms suit a single dataset whereas frequency polygons are designed for comparing multiple data sets.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slide 2"
+  },
+  {
+   "id": "PS-019",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 3,
+   "stem": "On a graph displaying both a 'less than' ogive and a 'more than' ogive for 80 exam scores, what does the horizontal-axis coordinate of their intersection represent?",
+   "options": [
+    "The arithmetic mean of the grouped data",
+    "The modal class width minus one",
+    "The interquartile range divided by two",
+    "The median score where cumulative counts above and below equal n/2"
+   ],
+   "correct_index": 3,
+   "explanation": "At the intersection of the 'less than' and 'more than' ogives (shown in Lecture 03 slide 11), cumulative frequency below and above both equal 50% (n/2), locating the median.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slide 11"
+  },
+  {
+   "id": "PS-020",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 3,
+   "stem": "What informational advantage does a stem-and-leaf display retain over a standard histogram built from the same numeric observations?",
+   "options": [
+    "It replaces continuous measurements with nominal grade labels",
+    "It handles datasets with ten thousand distinct decimal values more cleanly",
+    "It displays distribution shape while preserving every original numerical value",
+    "It computes population variance directly without sorting observations"
+   ],
+   "correct_index": 2,
+   "explanation": "Unlike a histogram where individual values are absorbed into class bins, a stem-and-leaf plot reveals clustering and shape while retaining each raw observation's digits.",
+   "source": "Slides/Week 02/Lecture 03.pdf, slides 8, 13"
+  },
+  {
+   "id": "PS-021",
+   "topic": "Frequency Distributions and Graphical Data Display",
+   "difficulty": 3,
+   "stem": "If a categorical survey summarizes driver ratings (Very poor, Poor, Fair, Good, Very good, Excellent), why is a bar chart appropriate instead of a touching-bar histogram?",
+   "options": [
+    "Because categorical distributions must always have equal frequencies in every bar",
+    "Because bar charts prohibit plotting frequencies on the vertical axis",
+    "Because histograms cannot represent more than three categories at once",
+    "Because categorical classes lack continuous numerical boundaries connecting adjacent categories"
+   ],
+   "correct_index": 3,
+   "explanation": "In a bar chart for categorical data, gaps between uniform bars reflect distinct qualitative categories rather than intervals on a continuous number line.",
+   "source": "Slides/Week 01/Lecture 02.pdf, slides 14-15; Slides/Week 02/Lecture 03.pdf, slides 5-8"
+  },
+  {
+   "id": "PS-022",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 1,
+   "stem": "Which measure of central tendency is defined as the middle value after ranking all observations in ascending or descending order?",
+   "options": [
+    "Median",
+    "Arithmetic mean",
+    "Mode",
+    "Harmonic mean"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 04 defines the median as the central ranked value dividing an ordered dataset into two halves (or the mean of the two middle values when n is even).",
+   "source": "Slides/Week 02/Lecture 04.pdf, slides 3, 10"
+  },
+  {
+   "id": "PS-023",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 1,
+   "stem": "According to the summary table in Lecture 04, which measure of central tendency best describes highly skewed interval/ratio data containing outliers?",
+   "options": [
+    "Median",
+    "Geometric mean",
+    "Harmonic mean",
+    "Arithmetic mean"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 04 recommends the median for skewed data or datasets with extreme outliers, whereas the mean suits symmetric normal data without outliers.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 20"
+  },
+  {
+   "id": "PS-024",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 1,
+   "stem": "When averaging rates or ratios where the numerator stays fixed—such as constant-distance trip segments at varying speeds—which mean is appropriate?",
+   "options": [
+    "Harmonic mean",
+    "Arithmetic mean",
+    "Weighted mode",
+    "Geometric mean"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 04 defines the harmonic mean as the reciprocal of the arithmetic mean of reciprocals, used for rates like speed over a fixed distance.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slides 3, 17, 20"
+  },
+  {
+   "id": "PS-025",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 1,
+   "stem": "For positive observations growing multiplicatively (such as consecutive percentage growth factors), which measure gives the average rate of change?",
+   "options": [
+    "Median",
+    "Mode",
+    "Harmonic mean",
+    "Geometric mean"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 04 defines the geometric mean (nth root of the product of n positive values) for multiplicative data such as growth factors, ratios, and rates of change.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slides 3, 16, 20"
+  },
+  {
+   "id": "PS-026",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 2,
+   "stem": "A student scores 80, 90, and 70 on three evaluations carrying weights 2, 3, and 5 respectively. What is the weighted mean score?",
+   "options": [
+    "81.5",
+    "80.0",
+    "76.0",
+    "78.0"
+   ],
+   "correct_index": 3,
+   "explanation": "Using sum(w*x)/sum(w): (80*2 + 90*3 + 70*5)/(2 + 3 + 5) = (160 + 270 + 350)/10 = 780/10 = 78.0.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 6"
+  },
+  {
+   "id": "PS-027",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 2,
+   "stem": "Section A (20 students) has a mean test score of 65, while Section B (30 students) has a mean of 80. What is the combined mean across all 50 students?",
+   "options": [
+    "75.0",
+    "72.5",
+    "76.5",
+    "74.0"
+   ],
+   "correct_index": 3,
+   "explanation": "By the combined mean formula, (20*65 + 30*80)/(20 + 30) = (1300 + 2400)/50 = 3700/50 = 74.0.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 9"
+  },
+  {
+   "id": "PS-028",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 2,
+   "stem": "A grouped table has class boundaries 9.5-19.5 (f=5), 19.5-29.5 (f=12), and 29.5-39.5 (f=3). Using the grouped median formula l + (h/f)*(n/2 - c), what is the median?",
+   "options": [
+    "22.50",
+    "25.17",
+    "24.50",
+    "23.67"
+   ],
+   "correct_index": 3,
+   "explanation": "Here n = 20, n/2 = 10 falls in 19.5-29.5 (l = 19.5, h = 10, f = 12, c = 5), giving 19.5 + (10/12)*(10 - 5) = 19.5 + 4.17 = 23.67.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 12"
+  },
+  {
+   "id": "PS-029",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 2,
+   "stem": "A courier drives 15 km outbound at 20 km/h and returns the same 15 km route at 60 km/h. Using the harmonic mean, what is the average speed for the round trip?",
+   "options": [
+    "45 km/h",
+    "30 km/h",
+    "40 km/h",
+    "35 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "Because the distance is equal for both legs, H.M = 2 / (1/20 + 1/60) = 2 / (4/60) = 30 km/h.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slides 17-18"
+  },
+  {
+   "id": "PS-030",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 2,
+   "stem": "An investment multiplies by factors 2, 4, and 8 over three consecutive years. What is the average annual growth factor using the geometric mean?",
+   "options": [
+    "4.0",
+    "3.5",
+    "5.0",
+    "4.67"
+   ],
+   "correct_index": 0,
+   "explanation": "The geometric mean is the cube root of (2 * 4 * 8) = cube root of 64 = 4.0.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slides 16, 18"
+  },
+  {
+   "id": "PS-031",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 3,
+   "stem": "For the grouped table with classes 9.5-19.5 (f=5), 19.5-29.5 (f=12), and 29.5-39.5 (f=3), what is the grouped mode using Lecture 04's formula?",
+   "options": [
+    "23.875",
+    "22.875",
+    "25.125",
+    "24.500"
+   ],
+   "correct_index": 0,
+   "explanation": "Modal class is 19.5-29.5 (l = 19.5, h = 10, fm = 12, f1 = 5, f2 = 3): mode = 19.5 + ((12 - 5)/((12 - 5) + (12 - 3)))*10 = 19.5 + (7/16)*10 = 23.875.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 14"
+  },
+  {
+   "id": "PS-032",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 3,
+   "stem": "To simplify computing a grouped mean, an analyst transforms class midpoints x_i using u_i = (x_i - 50)/10 and finds u_bar = 1.4. What is the true mean x_bar?",
+   "options": [
+    "51.4",
+    "66.4",
+    "64.0",
+    "70.0"
+   ],
+   "correct_index": 2,
+   "explanation": "With x_i = a + h*u_i (a = 50, h = 10), x_bar = a + h*u_bar = 50 + 10*(1.4) = 64.0.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 8"
+  },
+  {
+   "id": "PS-033",
+   "topic": "Measures of Central Tendency",
+   "difficulty": 3,
+   "stem": "When computing the mean of numerically coded Likert survey ratings (such as 1 = Poor to 5 = Excellent), what methodological caveat must be reported per Lecture 04?",
+   "options": [
+    "Coded responses must always be multiplied by 100 before summing",
+    "Ordinal data is temporarily treated as interval data for arithmetic averaging",
+    "Weighted means become identical to geometric means under Likert coding",
+    "The mode cannot be identified once categories are assigned integer codes"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 04 emphasizes that averaging coded ordinal responses treats ordinal ranks as if equally spaced interval values, which must be stated as a caveat.",
+   "source": "Slides/Week 02/Lecture 04.pdf, slide 7"
+  },
+  {
+   "id": "PS-034",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 1,
+   "stem": "How many values define quartiles, deciles, and percentiles respectively when partitioning a distribution into equal parts?",
+   "options": [
+    "3 quartiles, 9 deciles, 99 percentiles",
+    "2 quartiles, 5 deciles, 50 percentiles",
+    "4 quartiles, 10 deciles, 100 percentiles",
+    "3 quartiles, 10 deciles, 99 percentiles"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 05 notes that 3 quartiles divide data into 4 equal parts, 9 deciles divide it into 10 equal parts, and 99 percentiles divide it into 100 equal parts.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 4"
+  },
+  {
+   "id": "PS-035",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 1,
+   "stem": "In Lecture 05, which quantile values share the exact same position in a distribution as the 50th percentile (P_50)?",
+   "options": [
+    "Third quartile (Q_3) and fifth decile (D_5)",
+    "First decile (D_1) and median",
+    "Second quartile (Q_2), fifth decile (D_5), and median",
+    "First quartile (Q_1) and fourth decile (D_4)"
+   ],
+   "correct_index": 2,
+   "explanation": "Q_2, D_5, P_50, and the median all mark the point with 50% of the ordered distribution below and 50% above.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slides 4-5"
+  },
+  {
+   "id": "PS-036",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 1,
+   "stem": "What are the IQR-rule fences stated in Lecture 05 beyond which observations are flagged as potential outliers?",
+   "options": [
+    "Below Q1 - 1.5*IQR or above Q3 + 1.5*IQR",
+    "Below Q1 - IQR or above Q3 + IQR",
+    "Below D1 or above D9",
+    "Below Q2 - 2*IQR or above Q2 + 2*IQR"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 05 specifies the Tukey/IQR outlier rule: observations below Q1 - 1.5*IQR or above Q3 + 1.5*IQR are outliers.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 2"
+  },
+  {
+   "id": "PS-037",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 2,
+   "stem": "Consider the 16 ordered values: 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 18, 19, 20, 22, 25, 28. Using Lecture 05's np rule, what is the lower quartile Q1?",
+   "options": [
+    "6.5",
+    "8.0",
+    "7.5",
+    "7.0"
+   ],
+   "correct_index": 2,
+   "explanation": "Here n*p = 16 * 0.25 = 4 (an integer), so Lecture 05 averages the 4th value (7) and 5th value (8): (7 + 8)/2 = 7.5.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 6"
+  },
+  {
+   "id": "PS-038",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 2,
+   "stem": "For the 16 ordered values 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 18, 19, 20, 22, 25, 28, what is the 7th decile (D_7) under Lecture 05's rule?",
+   "options": [
+    "18.5",
+    "19",
+    "18",
+    "20"
+   ],
+   "correct_index": 1,
+   "explanation": "Here n*p = 16 * 0.70 = 11.2, which is not an integer, so we round up to the 12th ordered observation, which is 19.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 6"
+  },
+  {
+   "id": "PS-039",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 2,
+   "stem": "If a dataset has Q1 = 20 and Q3 = 36, what are the lower and upper outlier threshold fences under the IQR rule?",
+   "options": [
+    "Lower = 0, Upper = 48",
+    "Lower = -16, Upper = 72",
+    "Lower = 4, Upper = 52",
+    "Lower = -4, Upper = 60"
+   ],
+   "correct_index": 3,
+   "explanation": "IQR = 36 - 20 = 16, so 1.5*IQR = 24. Thus the lower fence is 20 - 24 = -4 and the upper fence is 36 + 24 = 60.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 2"
+  },
+  {
+   "id": "PS-040",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 2,
+   "stem": "A grouped table of 80 values has boundaries 0-10 (f=10), 10-20 (f=15), 20-30 (f=25), 30-40 (f=20), 40-50 (f=10). What is the upper quartile Q3?",
+   "options": [
+    "35.0",
+    "37.5",
+    "32.5",
+    "40.0"
+   ],
+   "correct_index": 0,
+   "explanation": "With n*0.75 = 60, the desired class is 30-40 (l = 30, h = 10, f = 20, c = 50), so Q3 = 30 + (10/20)*(60 - 50) = 35.0.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 8"
+  },
+  {
+   "id": "PS-041",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 3,
+   "stem": "In Lecture 05's ungrouped quantile algorithm, why are two distinct index rules applied depending on whether np is an integer or non-integer?",
+   "options": [
+    "Rounding down non-integer np would overestimate the top 10 percent",
+    "Integer np applies exclusively to continuous grouped histograms",
+    "Non-integer np requires deleting the largest observation before averaging",
+    "Integer np falls strictly between the kth and (k+1)th points so their average splits proportions evenly"
+   ],
+   "correct_index": 3,
+   "explanation": "When np = k is an integer, exactly k values lie at or below the k-th observation and n - k above it, so the mean of the k-th and (k+1)-th marks the exact boundary; otherwise rounding up locates the single point spanning np.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 6"
+  },
+  {
+   "id": "PS-042",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 3,
+   "stem": "Why do financial analysts use percentiles (such as the 5th percentile for Value at Risk) rather than only mean and standard deviation in skewed settings?",
+   "options": [
+    "Only percentiles can measure nominal asset categories",
+    "Quantiles pinpoint tail thresholds robustly without assuming normality",
+    "Percentiles always equal the arithmetic mean in skewed distributions",
+    "Percentiles require zero ordering of raw historical portfolio returns"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 05 notes that quantiles measure threshold cut-offs and tail risk robustly without requiring distributional normality or distortion by extreme values.",
+   "source": "Slides/Week 03/Lecture 05.pdf, slides 2-3"
+  },
+  {
+   "id": "PS-043",
+   "topic": "Quantiles: Quartiles, Deciles, and Percentiles",
+   "difficulty": 3,
+   "stem": "When finding the 3rd decile (D_3) from a grouped distribution with n = 400 and class frequencies summing to 81 prior to class [15, 20) (which has f = 62), what is np_3 and why does D_3 fall in [15, 20)?",
+   "options": [
+    "np_3 = 30, which lies below the cumulative count of 81",
+    "np_3 = 200, which equals half of the total sample",
+    "np_3 = 120, which exceeds 81 and lies within 81 + 62 = 143",
+    "np_3 = 380, which locates the upper 5 percent class"
+   ],
+   "correct_index": 2,
+   "explanation": "For D_3, n*p_3 = 400 * (3/10) = 120; since cumulative frequency before [15, 20) is 81 and through [15, 20) is 143, the 120th item lies inside [15, 20).",
+   "source": "Slides/Week 03/Lecture 05.pdf, slide 8; Assignments/Assignment 01 (Solution) (11).jpg"
+  },
+  {
+   "id": "PS-044",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 1,
+   "stem": "Why are averages alone insufficient to characterize a dataset, according to Lecture 06?",
+   "options": [
+    "Two datasets with identical means must always share identical ranges",
+    "Averages cannot be computed for continuous measurements",
+    "Averages locate the center without showing how spread out values are",
+    "Averages exist only for discrete categorical tables"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 06 shows three curves sharing the same mean but different widths, explaining that dispersion measures scatter or variation around the central value.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slides 2-3"
+  },
+  {
+   "id": "PS-045",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 1,
+   "stem": "In Lecture 06, how is Quartile Deviation (Q.D) defined mathematically?",
+   "options": [
+    "(Q3 + Q1) / 2",
+    "Q3 - Q1",
+    "(Q3 - Q1) / 2",
+    "(xmax - xmin) / 2"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 06 defines Interquartile Range as Q3 - Q1 and Quartile Deviation (semi-interquartile range) as (Q3 - Q1)/2.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 7"
+  },
+  {
+   "id": "PS-046",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 1,
+   "stem": "What is the standard deviation of a constant value a (that is, S.D(a)) according to the properties in Lecture 06?",
+   "options": [
+    "1",
+    "a^2",
+    "a",
+    "0"
+   ],
+   "correct_index": 3,
+   "explanation": "Because every observation equals the constant a with zero deviation from the mean, S.D(a) = 0.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 12"
+  },
+  {
+   "id": "PS-047",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 1,
+   "stem": "Which formula defines the Coefficient of Variation (C.V) in Lecture 06?",
+   "options": [
+    "(variance / range) * 100",
+    "(mean / standard deviation) * 100",
+    "(standard deviation / mean) * 100",
+    "(Q3 - Q1) / median * 100"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 06 defines C.V = (standard deviation / mean) * 100 to compare relative variability across series.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 14"
+  },
+  {
+   "id": "PS-048",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 2,
+   "stem": "Using Lecture 06's formula s^2 = sum((x_i - x_bar)^2)/n, what are the variance and standard deviation of the dataset {2, 4, 6, 8}?",
+   "options": [
+    "Variance = 4.0, SD = 2.0",
+    "Variance = 20.0, SD = 4.47",
+    "Variance = 6.67, SD = 2.58",
+    "Variance = 5.0, SD = 2.236"
+   ],
+   "correct_index": 3,
+   "explanation": "Mean is 5; squared deviations are (-3)^2 + (-1)^2 + 1^2 + 3^2 = 20; dividing by n = 4 gives variance 5.0 and SD sqrt(5) = 2.236.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slides 9-10"
+  },
+  {
+   "id": "PS-049",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 2,
+   "stem": "If a dataset has lower quartile Q1 = 18 and upper quartile Q3 = 42, what is its quartile deviation?",
+   "options": [
+    "24",
+    "6",
+    "30",
+    "12"
+   ],
+   "correct_index": 3,
+   "explanation": "IQR = Q3 - Q1 = 42 - 18 = 24, so Quartile Deviation = 24/2 = 12.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 7"
+  },
+  {
+   "id": "PS-050",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 2,
+   "stem": "Random variable X has standard deviation 4. If every observation is transformed as Y = 3X + 7, what is S.D(Y)?",
+   "options": [
+    "19",
+    "12",
+    "4",
+    "11"
+   ],
+   "correct_index": 1,
+   "explanation": "By standard deviation properties, adding constant 7 leaves SD unchanged while scaling by 3 multiplies SD by |3|: S.D(3X + 7) = 3 * 4 = 12.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 12"
+  },
+  {
+   "id": "PS-051",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 2,
+   "stem": "Series A has mean 50 and SD 5, while Series B has mean 120 and SD 18. Which series shows greater consistency based on the Coefficient of Variation?",
+   "options": [
+    "Series B, because 18 > 5",
+    "Series A, because its C.V (10%) is lower than Series B's C.V (15%)",
+    "Series B, because its mean is larger",
+    "Both have identical relative consistency"
+   ],
+   "correct_index": 1,
+   "explanation": "C.V(A) = (5/50)*100 = 10% and C.V(B) = (18/120)*100 = 15%. Lecture 06 states a lower C.V indicates greater consistency and homogeneity.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 14"
+  },
+  {
+   "id": "PS-052",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 3,
+   "stem": "If X and Y are independent variables with Var(X) = 9 and Var(Y) = 16, what is S.D(X - Y) according to Lecture 06?",
+   "options": [
+    "5",
+    "1",
+    "7",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "For independent variables, Var(X - Y) = Var(X) + Var(Y) = 9 + 16 = 25, so S.D(X - Y) = sqrt(25) = 5.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 12"
+  },
+  {
+   "id": "PS-053",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 3,
+   "stem": "Group 1 (n=10) has mean 20 and SD 3; Group 2 (n=10) has mean 30 and SD 3. What is the combined standard deviation s_c across all 20 items?",
+   "options": [
+    "4.24",
+    "6.00",
+    "5.83",
+    "3.00"
+   ],
+   "correct_index": 2,
+   "explanation": "Combined mean is 25; each group differs from 25 by 5, so s_c = sqrt((10*(9 + 25) + 10*(9 + 25))/20) = sqrt(34) = 5.83.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 12"
+  },
+  {
+   "id": "PS-054",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 3,
+   "stem": "Why is standard deviation invariant to shifting data by a constant (S.D(X + a) = S.D(X)) while changing proportionally under scaling (S.D(aX) = |a|S.D(X))?",
+   "options": [
+    "Shifting cancels out negative values while scaling leaves distances unchanged",
+    "Standard deviation depends solely on the minimum value rather than deviations from the mean",
+    "Adding a shifts both X and X_bar equally, leaving deviations unchanged, while multiplying scales deviations",
+    "Adding a increases the total sample size n in the denominator"
+   ],
+   "correct_index": 2,
+   "explanation": "Every deviation (X_i + a) - (X_bar + a) simplifies to X_i - X_bar, whereas scaling multiplies every deviation by a, scaling SD by |a|.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slides 12-13"
+  },
+  {
+   "id": "PS-055",
+   "topic": "Measures of Dispersion and Coefficient of Variation",
+   "difficulty": 3,
+   "stem": "When comparing dispersion across two datasets measured in different units (e.g., heights in cm vs. weights in kg), why is C.V preferred over variance or SD?",
+   "options": [
+    "Variance cancels out outliers completely before comparison",
+    "C.V divides SD by the mean, producing a unitless percentage",
+    "Standard deviation cannot be computed for positive measurements",
+    "Range automatically converts kilograms into centimeters"
+   ],
+   "correct_index": 1,
+   "explanation": "Dividing standard deviation by the mean cancels units, yielding a dimensionless percentage that fairly compares relative spread across different scales.",
+   "source": "Slides/Week 04/Lecture 06.pdf, slide 14"
+  },
+  {
+   "id": "PS-056",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 1,
+   "stem": "Which five summary values are required to construct a box plot according to Lecture 07?",
+   "options": [
+    "Minimum, Q1, median (Q2), Q3, and maximum",
+    "Mode, median, mean, IQR, and standard deviation",
+    "Mean, variance, skewness, kurtosis, and range",
+    "D1, Q1, mean, Q3, and D9"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 07 lists the five-number summary for a box plot: Minimum, Lower quartile (Q1), Median (Q2), Upper quartile (Q3), and Maximum.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slide 2"
+  },
+  {
+   "id": "PS-057",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 1,
+   "stem": "In Lecture 07's discussion of the first four moments about the mean (m_1, m_2, m_3, m_4), what is the value of the 1st moment about the mean (m_1) for any dataset?",
+   "options": [
+    "Always equal to 1",
+    "Always 0",
+    "Always equal to the median",
+    "Always equal to the variance"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 states that m_1 = sum(x_i - x_bar)/n is always 0, while m_2 captures variance, m_3 captures skewness, and m_4 captures kurtosis.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slide 5"
+  },
+  {
+   "id": "PS-058",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 1,
+   "stem": "Which inequality between Mean, Median, and Mode characterizes a positively skewed (right-skewed) unimodal distribution in Lecture 07?",
+   "options": [
+    "Mean = Median = Mode",
+    "Mean > Median > Mode",
+    "Mode > Median > Mean",
+    "Median > Mean > Mode"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 displays Positively-Skewed distributions as having Mean > Median > Mode (pulled right by the long upper tail), and Negatively-Skewed as Mode > Median > Mean.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slide 6"
+  },
+  {
+   "id": "PS-059",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 1,
+   "stem": "Under Lecture 07's kurtosis measure b_2 = m_4 / (m_2)^2, what value classifies a distribution as mesokurtic (normal peakedness)?",
+   "options": [
+    "b_2 < 1",
+    "b_2 = 0",
+    "b_2 = 3",
+    "b_2 = 1"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 07 classifies b_2 = 3 as mesokurtic (normal), b_2 < 3 as platykurtic (flatter), and b_2 > 3 as leptokurtic (more peaked).",
+   "source": "Slides/Week 04/Lecture 07.pdf, slides 8-9"
+  },
+  {
+   "id": "PS-060",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 2,
+   "stem": "For the data {-3, -1, 1, 3}, compute the second central moment m_2 and fourth central moment m_4, then find b_2 = m_4 / (m_2)^2.",
+   "options": [
+    "b_2 = 0.64 (negatively skewed)",
+    "b_2 = 1.64 (platykurtic)",
+    "b_2 = 3.00 (mesokurtic)",
+    "b_2 = 4.00 (leptokurtic)"
+   ],
+   "correct_index": 1,
+   "explanation": "Mean is 0, m_2 = (9 + 1 + 1 + 9)/4 = 5, m_4 = (81 + 1 + 1 + 81)/4 = 41, so b_2 = 41 / 25 = 1.64 < 3, indicating a platykurtic shape.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slides 5, 9"
+  },
+  {
+   "id": "PS-061",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 2,
+   "stem": "If a distribution has m_2 = 4 and m_4 = 64, what is its kurtosis coefficient b_2 and corresponding classification?",
+   "options": [
+    "b_2 = 16 (leptokurtic)",
+    "b_2 = 3 (mesokurtic)",
+    "b_2 = 2 (platykurtic)",
+    "b_2 = 4 (leptokurtic)"
+   ],
+   "correct_index": 3,
+   "explanation": "b_2 = m_4 / (m_2)^2 = 64 / 4^2 = 64 / 16 = 4. Since b_2 > 3, the distribution is leptokurtic.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slides 8-9"
+  },
+  {
+   "id": "PS-062",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 2,
+   "stem": "According to Lecture 07's box plot breakdown, what percentage of observations lie inside the central box between Q1 and Q3?",
+   "options": [
+    "75%",
+    "25%",
+    "50%",
+    "95%"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 07 slide 3 illustrates four 25% segments: 25% from min to Q1, 25% from Q1 to Q2, 25% from Q2 to Q3 (making 50% inside the box), and 25% from Q3 to max.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slide 3"
+  },
+  {
+   "id": "PS-063",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 2,
+   "stem": "A dataset yields moment skewness sign sqrt(b_1) < 0. What does this indicate about the distribution's shape?",
+   "options": [
+    "It is positively skewed (right-tailed)",
+    "It is perfectly symmetrical",
+    "It is necessarily leptokurtic",
+    "It is negatively skewed (left-tailed)"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 07 specifies sqrt(b_1) = 0 for symmetry, sqrt(b_1) < 0 for negatively skewed, and sqrt(b_1) > 0 for positively skewed distributions.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slide 7"
+  },
+  {
+   "id": "PS-064",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 3,
+   "stem": "In a box plot where the right whisker (Q3 to Max) is much longer than the left whisker (Min to Q1) and the median line sits near Q1, what skewness is indicated?",
+   "options": [
+    "Zero dispersion",
+    "Exact symmetry",
+    "Positive (right) skewness",
+    "Negative (left) skewness"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 07 slide 3 and Assignment 01 confirm that an elongated upper whisker with Q2 closer to Q1 indicates positive (right) skewness.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slides 3, 6; Assignments/Assignment 01 (Solution) (21).jpg"
+  },
+  {
+   "id": "PS-065",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 3,
+   "stem": "Suppose a distribution has b_1 = 0 (since m_3 = 0). Could it still differ from a standard normal bell curve in peak sharpness?",
+   "options": [
+    "Yes, because b_1 measures symmetry while kurtosis b_2 can be above or below 3",
+    "No, because zero skewness automatically forces m_4 = 3*(m_2)^2",
+    "No, because m_1 must be nonzero whenever kurtosis differs from 3",
+    "Yes, only if the standard deviation equals zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Symmetry (m_3 = 0) does not determine kurtosis: symmetric distributions like {-3, -1, 1, 3} have b_1 = 0 yet b_2 = 1.64 != 3.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slides 5-9"
+  },
+  {
+   "id": "PS-066",
+   "topic": "Box Plots, Moments, Skewness, and Kurtosis",
+   "difficulty": 3,
+   "stem": "If a symmetrical distribution is known to be mesokurtic with m_4 = 768, what must its variance m_2 and standard deviation equal?",
+   "options": [
+    "m_2 = 256 and SD = 16",
+    "m_2 = 16 and SD = 4",
+    "m_2 = 8 and SD = 2.83",
+    "m_2 = 12 and SD = 3.46"
+   ],
+   "correct_index": 1,
+   "explanation": "For a mesokurtic curve, b_2 = m_4 / m_2^2 = 3, so m_2^2 = 768/3 = 256, giving variance m_2 = 16 and standard deviation = sqrt(16) = 4.",
+   "source": "Slides/Week 04/Lecture 07.pdf, slide 9; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (04).jpg"
+  },
+  {
+   "id": "PS-067",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 1,
+   "stem": "In Lecture 08 terminology, how are 'sample space' and 'event' related?",
+   "options": [
+    "A sample space is a single trial, and an event is its mean",
+    "An event always equals the entire sample space",
+    "A sample space contains only equally likely favorable outcomes",
+    "A sample space is the set of all possible outcomes, and an event is a subset of it"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 defines a sample point as one experimental outcome, the sample space as the set of all sample points, and an event as any subset of the sample space.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 5"
+  },
+  {
+   "id": "PS-068",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 1,
+   "stem": "When are events A, B, and C called 'exhaustive' in Lecture 08?",
+   "options": [
+    "When every experiment is repeated infinitely",
+    "When each event has probability 1/3",
+    "When their union equals the entire sample space S",
+    "When none of them share any common sample point"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 08 defines events as exhaustive if their union covers all outcomes in the sample space (A U B U C ... = S).",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 9"
+  },
+  {
+   "id": "PS-069",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 1,
+   "stem": "Which approach to assigning probability is appropriate when rapid economic change renders historical data inapplicable and personal judgment expresses degree of belief?",
+   "options": [
+    "Axiomatic permutation method",
+    "Subjective method",
+    "Relative frequency (a posteriori) method",
+    "Classical (a priori) method"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 08 explains that the subjective method uses judgment and degree of belief when historical relative frequencies are unavailable or conditions change rapidly.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slides 25, 29"
+  },
+  {
+   "id": "PS-070",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 1,
+   "stem": "What are the three axioms of probability presented in Lecture 08 for sample points A_i?",
+   "options": [
+    "All outcomes are equally likely, independent, and continuous",
+    "P(A_i) can be negative, sums to n, and intersections multiply",
+    "0 <= P(A_i) <= 1, total probability sums to 1, and mutually exclusive unions add",
+    "Probability equals n/m and requires sampling with replacement"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 08 slide 28 states the three axioms: non-negativity/boundedness 0 <= P(A_i) <= 1, normalization sum P(A_i) = 1, and additivity for mutually exclusive events.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 28"
+  },
+  {
+   "id": "PS-071",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 2,
+   "stem": "A custom server builder offers 4 processor models, 3 memory sizes, and 5 storage drives. By the counting rule for multiplication, how many distinct server configurations exist?",
+   "options": [
+    "23",
+    "12",
+    "120",
+    "60"
+   ],
+   "correct_index": 3,
+   "explanation": "By the multiplication rule n_1 * n_2 * n_3 = 4 * 3 * 5 = 60 distinct server configurations.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 13"
+  },
+  {
+   "id": "PS-072",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 2,
+   "stem": "An organization chooses a president, secretary, and treasurer from 8 eligible members (no person holds two offices). How many ordered selections are possible?",
+   "options": [
+    "336",
+    "512",
+    "24",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "Order matters without replacement, so P(8, 3) = 8! / 5! = 8 * 7 * 6 = 336.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 16"
+  },
+  {
+   "id": "PS-073",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 2,
+   "stem": "How many distinct 4-person testing committees can be chosen from 9 software engineers when role order does not matter?",
+   "options": [
+    "84",
+    "126",
+    "36",
+    "3024"
+   ],
+   "correct_index": 1,
+   "explanation": "Since order does not matter, C(9, 4) = 9! / (4! * 5!) = (9 * 8 * 7 * 6) / 24 = 126.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 17"
+  },
+  {
+   "id": "PS-074",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 2,
+   "stem": "A pair of fair six-sided dice is tossed once. What is the probability that the sum of the faces equals 9?",
+   "options": [
+    "1/9",
+    "5/36",
+    "1/12",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "Out of 36 equally likely pairs, 4 sum to 9: (3,6), (4,5), (5,4), and (6,3), giving 4/36 = 1/9.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slides 26, 31"
+  },
+  {
+   "id": "PS-075",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 2,
+   "stem": "A fair coin is tossed 3 times. Using the classical method, what is the probability of observing at least 2 heads?",
+   "options": [
+    "1/2",
+    "3/4",
+    "5/8",
+    "3/8"
+   ],
+   "correct_index": 0,
+   "explanation": "Out of 2^3 = 8 outcomes, 3 have 2 heads and 1 has 3 heads, yielding (3 + 1)/8 = 4/8 = 1/2.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slides 26, 30"
+  },
+  {
+   "id": "PS-076",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 3,
+   "stem": "Using the 5-letter set {A, B, C, D, E}, compare the number of 3-letter selections under (i) with replacement ordered, (ii) without replacement ordered, and (iii) without replacement unordered.",
+   "options": [
+    "125, 30, and 15 respectively",
+    "60, 125, and 20 respectively",
+    "125, 60, and 10 respectively",
+    "243, 60, and 10 respectively"
+   ],
+   "correct_index": 2,
+   "explanation": "With replacement ordered gives 5^3 = 125; without replacement ordered gives P(5, 3) = 60; without replacement unordered gives C(5, 3) = 10.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slides 14-17"
+  },
+  {
+   "id": "PS-077",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 3,
+   "stem": "Why can the observed proportion m/n of heads in 10 coin flips deviate sharply from 0.5, yet still align with the relative frequency definition in Lecture 08?",
+   "options": [
+    "Because mutually exclusive events only sum to 1 when n exceeds 1,000",
+    "Because the classical definition only applies when outcomes are unequal",
+    "Because small samples always obey subjective degree-of-belief axioms",
+    "Because relative frequency defines P(A) as the limit of m/n as n approaches infinity"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 defines P(A) = lim_{n->infinity} (m/n); small numbers of trials may fluctuate far from the theoretical probability.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 27; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (05).jpg"
+  },
+  {
+   "id": "PS-078",
+   "topic": "Sample Spaces, Counting Rules, and Probability Definitions",
+   "difficulty": 3,
+   "stem": "Can two events with nonzero probabilities in the same sample space be simultaneously mutually exclusive and exhaustive? What condition must hold?",
+   "options": [
+    "Never, because mutually exclusive sets cannot have any union",
+    "Yes, whenever they partition S so A intersection B is empty and P(A) + P(B) = 1",
+    "Only when both events are drawn with replacement",
+    "Only if their intersection probability equals 0.5"
+   ],
+   "correct_index": 1,
+   "explanation": "Mutually exclusive events are disjoint (empty intersection), and if their union covers all of S (like A and its complement), they partition S with P(A) + P(B) = 1.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slides 7, 9, 28"
+  },
+  {
+   "id": "PS-079",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 1,
+   "stem": "If A is any event in sample space S, what is the complement law stated in Lecture 09?",
+   "options": [
+    "P(A') = 1 / P(A)",
+    "P(A') = 1 - P(A)",
+    "P(A') = P(A) - 1",
+    "P(A') = P(A)^2"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 09 slide 2 states the complement rule P(A_bar) = 1 - P(A).",
+   "source": "Slides/Week 06/Lecture 09.pdf, slide 2"
+  },
+  {
+   "id": "PS-080",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 1,
+   "stem": "When two events A and B are NOT mutually exclusive, what expression gives P(A union B)?",
+   "options": [
+    "P(A) * P(B)",
+    "P(A) + P(B) - P(A intersection B)",
+    "P(A) + P(B) + P(A intersection B)",
+    "P(A) + P(B)"
+   ],
+   "correct_index": 1,
+   "explanation": "By the general addition rule in Lecture 09, subtracting P(A intersection B) removes double-counting of outcomes in both A and B.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slide 2"
+  },
+  {
+   "id": "PS-081",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 1,
+   "stem": "In Lecture 09, what formula computes the probability that event A occurs while event B does NOT occur, P(A intersection B')?",
+   "options": [
+    "P(B) - P(A)",
+    "P(A) + P(A intersection B)",
+    "P(A) - P(A intersection B)",
+    "1 - P(B)"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 09 slide 3 states P(A intersection B_bar) = P(A) - P(A intersection B).",
+   "source": "Slides/Week 06/Lecture 09.pdf, slide 3"
+  },
+  {
+   "id": "PS-082",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 2,
+   "stem": "An integer is chosen uniformly at random from 1 to 120. What is the probability that it is divisible by 4 or by 6?",
+   "options": [
+    "1/4",
+    "5/12",
+    "1/2",
+    "1/3"
+   ],
+   "correct_index": 3,
+   "explanation": "Multiples of 4 = 30, multiples of 6 = 20, multiples of lcm(4,6)=12 = 10; by addition rule (30 + 20 - 10)/120 = 40/120 = 1/3.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slides 2, 7"
+  },
+  {
+   "id": "PS-083",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 2,
+   "stem": "For two events A and B, suppose P(A) = 0.4, P(B) = 0.5, and P(A union B) = 0.7. Find P(A intersection B) and P(A intersection B').",
+   "options": [
+    "0.2 and 0.2",
+    "0.1 and 0.3",
+    "0.2 and 0.3",
+    "0.3 and 0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "P(A intersection B) = 0.4 + 0.5 - 0.7 = 0.2, and P(A intersection B') = P(A) - P(A intersection B) = 0.4 - 0.2 = 0.2.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slides 2-3, 8"
+  },
+  {
+   "id": "PS-084",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 2,
+   "stem": "Three events satisfy P(A) = 0.5, P(B) = 0.4, P(C) = 0.3, P(AB) = 0.2, P(AC) = 0.15, P(BC) = 0.10, and P(ABC) = 0.05. What is P(A union B union C)?",
+   "options": [
+    "0.90",
+    "0.85",
+    "0.80",
+    "0.75"
+   ],
+   "correct_index": 2,
+   "explanation": "By inclusion-exclusion, 0.5 + 0.4 + 0.3 - 0.2 - 0.15 - 0.10 + 0.05 = 0.80.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slides 4, 10"
+  },
+  {
+   "id": "PS-085",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 2,
+   "stem": "Four mutually exclusive outcomes for a component test have probabilities 0.12, 0.18, 0.25, and 0.30. What is the probability that none of those four outcomes occurs?",
+   "options": [
+    "0.70",
+    "0.25",
+    "0.15",
+    "0.85"
+   ],
+   "correct_index": 2,
+   "explanation": "Their union probability is 0.12 + 0.18 + 0.25 + 0.30 = 0.85, so the complement has probability 1 - 0.85 = 0.15.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slides 2-3, 5"
+  },
+  {
+   "id": "PS-086",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 3,
+   "stem": "Using the values P(A)=0.5, P(B)=0.4, P(C)=0.3, P(AB)=0.2, P(AC)=0.15, P(BC)=0.10, P(ABC)=0.05, what is the probability that AT LEAST TWO of the three events occur?",
+   "options": [
+    "0.45",
+    "0.40",
+    "0.35",
+    "0.50"
+   ],
+   "correct_index": 2,
+   "explanation": "P(at least two) = P(AB) + P(AC) + P(BC) - 2*P(ABC) = 0.2 + 0.15 + 0.10 - 2*(0.05) = 0.35.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slides 4, 10"
+  },
+  {
+   "id": "PS-087",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 3,
+   "stem": "Why must P(A intersection B intersection C) be ADDED back at the end of the three-event inclusion-exclusion formula for P(A union B union C)?",
+   "options": [
+    "Because three events are always mutually exclusive unless added together",
+    "Because P(A union B union C) would otherwise exceed 1 whenever A and B overlap",
+    "Because P(A intersection B) excludes outcomes belonging to C",
+    "Because it is added three times by P(A)+P(B)+P(C) and then subtracted three times by pairwise intersections"
+   ],
+   "correct_index": 3,
+   "explanation": "The triple overlap appears +3 times in the individual sums and -3 times in the pairwise subtractions (net 0), so +P(ABC) restores it once.",
+   "source": "Slides/Week 06/Lecture 09.pdf, slide 4"
+  },
+  {
+   "id": "PS-088",
+   "topic": "Laws of Probability: Complement, Addition, and Set Operations",
+   "difficulty": 3,
+   "stem": "If P(A) = 0.65 and P(B) = 0.55 in sample space S, why is it mathematically impossible for A and B to be mutually exclusive?",
+   "options": [
+    "Because P(A union B) must equal P(A) * P(B) for disjoint sets",
+    "Because 1 - P(A) equals P(B) whenever two events overlap",
+    "Because mutually exclusive events must each have probability below 0.50",
+    "Because P(A) + P(B) = 1.20 > 1, forcing P(A intersection B) >= 0.20"
+   ],
+   "correct_index": 3,
+   "explanation": "Since P(A union B) <= 1, if A and B were disjoint then P(A) + P(B) = 1.20 would violate Axiom 2, so their intersection must have probability at least 0.20.",
+   "source": "Slides/Week 05/Lecture 08.pdf, slide 28; Slides/Week 06/Lecture 09.pdf, slides 2-3"
+  },
+  {
+   "id": "PS-089",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 1,
+   "stem": "For two events A and B with P(B) > 0, how is the conditional probability P(A | B) defined in Lecture 10?",
+   "options": [
+    "P(A intersection B) / P(B)",
+    "P(A intersection B) / P(A)",
+    "P(A) * P(B)",
+    "P(A union B) / P(B)"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 10 slide 2 defines conditional probability as P(A | B) = P(A intersection B) / P(B) when P(B) != 0.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slide 2"
+  },
+  {
+   "id": "PS-090",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 1,
+   "stem": "Which equality holds if and only if two events A and B are statistically independent?",
+   "options": [
+    "P(A union B) = P(A) + P(B)",
+    "P(A intersection B) = P(A) * P(B)",
+    "P(A | B) = 1 - P(A)",
+    "P(A intersection B) = 0"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 10 slide 4 defines independence as P(A | B) = P(A) and P(B | A) = P(B), equivalently P(A intersection B) = P(A) * P(B).",
+   "source": "Slides/Week 06/Lecture 10.pdf, slide 4"
+  },
+  {
+   "id": "PS-091",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 1,
+   "stem": "Under the general multiplication rule in Lecture 10 for dependent events with P(A) > 0, what equals P(A intersection B)?",
+   "options": [
+    "P(A) + P(B | A)",
+    "P(A) * P(B | A)",
+    "P(B) / P(A | B)",
+    "P(A) * P(B)"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 10 slide 3 states P(A intersection B) = P(A) * P(B | A) (and symmetrically P(B) * P(A | B)).",
+   "source": "Slides/Week 06/Lecture 10.pdf, slide 3"
+  },
+  {
+   "id": "PS-092",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 2,
+   "stem": "Events A and B are independent with P(A) = 0.3 and P(B) = 0.6. What is the probability that EXACTLY ONE of A or B occurs?",
+   "options": [
+    "0.54",
+    "0.72",
+    "0.42",
+    "0.28"
+   ],
+   "correct_index": 0,
+   "explanation": "P(exactly one) = P(A)*P(B') + P(A')*P(B) = 0.3*(0.4) + 0.7*(0.6) = 0.12 + 0.42 = 0.54.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slides 4, 7"
+  },
+  {
+   "id": "PS-093",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 2,
+   "stem": "An urn contains 5 red balls and 3 blue balls. Two balls are drawn sequentially without replacement. What is the probability that both balls are red?",
+   "options": [
+    "5/14",
+    "3/14",
+    "25/64",
+    "5/16"
+   ],
+   "correct_index": 0,
+   "explanation": "By the multiplication rule without replacement, (5/8) * (4/7) = 20/56 = 5/14.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slides 3, 6"
+  },
+  {
+   "id": "PS-094",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 2,
+   "stem": "If P(B) = 0.5 and P(A intersection B) = 0.15, what is the conditional probability P(A | B)?",
+   "options": [
+    "0.075",
+    "0.65",
+    "0.35",
+    "0.30"
+   ],
+   "correct_index": 3,
+   "explanation": "Applying P(A | B) = P(A intersection B) / P(B) gives 0.15 / 0.50 = 0.30.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slide 2"
+  },
+  {
+   "id": "PS-095",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 2,
+   "stem": "A parallel backup circuit consists of 3 independent components with working probabilities 0.8, 0.9, and 0.5. The system works if at least one component works. What is the system reliability?",
+   "options": [
+    "0.36",
+    "0.01",
+    "0.99",
+    "0.90"
+   ],
+   "correct_index": 2,
+   "explanation": "All three fail independently with probability 0.2 * 0.1 * 0.5 = 0.01, so the system works with probability 1 - 0.01 = 0.99.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slide 9; Assignments/Assignment 02 (Problem).pdf, Q2"
+  },
+  {
+   "id": "PS-096",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 2,
+   "stem": "In a contingency table of 200 manufactured parts, 20 are both defective (D) and scratched (S), 30 are defective without scratches, 10 are scratched without defects, and 140 have neither. Find P(S | D).",
+   "options": [
+    "0.40",
+    "0.25",
+    "0.67",
+    "0.10"
+   ],
+   "correct_index": 0,
+   "explanation": "Total defective parts = 20 + 30 = 50, of which 20 are scratched, so P(S | D) = 20 / 50 = 0.40.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slide 10"
+  },
+  {
+   "id": "PS-097",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 3,
+   "stem": "Events A and B have P(A) > 0 and P(B) > 0. Under what condition can A and B be BOTH mutually exclusive AND independent?",
+   "options": [
+    "Never, because P(A)*P(B) > 0 contradicts P(A intersection B) = 0",
+    "Whenever P(A | B) = 0 and P(A) = 0.5",
+    "Whenever P(A) + P(B) = 1",
+    "Always, because disjointness implies zero correlation"
+   ],
+   "correct_index": 0,
+   "explanation": "Mutually exclusive requires P(A intersection B) = 0, whereas independence requires P(A intersection B) = P(A)*P(B) > 0 when both probabilities are positive—a contradiction.",
+   "source": "Slides/Week 06/Lecture 10.pdf, slides 2-4"
+  },
+  {
+   "id": "PS-098",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 3,
+   "stem": "When three series components have reliabilities r_1 = 0.92, r_2 = 0.95, and r_3 = 0.975, placing a fourth component (r_4 = 0.96) in parallel with which component maximizes overall system reliability?",
+   "options": [
+    "Placement choice makes zero mathematical difference",
+    "In parallel with the weakest component r_1 = 0.92",
+    "In parallel with the strongest component r_3 = 0.975",
+    "In parallel with the middle component r_2 = 0.95"
+   ],
+   "correct_index": 1,
+   "explanation": "Pairing r_4 in parallel with component r_i multiplies total reliability by (1 - (1 - r_i)*(1 - r_4)) / r_i = 1 + (1 - r_4)*(1 - r_i)/r_i, which is strictly largest when r_i is smallest (r_1 = 0.92).",
+   "source": "Assignments/Assignment 02 (Problem).pdf, Q2(1)"
+  },
+  {
+   "id": "PS-099",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 3,
+   "stem": "Suppose two events satisfy P(A) = 0.5, P(B) = 0.5, and P(A union B) = 0.75. Which conclusion justifies computing P(A intersection B) as P(A) * P(B)?",
+   "options": [
+    "Adding P(A) and P(B) always gives the exact union probability for every pair of arbitrary events",
+    "Computing P(A intersection B) = 0.5 + 0.5 - 0.75 = 0.25 matches P(A) * P(B), establishing independence",
+    "Multiplying P(A) by P(B) is valid for all events regardless of whether conditional probabilities differ",
+    "Subtracting P(A union B) from 1 proves that A and B are mutually exclusive with zero overlap"
+   ],
+   "correct_index": 1,
+   "explanation": "Multiplying P(A)*P(B) is only valid after verifying independence; here P(AB) = 0.5 + 0.5 - 0.75 = 0.25 = P(A)*P(B) confirms it.",
+   "source": "Mid Semester Exams/Mid Semester Exams (Problem & Solution) (05).jpg, Q3(ii-iii)"
+  },
+  {
+   "id": "PS-100",
+   "topic": "Conditional Probability, Multiplication Rule, and Independence",
+   "difficulty": 3,
+   "stem": "For three independent alarms with trigger probabilities P(A)=0.6, P(B)=0.5, and P(C)=0.5, someone computes P(at least one) by adding P(A U B) + P(C) = 0.8 + 0.5 = 1.3. What conceptual mistake caused this invalid answer?",
+   "options": [
+    "Treating C as disjoint from A U B instead of subtracting overlap or computing 1 - P(A'B'C')",
+    "Neglecting to double P(C) before applying the complement rule to independent events",
+    "Failing to multiply P(A), P(B), and P(C) together directly to obtain P(A U B U C)",
+    "Assuming independent alarms cannot share common failure intervals in probability space"
+   ],
+   "correct_index": 0,
+   "explanation": "Independence lets us multiply non-trigger probabilities: P(none) = (0.4)(0.5)(0.5) = 0.1, giving P(at least one) = 0.9 rather than an impossible sum > 1.",
+   "source": "Mid Semester Exams/Mid Semester Exams (Problem & Solution) (07).jpg, Part III(3)"
+  },
+  {
+   "id": "PS-101",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 1,
+   "stem": "In Bayesian updating, what distinguishes a prior probability from a posterior probability?",
+   "options": [
+    "Prior probability reflects initial belief before new evidence; posterior probability updates it after observing evidence",
+    "Prior probability applies strictly to continuous variables; posterior probability applies only to discrete counts",
+    "Prior probability always equals zero point five; posterior probability always converges to one point zero",
+    "Prior probability represents the denominator of Bayes rule; posterior probability represents the joint union"
+   ],
+   "correct_index": 0,
+   "explanation": "A prior probability captures what is known before observing sample or experimental information. Bayes' Theorem combines that prior with new information to produce the revised posterior probability.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slides 2-3"
+  },
+  {
+   "id": "PS-102",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 1,
+   "stem": "Which two conditions must a collection of events A1, A2, ..., Ak satisfy to form a valid partition of sample space S for the Law of Total Probability?",
+   "options": [
+    "They must each have nonzero intersection and identical individual probabilities",
+    "They must be mutually exclusive and collectively exhaustive of S",
+    "They must be statistically independent and equally likely under every trial",
+    "They must represent outcomes drawn without replacement from a finite set"
+   ],
+   "correct_index": 1,
+   "explanation": "For the Law of Total Probability and Bayes' Theorem to apply, events A1 through Ak cannot overlap (mutually exclusive) and their union must cover the entire sample space S (exhaustive).",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 3"
+  },
+  {
+   "id": "PS-103",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 1,
+   "stem": "What primary question does Bayes' Theorem answer given conditional probabilities P(B | Ai) and priors P(Ai)?",
+   "options": [
+    "It converts a sample mean directly into an exact population standard deviation",
+    "It reverses the conditioning to find P(Ai | B) after event B has been observed",
+    "It tests whether two categorical frequencies differ significantly from expectation",
+    "It computes the probability that all events Ai happen simultaneously in one trial"
+   ],
+   "correct_index": 1,
+   "explanation": "Bayes' Theorem calculates the inverse conditional probability P(Ai | B) using prior probabilities P(Ai) and forward likelihoods P(B | Ai).",
+   "source": "Slides/Week 07/Lecture 11.pdf, slides 3-4"
+  },
+  {
+   "id": "PS-104",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 2,
+   "stem": "Supplier A provides 60% of a factory's microchips with a 2% defect rate, while Supplier B provides 40% with a 5% defect rate. If a randomly chosen chip is defective, what is the probability it came from Supplier B?",
+   "options": [
+    "0.500",
+    "0.800",
+    "0.625",
+    "0.375"
+   ],
+   "correct_index": 2,
+   "explanation": "Total defect probability is 0.60(0.02) + 0.40(0.05) = 0.032. By Bayes' Theorem, P(B | Defective) = 0.020 / 0.032 = 5/8 = 0.625.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 5"
+  },
+  {
+   "id": "PS-105",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 2,
+   "stem": "A condition affects 4% of a screened population. A diagnostic test correctly flags 90% of affected patients and falsely flags 5% of healthy people. Given a positive test result, what is the probability the patient actually has the condition?",
+   "options": [
+    "3/7 (approximately 0.4286)",
+    "1/2 (approximately 0.5000)",
+    "9/14 (approximately 0.6429)",
+    "4/9 (approximately 0.4444)"
+   ],
+   "correct_index": 0,
+   "explanation": "P(Positive) = 0.04(0.90) + 0.96(0.05) = 0.036 + 0.048 = 0.084. Thus P(Disease | Positive) = 0.036 / 0.084 = 3/7.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 8"
+  },
+  {
+   "id": "PS-106",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 2,
+   "stem": "Three assembly lines X, Y, and Z produce 50%, 30%, and 20% of daily output, with defect rates of 1%, 2%, and 5%, respectively. What is the overall probability that a randomly selected item is defective?",
+   "options": [
+    "0.080",
+    "0.027",
+    "0.015",
+    "0.021"
+   ],
+   "correct_index": 3,
+   "explanation": "By the Law of Total Probability, P(Defective) = 0.50(0.01) + 0.30(0.02) + 0.20(0.05) = 0.005 + 0.006 + 0.010 = 0.021.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slides 4-5"
+  },
+  {
+   "id": "PS-107",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 2,
+   "stem": "A pouch holds 1 fair coin and 2 two-headed coins. One coin is picked at random and flipped once, landing Heads. What is the probability that the selected coin is the fair one?",
+   "options": [
+    "0.500",
+    "0.333",
+    "0.167",
+    "0.200"
+   ],
+   "correct_index": 3,
+   "explanation": "P(Heads) = (1/3)(1/2) + (2/3)(1) = 5/6. The posterior probability P(Fair | Heads) is (1/6) / (5/6) = 1/5 = 0.200.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 7"
+  },
+  {
+   "id": "PS-108",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 3,
+   "stem": "A ternary transmitter sends 0, 1, or 2 with probabilities 0.5, 0.3, and 0.2. Symbol 0 is misread as 1 with probability 0.04; symbol 1 stays 1 with probability 0.95; symbol 2 is misread as 1 with probability 0.05. If symbol 1 is received, what is the probability that 1 was sent?",
+   "options": [
+    "18/21 (approximately 0.8571)",
+    "17/21 (approximately 0.8095)",
+    "19/21 (approximately 0.9048)",
+    "15/21 (approximately 0.7143)"
+   ],
+   "correct_index": 2,
+   "explanation": "P(Receive 1) = 0.5(0.04) + 0.3(0.95) + 0.2(0.05) = 0.020 + 0.285 + 0.010 = 0.315. Therefore P(Send 1 | Receive 1) = 0.285 / 0.315 = 19/21.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 9"
+  },
+  {
+   "id": "PS-109",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 3,
+   "stem": "Using a screening test where disease prevalence is 4%, true positive rate is 90%, and false positive rate is 5%, what is the probability a person has the disease given that the test comes back negative?",
+   "options": [
+    "1/25 (approximately 0.0400)",
+    "1/100 (approximately 0.0100)",
+    "1/10 (approximately 0.1000)",
+    "1/229 (approximately 0.0044)"
+   ],
+   "correct_index": 3,
+   "explanation": "The false negative rate is 1 - 0.90 = 0.10 and true negative rate is 0.95, so P(Negative) = 0.04(0.10) + 0.96(0.95) = 0.916. Thus P(Disease | Negative) = 0.004 / 0.916 = 1/229.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 8"
+  },
+  {
+   "id": "PS-110",
+   "topic": "Bayes' Theorem and Law of Total Probability",
+   "difficulty": 3,
+   "stem": "On a 4-option multiple-choice problem, a student knows the solution with probability 0.75 and guesses uniformly among all 4 choices otherwise. Given the student answers correctly, what is the probability they actually knew the solution?",
+   "options": [
+    "15/16 (approximately 0.9375)",
+    "3/4 (approximately 0.7500)",
+    "4/5 (approximately 0.8000)",
+    "12/13 (approximately 0.9231)"
+   ],
+   "correct_index": 3,
+   "explanation": "Total P(Correct) = 0.75(1) + 0.25(0.25) = 0.8125. By Bayes' Theorem, P(Knew | Correct) = 0.75 / 0.8125 = 12/13.",
+   "source": "Slides/Week 07/Lecture 11.pdf, slide 6"
+  },
+  {
+   "id": "PS-111",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 1,
+   "stem": "Why is the probability P(X = c) equal to zero for any single fixed value c when X is a continuous random variable?",
+   "options": [
+    "Continuous PDFs are always identically equal to zero at integer points",
+    "Probability is measured by area under f(x), and a single point has width zero",
+    "Continuous variables can only assume negative real values over an interval",
+    "Cumulative distribution functions decrease to zero at every isolated constant"
+   ],
+   "correct_index": 1,
+   "explanation": "For a continuous random variable, probabilities correspond to integrals (areas) under the density curve f(x), and the area above a single point [c, c] is zero.",
+   "source": "Slides/Week 07/Lecture 13.pdf, slide 4"
+  },
+  {
+   "id": "PS-112",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 1,
+   "stem": "What two conditions must a function p(x) satisfy to serve as a valid probability mass function (PMF) for a discrete random variable?",
+   "options": [
+    "p(x) must increase monotonically with x, and p(0) must equal 0",
+    "p(x) must exceed 0.5 for every value, and its integral over all x must be finite",
+    "p(x) must be non-negative for all x, and the sum of p(x) across all x must equal 1",
+    "p(x) must be symmetric about the origin, and its maximum must equal 1"
+   ],
+   "correct_index": 2,
+   "explanation": "Every discrete PMF requires non-negative probabilities p(x) >= 0 and total mass summing to 1 across all possible values of X.",
+   "source": "Slides/Week 07/Lecture 12.pdf, slide 4"
+  },
+  {
+   "id": "PS-113",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 1,
+   "stem": "How does the cumulative distribution function F(x) = P(X <= x) behave graphically when X is a discrete random variable?",
+   "options": [
+    "It forms a bell-shaped density curve symmetric around its median",
+    "It forms a non-decreasing step function with jumps equal to p(x) at support values",
+    "It oscillates smoothly between -1 and +1 over the sample space",
+    "It forms a strictly decreasing straight line from 1 down to 0"
+   ],
+   "correct_index": 1,
+   "explanation": "For a discrete random variable, F(x) accumulates probabilities up to x, creating flat intervals punctuated by upward jumps of height p(xi) at each point in the support.",
+   "source": "Slides/Week 07/Lecture 12.pdf, slides 7-8"
+  },
+  {
+   "id": "PS-114",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 1,
+   "stem": "Which pair correctly illustrates one discrete random variable followed by one continuous random variable?",
+   "options": [
+    "Battery voltage in volts; water depth in a reservoir in centimeters",
+    "Number of dropped packets per minute; server response latency in milliseconds",
+    "Daily rainfall depth in millimeters; count of students attending a lecture",
+    "Weight of a parcel in kilograms; height of a building in meters"
+   ],
+   "correct_index": 1,
+   "explanation": "Dropped packets per minute are countable integers (discrete), whereas response latency varies smoothly across a real interval (continuous).",
+   "source": "Slides/Week 07/Lecture 12.pdf, slide 3; Slides/Week 07/Lecture 13.pdf, slide 2"
+  },
+  {
+   "id": "PS-115",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 2,
+   "stem": "A discrete random variable X has PMF p(x) = c(x + 1) for x in {0, 1, 2, 3} and zero elsewhere. What is the constant c, and what is the cumulative probability F(2)?",
+   "options": [
+    "c = 0.25 and F(2) = 0.75",
+    "c = 0.05 and F(2) = 0.30",
+    "c = 0.10 and F(2) = 0.60",
+    "c = 0.10 and F(2) = 0.30"
+   ],
+   "correct_index": 2,
+   "explanation": "Summing p(x) gives c(1 + 2 + 3 + 4) = 10c = 1, so c = 0.10. Then F(2) = p(0) + p(1) + p(2) = 0.10(1 + 2 + 3) = 0.60.",
+   "source": "Slides/Week 07/Lecture 12.pdf, slides 4-7"
+  },
+  {
+   "id": "PS-116",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 2,
+   "stem": "A continuous random variable X has PDF f(x) = k * x^2 on 0 <= x <= 3 and 0 elsewhere. What are the value of k and the probability P(1 <= X <= 2)?",
+   "options": [
+    "k = 1/9 and P(1 <= X <= 2) = 8/27",
+    "k = 1/27 and P(1 <= X <= 2) = 1/9",
+    "k = 1/9 and P(1 <= X <= 2) = 7/27",
+    "k = 1/3 and P(1 <= X <= 2) = 7/9"
+   ],
+   "correct_index": 2,
+   "explanation": "Integrating k*x^2 from 0 to 3 yields k(27/3) = 9k = 1, so k = 1/9. Integrating (1/9)x^2 from 1 to 2 gives (8 - 1)/27 = 7/27.",
+   "source": "Slides/Week 07/Lecture 13.pdf, slides 3-5"
+  },
+  {
+   "id": "PS-117",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 2,
+   "stem": "A discrete random variable X on {0, 1, 2, 3} has CDF values F(0) = 0.15, F(1) = 0.45, F(2) = 0.80, and F(3) = 1.00. What is P(1 < X <= 3)?",
+   "options": [
+    "0.35",
+    "0.85",
+    "0.55",
+    "0.65"
+   ],
+   "correct_index": 2,
+   "explanation": "For any discrete or continuous random variable, P(a < X <= b) = F(b) - F(a). Thus P(1 < X <= 3) = F(3) - F(1) = 1.00 - 0.45 = 0.55.",
+   "source": "Slides/Week 07/Lecture 12.pdf, slide 7"
+  },
+  {
+   "id": "PS-118",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 2,
+   "stem": "For the continuous PDF f(x) = (3/8) * x^2 over 0 <= x <= 2 (and 0 elsewhere), what is the cumulative distribution function F(x) on the interval 0 <= x <= 2?",
+   "options": [
+    "F(x) = x^2 / 4",
+    "F(x) = (3/4) * x",
+    "F(x) = (3/8) * x^3",
+    "F(x) = x^3 / 8"
+   ],
+   "correct_index": 3,
+   "explanation": "Integrating f(t) = (3/8)t^2 from 0 to x gives [(3/8)(t^3/3)] from 0 to x, which simplifies to F(x) = x^3 / 8 for 0 <= x <= 2.",
+   "source": "Slides/Week 07/Lecture 13.pdf, slide 6"
+  },
+  {
+   "id": "PS-119",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 3,
+   "stem": "A continuous random variable X has a triangular PDF f(x) = x for 0 < x <= 1, f(x) = 2 - x for 1 < x <= 2, and 0 otherwise. What is P(0.5 <= X <= 1.5)?",
+   "options": [
+    "0.500",
+    "0.625",
+    "0.875",
+    "0.750"
+   ],
+   "correct_index": 3,
+   "explanation": "Splitting at x = 1, the integral from 0.5 to 1 of x dx equals 0.375 and from 1 to 1.5 of (2 - x) dx also equals 0.375, summing to 0.750.",
+   "source": "Slides/Week 07/Lecture 13.pdf, slide 10"
+  },
+  {
+   "id": "PS-120",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 3,
+   "stem": "Component lifetime X (in years) follows f(x) = 2 / (x + 1)^3 for x >= 0 and 0 for x < 0. What is the probability that a component lasts longer than 3 years?",
+   "options": [
+    "0.9375",
+    "0.0625",
+    "0.2500",
+    "0.1250"
+   ],
+   "correct_index": 1,
+   "explanation": "The CDF for x >= 0 is F(x) = 1 - 1/(x + 1)^2. Therefore P(X > 3) = 1 - F(3) = 1 / (3 + 1)^2 = 1/16 = 0.0625.",
+   "source": "Slides/Week 07/Lecture 13.pdf, slide 14"
+  },
+  {
+   "id": "PS-121",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 3,
+   "stem": "When comparing P(a <= X <= b) and P(a < X < b) for a general random variable X with a < b, which statement is always accurate?",
+   "options": [
+    "The closed interval probability is smaller than the open interval probability whenever f(x) is non-negative",
+    "They are equal for continuous random variables because P(X = a) = P(X = b) = 0, but can differ for discrete ones",
+    "They are always identical for discrete random variables and strictly different for continuous ones",
+    "Both probabilities require subtracting F(b) from F(a) regardless of whether X is discrete or continuous"
+   ],
+   "correct_index": 1,
+   "explanation": "Point probabilities vanish for continuous random variables so endpoints do not change interval probabilities, whereas discrete variables can place positive mass at a or b.",
+   "source": "Slides/Week 07/Lecture 12.pdf, slide 7; Slides/Week 07/Lecture 13.pdf, slide 6"
+  },
+  {
+   "id": "PS-122",
+   "topic": "Discrete and Continuous Random Variables, PDFs, and CDFs",
+   "difficulty": 3,
+   "stem": "A continuous random variable has CDF F(x) = 1 - exp(-0.5x) for x >= 0 and F(x) = 0 for x < 0. What is the median m of this distribution, rounded to three decimal places?",
+   "options": [
+    "2.000",
+    "1.000",
+    "0.693",
+    "1.386"
+   ],
+   "correct_index": 3,
+   "explanation": "Setting F(m) = 0.5 gives exp(-0.5m) = 0.5, so -0.5m = ln(0.5) = -ln(2). Solving gives m = 2 * ln(2) = 1.386.",
+   "source": "Slides/Week 07/Lecture 13.pdf, slide 6"
+  },
+  {
+   "id": "PS-123",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 1,
+   "stem": "What does the expected value E(X) represent conceptually for a random variable X?",
+   "options": [
+    "The probability-weighted average value of X expected over a long series of independent trials",
+    "The single outcome value with the highest individual probability in every sample",
+    "The midpoint halfway between the lower quartile and upper quartile of X",
+    "The difference between the maximum and minimum values in the support of X"
+   ],
+   "correct_index": 0,
+   "explanation": "Expected value E(X) weights each possible value x by its probability p(x) or density f(x), giving the long-run theoretical center of the distribution.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slides 2-5"
+  },
+  {
+   "id": "PS-124",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 1,
+   "stem": "Which computational identity gives the variance Var(X) of a random variable X from its raw moments?",
+   "options": [
+    "Var(X) = E(X^2) - (E(X))^2",
+    "Var(X) = (E(X))^2 - E(X^2)",
+    "Var(X) = E(X) - E(X^2)",
+    "Var(X) = sqrt(E(X^2)) - E(X)"
+   ],
+   "correct_index": 0,
+   "explanation": "Expanding E[(X - mu)^2] yields the standard computational shortcut Var(X) = E(X^2) - (E(X))^2.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slide 8"
+  },
+  {
+   "id": "PS-125",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 1,
+   "stem": "If a constant c is added to a random variable X to form Y = X + c, how do E(Y) and Var(Y) change relative to E(X) and Var(X)?",
+   "options": [
+    "E(Y) stays equal to E(X) while Var(Y) becomes Var(X) + c^2",
+    "E(Y) becomes E(X) + c while Var(Y) stays equal to Var(X)",
+    "Both E(Y) and Var(Y) are multiplied by the absolute value of c",
+    "E(Y) becomes E(X) + c and Var(Y) becomes Var(X) + c"
+   ],
+   "correct_index": 1,
+   "explanation": "Shifting every value by a constant c shifts the mean by c, while deviations from the mean remain unchanged so variance stays constant.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slide 9; Slides/Week 08/Lecture 15.pdf, slide 6"
+  },
+  {
+   "id": "PS-126",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 2,
+   "stem": "A discrete random variable X takes values 1, 2, and 4 with probabilities 0.5, 0.3, and 0.2, respectively. What are its expected value E(X) and variance Var(X)?",
+   "options": [
+    "E(X) = 2.33 and Var(X) = 4.90",
+    "E(X) = 1.90 and Var(X) = 1.29",
+    "E(X) = 1.90 and Var(X) = 3.61",
+    "E(X) = 2.33 and Var(X) = 1.29"
+   ],
+   "correct_index": 1,
+   "explanation": "E(X) = 1(0.5) + 2(0.3) + 4(0.2) = 1.90, and E(X^2) = 1(0.5) + 4(0.3) + 16(0.2) = 4.90. Hence Var(X) = 4.90 - 1.90^2 = 1.29.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slides 4, 8"
+  },
+  {
+   "id": "PS-127",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 2,
+   "stem": "Suppose random variable X has mean E(X) = 10 and variance Var(X) = 9. For the transformed variable Y = 3X - 4, what are E(Y) and the standard deviation SD(Y)?",
+   "options": [
+    "E(Y) = 30 and SD(Y) = 27",
+    "E(Y) = 26 and SD(Y) = 9",
+    "E(Y) = 26 and SD(Y) = 5",
+    "E(Y) = 26 and SD(Y) = 27"
+   ],
+   "correct_index": 1,
+   "explanation": "Mean transforms linearly as E(3X - 4) = 3(10) - 4 = 26. Standard deviation scales by |3| and ignores the shift -4, giving SD(Y) = 3 * sqrt(9) = 9.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slide 9; Slides/Week 08/Lecture 15.pdf, slide 6"
+  },
+  {
+   "id": "PS-128",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 2,
+   "stem": "A continuous random variable X has PDF f(x) = 2x for 0 <= x <= 1 and 0 otherwise. What are E(X) and Var(X)?",
+   "options": [
+    "E(X) = 2/3 and Var(X) = 1/18",
+    "E(X) = 2/3 and Var(X) = 4/9",
+    "E(X) = 1/2 and Var(X) = 1/12",
+    "E(X) = 1/3 and Var(X) = 1/9"
+   ],
+   "correct_index": 0,
+   "explanation": "E(X) = integral of 2x^2 from 0 to 1 = 2/3, and E(X^2) = integral of 2x^3 from 0 to 1 = 1/2. Subtracting gives Var(X) = 1/2 - 4/9 = 1/18.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slides 5, 8"
+  },
+  {
+   "id": "PS-129",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 2,
+   "stem": "A continuous random variable X is uniformly distributed with constant PDF f(x) = 1/6 on the interval [2, 8]. What are its expected value and variance?",
+   "options": [
+    "E(X) = 5 and Var(X) = 6",
+    "E(X) = 4 and Var(X) = 3",
+    "E(X) = 5 and Var(X) = 12",
+    "E(X) = 5 and Var(X) = 3"
+   ],
+   "correct_index": 3,
+   "explanation": "Integrating x/6 on [2, 8] gives mean (2 + 8)/2 = 5. Integrating (x - 5)^2/6 on [2, 8], or using (b - a)^2/12, yields variance 36/12 = 3.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slides 5, 11-12"
+  },
+  {
+   "id": "PS-130",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 3,
+   "stem": "For any random variable X that is not constant with probability 1, how does E(X^2) compare with (E(X))^2?",
+   "options": [
+    "E(X^2) is always strictly greater than (E(X))^2 because Var(X) > 0",
+    "E(X^2) equals (E(X))^2 whenever the distribution is symmetric about zero",
+    "No comparison holds unless the probability density function is explicitly specified",
+    "E(X^2) is strictly smaller than (E(X))^2 whenever all values of X are negative"
+   ],
+   "correct_index": 0,
+   "explanation": "Since Var(X) = E(X^2) - (E(X))^2 and any non-degenerate distribution has strictly positive spread Var(X) > 0, E(X^2) must strictly exceed (E(X))^2.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slide 8"
+  },
+  {
+   "id": "PS-131",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 3,
+   "stem": "A raffle ticket costs 5 USD. With probability 0.10 it wins a 25 USD prize, with probability 0.20 it wins a 10 USD prize, and otherwise it wins 0 USD. What is a player's expected net profit per ticket?",
+   "options": [
+    "+4.50 USD",
+    "-0.50 USD",
+    "-1.50 USD",
+    "+0.50 USD"
+   ],
+   "correct_index": 1,
+   "explanation": "Net profit is +20 USD with probability 0.10, +5 USD with probability 0.20, and -5 USD with probability 0.70. Expected net profit is 20(0.10) + 5(0.20) - 5(0.70) = -0.50 USD.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slides 3-4"
+  },
+  {
+   "id": "PS-132",
+   "topic": "Expected Value and Variance of Random Variables",
+   "difficulty": 3,
+   "stem": "A proportion X of a cable batch passing inspection follows PDF f(x) = 3(1 - x)^2 for 0 <= x <= 1 and 0 otherwise. What is the expected proportion E(X)?",
+   "options": [
+    "0.75",
+    "0.50",
+    "0.25",
+    "0.33"
+   ],
+   "correct_index": 2,
+   "explanation": "Integrating x * 3(1 - x)^2 = 3(x - 2x^2 + x^3) from 0 to 1 gives 3(1/2 - 2/3 + 1/4) = 3(1/12) = 0.25.",
+   "source": "Slides/Week 08/Lecture 14.pdf, slide 5"
+  },
+  {
+   "id": "PS-133",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 1,
+   "stem": "Given a joint discrete probability mass function f(x, y), how is the marginal probability mass function g(x) of X obtained?",
+   "options": [
+    "By multiplying f(x, y) by the variance of Y across all sample points",
+    "By taking the maximum value of f(x, y) along each column of the table",
+    "By dividing f(x, y) by the overall joint cumulative probability F(x, y)",
+    "By summing f(x, y) over all possible values of Y while holding x fixed"
+   ],
+   "correct_index": 3,
+   "explanation": "The marginal PMF g(x) represents P(X = x) regardless of Y, which equals the sum of joint probabilities f(x, y) across every possible value of y.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slide 3"
+  },
+  {
+   "id": "PS-134",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 1,
+   "stem": "What condition must hold between a joint distribution f(x, y) and marginals g(x), h(y) for random variables X and Y to be statistically independent?",
+   "options": [
+    "f(x, y) must equal g(x) * h(y) for every pair (x, y) in the support",
+    "The correlation between X and Y must equal positive one",
+    "f(x, y) must equal g(x) + h(y) for every pair (x, y)",
+    "g(x) must equal h(y) whenever x and y take identical numerical values"
+   ],
+   "correct_index": 0,
+   "explanation": "Two random variables X and Y are statistically independent if and only if their joint distribution factors everywhere as the product of their marginal distributions.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slide 5"
+  },
+  {
+   "id": "PS-135",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 1,
+   "stem": "What is the exact covariance Cov(X, Y) whenever two random variables X and Y are statistically independent?",
+   "options": [
+    "1",
+    "E(X) + E(Y)",
+    "0",
+    "Var(X) * Var(Y)"
+   ],
+   "correct_index": 2,
+   "explanation": "Because independence implies E(XY) = E(X)E(Y), the formula Cov(X, Y) = E(XY) - E(X)E(Y) necessarily evaluates to 0.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slides 7-8"
+  },
+  {
+   "id": "PS-136",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 2,
+   "stem": "For discrete variables X in {0, 1} and Y in {1, 2}, the joint PMF is f(0,1) = 0.1, f(0,2) = 0.3, f(1,1) = 0.2, and f(1,2) = 0.4. What is the conditional probability P(X = 1 | Y = 2)?",
+   "options": [
+    "2/3",
+    "3/4",
+    "4/7",
+    "2/5"
+   ],
+   "correct_index": 2,
+   "explanation": "The marginal probability h(2) is f(0,2) + f(1,2) = 0.3 + 0.4 = 0.7. Dividing gives P(X = 1 | Y = 2) = 0.4 / 0.7 = 4/7.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slide 4"
+  },
+  {
+   "id": "PS-137",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 2,
+   "stem": "Given Var(X) = 2, Var(Y) = 3, and Cov(X, Y) = 0.4, what are Var(X + Y) and Var(X - Y)?",
+   "options": [
+    "Var(X + Y) = 5.0 and Var(X - Y) = 5.0",
+    "Var(X + Y) = 5.8 and Var(X - Y) = 4.2",
+    "Var(X + Y) = 5.4 and Var(X - Y) = 4.6",
+    "Var(X + Y) = 5.8 and Var(X - Y) = 1.8"
+   ],
+   "correct_index": 1,
+   "explanation": "Using Var(X +/- Y) = Var(X) + Var(Y) +/- 2*Cov(X, Y) gives 2 + 3 + 0.8 = 5.8 for the sum and 2 + 3 - 0.8 = 4.2 for the difference.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slide 8"
+  },
+  {
+   "id": "PS-138",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 2,
+   "stem": "A joint continuous PDF is f(x, y) = c * x * y for 0 <= x <= 2 and 0 <= y <= 1 (zero elsewhere). What are the normalizing constant c and the marginal PDF g(x) on 0 <= x <= 2?",
+   "options": [
+    "c = 2 and g(x) = x",
+    "c = 1/2 and g(x) = x / 4",
+    "c = 1 and g(x) = 2x",
+    "c = 1 and g(x) = x / 2"
+   ],
+   "correct_index": 3,
+   "explanation": "Integrating c*x*y over [0,2] x [0,1] gives c * 2 * (1/2) = c = 1. Integrating f(x,y) = xy over y from 0 to 1 yields g(x) = x/2.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slides 10-12"
+  },
+  {
+   "id": "PS-139",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 2,
+   "stem": "Two random variables X and Y satisfy E(X) = 1.2, E(Y) = 2.5, and E(XY) = 3.3. What is the covariance Cov(X, Y)?",
+   "options": [
+    "0.8",
+    "0.0",
+    "-0.4",
+    "0.3"
+   ],
+   "correct_index": 3,
+   "explanation": "Using Cov(X, Y) = E(XY) - E(X)E(Y), we compute 3.3 - (1.2)(2.5) = 3.3 - 3.0 = 0.3.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slide 7"
+  },
+  {
+   "id": "PS-140",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 2,
+   "stem": "Consider a discrete pair (X, Y) on {0, 1} x {0, 1} with f(0,0) = 0.2, f(0,1) = 0.3, f(1,0) = 0.3, and f(1,1) = 0.2. Are X and Y independent?",
+   "options": [
+    "Yes, because the sum of all four entries in the joint table equals 1.00",
+    "No, because g(0) * h(0) = 0.25 differs from f(0, 0) = 0.20",
+    "Yes, because all four marginal probabilities equal 0.50",
+    "No, because X and Y do not share the same expected value"
+   ],
+   "correct_index": 1,
+   "explanation": "Here g(0) = 0.5 and h(0) = 0.5, so independence requires f(0, 0) = 0.5 * 0.5 = 0.25, which fails because f(0, 0) = 0.20.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slide 5"
+  },
+  {
+   "id": "PS-141",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 3,
+   "stem": "A continuous joint distribution has PDF f(x, y) = 4xy over the unit square 0 <= x <= 1, 0 <= y <= 1. What is the probability P(X <= 0.5, Y >= 0.5)?",
+   "options": [
+    "0.2500",
+    "0.0625",
+    "0.5625",
+    "0.1875"
+   ],
+   "correct_index": 3,
+   "explanation": "Integrating 2x over [0, 0.5] gives 0.25, and integrating 2y over [0.5, 1] gives 1 - 0.25 = 0.75. Multiplying yields 0.25 * 0.75 = 0.1875.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slides 10-11"
+  },
+  {
+   "id": "PS-142",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 3,
+   "stem": "A continuous joint PDF is f(x, y) = 2 on the triangular region 0 <= x <= y <= 1 and 0 elsewhere. Are X and Y statistically independent?",
+   "options": [
+    "Cannot be determined without knowing the variance of X and Y separately",
+    "No, because the domain 0 <= x <= y <= 1 couples the limits of X and Y so f(x,y) != g(x)h(y)",
+    "Yes, because integrating 2 over the triangle gives total probability 1",
+    "Yes, because the density f(x, y) is constant across the support"
+   ],
+   "correct_index": 1,
+   "explanation": "The marginals are g(x) = 2(1 - x) and h(y) = 2y on [0, 1], whose product 4y(1 - x) does not equal 2, nor is the support rectangular.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slides 11-12"
+  },
+  {
+   "id": "PS-143",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 3,
+   "stem": "Which statement accurately describes the logical relationship between zero covariance Cov(X, Y) = 0 and statistical independence?",
+   "options": [
+    "Independence implies positive covariance whenever X and Y share identical support",
+    "Covariance equals zero only when both random variables have zero variance",
+    "Zero covariance always guarantees that X and Y are statistically independent",
+    "Statistical independence implies zero covariance, but zero covariance does not guarantee independence"
+   ],
+   "correct_index": 3,
+   "explanation": "Independent variables satisfy E(XY) = E(X)E(Y) so Cov(X, Y) = 0, yet dependent variables with symmetric non-linear relationships (such as Y = X^2 for symmetric X) can also yield Cov(X, Y) = 0.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slides 7-8"
+  },
+  {
+   "id": "PS-144",
+   "topic": "Joint, Marginal, and Conditional Distributions and Covariance",
+   "difficulty": 3,
+   "stem": "A discrete pair (X, Y) has joint PMF f(0,1) = 0.1, f(1,1) = 0.2, f(2,1) = 0.2, f(0,2) = 0.2, f(1,2) = 0.2, and f(2,2) = 0.1. What is the conditional expectation E(X | Y = 1)?",
+   "options": [
+    "1.50",
+    "0.90",
+    "1.20",
+    "1.00"
+   ],
+   "correct_index": 2,
+   "explanation": "Since h(1) = 0.1 + 0.2 + 0.2 = 0.5, the conditional probabilities given Y = 1 are 0.2, 0.4, and 0.4 for X = 0, 1, and 2, giving E(X | Y = 1) = 0(0.2) + 1(0.4) + 2(0.4) = 1.20.",
+   "source": "Slides/Week 08/Lecture 15.pdf, slides 4, 6"
+  },
+  {
+   "id": "PS-145",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 1,
+   "stem": "Which requirement is one of the four defining properties of a Binomial experiment?",
+   "options": [
+    "Draws are made without replacement from a small finite population",
+    "The experiment repeats until the first success is achieved on some random trial",
+    "Trials are independent with a constant probability of success p across a fixed n",
+    "Events occur continuously over time with mean equal to standard deviation"
+   ],
+   "correct_index": 2,
+   "explanation": "A Binomial experiment has fixed n trials, binary Success/Failure outcomes, independent trials, and constant success probability p.",
+   "source": "Slides/Week 10/Lecture 16.pdf, slide 3"
+  },
+  {
+   "id": "PS-146",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 1,
+   "stem": "When should a Hypergeometric distribution be chosen instead of a Binomial distribution?",
+   "options": [
+    "When n items are drawn without replacement from a finite population of size N",
+    "When counting rare arrivals during a continuous one-hour interval",
+    "When trials are conducted with replacement from a finite lot",
+    "When the success probability stays strictly identical on every consecutive draw"
+   ],
+   "correct_index": 0,
+   "explanation": "Drawing without replacement from a finite population makes trials dependent and changes success probabilities, which defines the Hypergeometric model.",
+   "source": "Slides/Week 10/Lecture 17.pdf, slides 2-3"
+  },
+  {
+   "id": "PS-147",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 1,
+   "stem": "In the lecture definition of the Geometric distribution, what does the random variable X count?",
+   "options": [
+    "The trial number on which the very first success occurs (x = 1, 2, 3, ...)",
+    "The average number of rare events occurring in one unit of time",
+    "The number of failures that must occur before a fixed quota of n trials ends",
+    "The total number of successes obtained out of n predetermined trials"
+   ],
+   "correct_index": 0,
+   "explanation": "As a waiting-time distribution, X counts the number of independent Bernoulli trials required until the first success appears.",
+   "source": "Slides/Week 11/Lecture 18.pdf, slide 2"
+  },
+  {
+   "id": "PS-148",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 1,
+   "stem": "What distinctive property links the mean and variance of a Poisson distribution with parameter mu?",
+   "options": [
+    "The mean and the variance are both equal to mu",
+    "The variance equals the square root of the mean",
+    "The variance equals the square of the mean",
+    "The mean equals 1 / mu while the variance equals 1 / mu^2"
+   ],
+   "correct_index": 0,
+   "explanation": "For a Poisson random variable X with parameter mu > 0, both E(X) = mu and Var(X) = mu, so SD(X) = sqrt(mu).",
+   "source": "Slides/Week 11/Lecture 19.pdf, slide 4"
+  },
+  {
+   "id": "PS-149",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 2,
+   "stem": "A software build passes unit checks independently with probability p = 0.40 on each run. Out of n = 5 runs, what is the probability that exactly 2 builds pass?",
+   "options": [
+    "0.6826",
+    "0.3456",
+    "0.2304",
+    "0.4000"
+   ],
+   "correct_index": 1,
+   "explanation": "Using the Binomial PMF, P(X = 2) = C(5, 2) * (0.4)^2 * (0.6)^3 = 10 * 0.16 * 0.216 = 0.3456.",
+   "source": "Slides/Week 10/Lecture 16.pdf, slide 5"
+  },
+  {
+   "id": "PS-150",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 2,
+   "stem": "Each independent login attempt succeeds with probability p = 0.25. What is the probability that the first successful login occurs on the 3rd attempt?",
+   "options": [
+    "0.2500",
+    "0.4219",
+    "0.0625",
+    "0.1406"
+   ],
+   "correct_index": 3,
+   "explanation": "Using the Geometric PMF P(X = x) = q^(x-1) * p gives P(X = 3) = (0.75)^2 * (0.25) = 9/64 = 0.1406.",
+   "source": "Slides/Week 11/Lecture 18.pdf, slide 3"
+  },
+  {
+   "id": "PS-151",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 2,
+   "stem": "From a shipment of N = 20 circuit boards containing K = 5 faulty units, n = 4 boards are chosen without replacement. What are the expected value and variance of the number of faulty boards selected?",
+   "options": [
+    "Mean = 1.25 and Variance = 0.6316",
+    "Mean = 1.00 and Variance = 0.6316",
+    "Mean = 1.00 and Variance = 0.9474",
+    "Mean = 1.00 and Variance = 0.7500"
+   ],
+   "correct_index": 1,
+   "explanation": "Hypergeometric mean is n(K/N) = 4(5/20) = 1.00. Variance includes the finite population factor (N - n)/(N - 1): 4(1/4)(3/4)(16/19) = 12/19 = 0.6316.",
+   "source": "Slides/Week 10/Lecture 17.pdf, slide 6"
+  },
+  {
+   "id": "PS-152",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 2,
+   "stem": "A web server receives requests according to a Poisson process at an average rate of mu = 2 requests per second. What is the probability that zero requests arrive in a 1-second interval?",
+   "options": [
+    "exp(-1), approximately 0.3679",
+    "exp(-2), approximately 0.1353",
+    "2 * exp(-2), approximately 0.2707",
+    "1 - exp(-2), approximately 0.8647"
+   ],
+   "correct_index": 1,
+   "explanation": "Evaluating the Poisson PMF at x = 0 with mu = 2 yields exp(-2) * 2^0 / 0! = exp(-2), which is approximately 0.1353.",
+   "source": "Slides/Week 11/Lecture 19.pdf, slide 5"
+  },
+  {
+   "id": "PS-153",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 2,
+   "stem": "A Binomial random variable X has mean 4.0 and variance 2.4. What are the parameters n and p?",
+   "options": [
+    "n = 8 and p = 0.50",
+    "n = 10 and p = 0.60",
+    "n = 16 and p = 0.25",
+    "n = 10 and p = 0.40"
+   ],
+   "correct_index": 3,
+   "explanation": "Since Var(X) / E(X) = npq / np = q = 2.4 / 4.0 = 0.60, we have p = 1 - 0.60 = 0.40 and n = 4.0 / 0.40 = 10.",
+   "source": "Slides/Week 10/Lecture 16.pdf, slide 10"
+  },
+  {
+   "id": "PS-154",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 2,
+   "stem": "If independent inspection tests each have success probability p = 0.20, what are the mean and variance of the Geometric trial number X of the first success?",
+   "options": [
+    "Mean = 5 and Variance = 20",
+    "Mean = 5 and Variance = 25",
+    "Mean = 5 and Variance = 4",
+    "Mean = 4 and Variance = 20"
+   ],
+   "correct_index": 0,
+   "explanation": "For a Geometric random variable, E(X) = 1/p = 1/0.20 = 5 and Var(X) = (1 - p)/p^2 = 0.80 / 0.04 = 20.",
+   "source": "Slides/Week 11/Lecture 18.pdf, slide 4"
+  },
+  {
+   "id": "PS-155",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 3,
+   "stem": "A batch has n = 500 sensors, each independently defective with small probability p = 0.004. Using the Poisson approximation to the Binomial, what is the approximate probability of at most 1 defective sensor?",
+   "options": [
+    "0.5940",
+    "0.4060",
+    "0.1353",
+    "0.2707"
+   ],
+   "correct_index": 1,
+   "explanation": "Set Poisson mean mu = n*p = 500(0.004) = 2. Then P(X <= 1) = P(0) + P(1) = exp(-2) * (1 + 2) = 3 * exp(-2) = 0.4060.",
+   "source": "Slides/Week 11/Lecture 19.pdf, slides 2, 5"
+  },
+  {
+   "id": "PS-156",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 3,
+   "stem": "A box of 12 routers contains 4 faulty units. If 3 routers are selected at random without replacement, what is the exact probability that precisely 1 of the 3 is faulty?",
+   "options": [
+    "28/55 (approximately 0.5091)",
+    "32/81 (approximately 0.3951)",
+    "4/9 (approximately 0.4444)",
+    "14/55 (approximately 0.2545)"
+   ],
+   "correct_index": 0,
+   "explanation": "Using Hypergeometric counting, C(4, 1) * C(8, 2) / C(12, 3) = (4 * 28) / 220 = 112 / 220 = 28/55.",
+   "source": "Slides/Week 10/Lecture 17.pdf, slide 5"
+  },
+  {
+   "id": "PS-157",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 3,
+   "stem": "Surface flaws occur along a fiber-optic cable as a Poisson process at an average rate of 1.5 flaws per meter. Across a 4-meter cable segment, what are the standard deviation of flaws and P(X = 2)?",
+   "options": [
+    "SD = sqrt(6) and P(X = 2) = 9 * exp(-6)",
+    "SD = sqrt(1.5) and P(X = 2) = 36 * exp(-6)",
+    "SD = sqrt(6) and P(X = 2) = 18 * exp(-6)",
+    "SD = 6 and P(X = 2) = 18 * exp(-6)"
+   ],
+   "correct_index": 2,
+   "explanation": "Over 4 meters the scaled rate is mu = 4(1.5) = 6, so SD = sqrt(6) and P(X = 2) = exp(-6) * 6^2 / 2! = 18 * exp(-6).",
+   "source": "Slides/Week 11/Lecture 19.pdf, slides 4-5"
+  },
+  {
+   "id": "PS-158",
+   "topic": "Binomial, Hypergeometric, Geometric, and Poisson Distributions",
+   "difficulty": 3,
+   "stem": "For the same sample size n > 1 and proportion K/N, why is the Hypergeometric variance strictly smaller than the Binomial variance when n < N?",
+   "options": [
+    "Sampling without replacement introduces negative dependence via factor (N - n)/(N - 1) < 1",
+    "Hypergeometric trials force the probability of success to stay constant at 0.5",
+    "The Hypergeometric expected value is smaller than np",
+    "Binomial variance includes an extra finite population multiplier exceeding 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Because draws without replacement are negatively correlated, the Hypergeometric variance multiplies npq by (N - n)/(N - 1), which is strictly less than 1 whenever 1 < n < N.",
+   "source": "Slides/Week 10/Lecture 17.pdf, slide 6"
+  },
+  {
+   "id": "PS-159",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 1,
+   "stem": "Which combination of properties holds for every Normal distribution N(mu, sigma^2)?",
+   "options": [
+    "Memoryless waiting behavior defined only for non-negative integers",
+    "Uniform density height across all real values with infinite total area",
+    "Positively skewed, asymmetric, bounded strictly between 0 and 1",
+    "Bell-shaped, symmetric about mu, with mean = median = mode and total area 1"
+   ],
+   "correct_index": 3,
+   "explanation": "A Normal curve is unimodal, bell-shaped, symmetric around its mean mu (so mean, median, and mode coincide), asymptotic to the horizontal axis, and integrates to 1.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slide 3"
+  },
+  {
+   "id": "PS-160",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 1,
+   "stem": "What are the mean and standard deviation of the Standard Normal random variable Z = (X - mu) / sigma?",
+   "options": [
+    "Mean = 1 and standard deviation = 0",
+    "Mean = 0 and standard deviation = sigma",
+    "Mean = 0 and standard deviation = 1",
+    "Mean = mu and standard deviation = 1"
+   ],
+   "correct_index": 2,
+   "explanation": "Standardizing any Normal variable shifts its center to 0 and rescales its spread to 1, giving Z ~ N(0, 1).",
+   "source": "Slides/Week 12/Lecture 21.pdf, slide 6"
+  },
+  {
+   "id": "PS-161",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 1,
+   "stem": "For an Exponential distribution with mean parameter mu > 0 and PDF f(x) = (1/mu) exp(-x/mu) for x >= 0, how does its standard deviation compare to its mean?",
+   "options": [
+    "Its standard deviation equals 1 / mu",
+    "Its standard deviation equals its mean mu",
+    "Its standard deviation equals mu^2",
+    "Its standard deviation equals sqrt(mu)"
+   ],
+   "correct_index": 1,
+   "explanation": "An Exponential distribution with mean mu has variance mu^2 and therefore standard deviation equal to mu itself.",
+   "source": "Slides/Week 11/Lecture 20.pdf, slide 8"
+  },
+  {
+   "id": "PS-162",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 1,
+   "stem": "According to Lecture 21, under what condition on n and p is the Normal distribution considered an acceptable approximation to a Binomial(n, p) distribution?",
+   "options": [
+    "The variance npq must be strictly less than 1",
+    "Only n >= 10 is needed regardless of p",
+    "Both np > 5 and n(1 - p) > 5",
+    "Both p > 0.5 and n < 30"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 21 states that the Normal approximation applies safely to Binomial(n, p) when both np > 5 and n(1 - p) > 5.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slide 12"
+  },
+  {
+   "id": "PS-163",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 2,
+   "stem": "Voltage X is uniformly distributed on the continuous interval [10, 30]. What are the mean of X and the probability P(X > 22)?",
+   "options": [
+    "Mean = 20 and P(X > 22) = 0.40",
+    "Mean = 20 and P(X > 22) = 0.22",
+    "Mean = 20 and P(X > 22) = 0.60",
+    "Mean = 15 and P(X > 22) = 0.40"
+   ],
+   "correct_index": 0,
+   "explanation": "The midpoint gives mean (10 + 30)/2 = 20. Over length 20, the subinterval (22, 30] has length 8, so P(X > 22) = 8/20 = 0.40.",
+   "source": "Slides/Week 11/Lecture 20.pdf, slides 3-5"
+  },
+  {
+   "id": "PS-164",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 2,
+   "stem": "Customer service duration follows an Exponential distribution with mean mu = 4 minutes. What is the probability that a service call lasts longer than 4 minutes?",
+   "options": [
+    "0.6321",
+    "0.5000",
+    "0.3679",
+    "0.2500"
+   ],
+   "correct_index": 2,
+   "explanation": "Using P(X > x) = exp(-x/mu) with x = 4 and mu = 4 gives exp(-1) = 0.3679.",
+   "source": "Slides/Week 11/Lecture 20.pdf, slides 7-9"
+  },
+  {
+   "id": "PS-165",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 2,
+   "stem": "Test scores follow N(mu = 50, sigma = 10). Given standard normal table entry P(0 <= Z <= 1.5) = 0.4332, what is P(X <= 65)?",
+   "options": [
+    "0.4332",
+    "0.8664",
+    "0.9332",
+    "0.0668"
+   ],
+   "correct_index": 2,
+   "explanation": "Standardizing gives z = (65 - 50)/10 = 1.5. Adding the left half 0.5000 to P(0 <= Z <= 1.5) = 0.4332 gives 0.9332.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slides 7-9"
+  },
+  {
+   "id": "PS-166",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 2,
+   "stem": "Packet sizes are Normally distributed with mean 50 KB and standard deviation 5 KB. Given P(0 <= Z <= 1.96) = 0.4750, what cutoff size c marks the top 2.5% largest packets?",
+   "options": [
+    "60.00 KB",
+    "40.20 KB",
+    "59.80 KB",
+    "58.23 KB"
+   ],
+   "correct_index": 2,
+   "explanation": "The top 2.5% corresponds to P(X <= c) = 0.975, so z = 1.96. Solving c = 50 + 1.96(5) gives 59.80 KB.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slides 10-11"
+  },
+  {
+   "id": "PS-167",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 2,
+   "stem": "Time between system alerts is Exponential with mean mu = 5 hours. Which expression gives P(2 <= X <= 5)?",
+   "options": [
+    "1 - exp(-0.4) - exp(-1), approximately -0.0382",
+    "exp(-1) - exp(-0.4), approximately 0.3024",
+    "exp(-2) - exp(-5), approximately 0.1286",
+    "exp(-0.4) - exp(-1), approximately 0.3024"
+   ],
+   "correct_index": 3,
+   "explanation": "Computing F(5) - F(2) = (1 - exp(-5/5)) - (1 - exp(-2/5)) simplifies to exp(-0.4) - exp(-1), which equals approximately 0.3024.",
+   "source": "Slides/Week 11/Lecture 20.pdf, slides 7-9"
+  },
+  {
+   "id": "PS-168",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 2,
+   "stem": "IQ scores follow N(100, 15^2). Using the standard normal table value P(0 <= Z <= 1.00) = 0.3413, what is P(85 <= X <= 115)?",
+   "options": [
+    "0.9544",
+    "0.8413",
+    "0.6826",
+    "0.3413"
+   ],
+   "correct_index": 2,
+   "explanation": "Values 85 and 115 correspond to z = -1 and z = +1. By symmetry around 0, P(-1 <= Z <= 1) = 2 * 0.3413 = 0.6826.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slides 7-9"
+  },
+  {
+   "id": "PS-169",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 3,
+   "stem": "Suppose X follows Bin(n = 100, p = 0.5), which has mean 50 and standard deviation 5. Using the Normal approximation WITH continuity correction to find P(X > 55), what z-value should be evaluated?",
+   "options": [
+    "z = 1.10, corresponding to (55.5 - 50) / 5",
+    "z = 0.90, corresponding to (54.5 - 50) / 5",
+    "z = 1.20, corresponding to (56 - 50) / 5",
+    "z = 1.00, corresponding to (55 - 50) / 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Because X is an integer, X > 55 means X >= 56. Applying continuity correction shifts the lower edge by 0.5 to 55.5, yielding z = (55.5 - 50) / 5 = 1.10.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slides 12-17"
+  },
+  {
+   "id": "PS-170",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 3,
+   "stem": "Shuttle arrivals follow an Exponential distribution with mean mu = 10 minutes. A commuter has already waited 6 minutes without a shuttle arriving. What is the probability she must wait at least 10 additional minutes?",
+   "options": [
+    "exp(-0.4), approximately 0.6703",
+    "exp(-1.6), approximately 0.2019",
+    "exp(-0.6), approximately 0.5488",
+    "exp(-1.0), approximately 0.3679"
+   ],
+   "correct_index": 3,
+   "explanation": "By the memoryless property of the Exponential distribution, P(X >= 16 | X >= 6) equals the unconditional probability P(X >= 10) = exp(-10/10) = exp(-1).",
+   "source": "Slides/Week 11/Lecture 20.pdf, slide 11"
+  },
+  {
+   "id": "PS-171",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 3,
+   "stem": "A Normal distribution has known standard deviation sigma = 8, and P(X > 70) = 0.025 (with z = 1.96 cutting off the upper 2.5% tail). What is the population mean mu?",
+   "options": [
+    "62.00",
+    "68.04",
+    "85.68",
+    "54.32"
+   ],
+   "correct_index": 3,
+   "explanation": "Setting (70 - mu) / 8 = 1.96 yields 70 - mu = 15.68, so mu = 70 - 15.68 = 54.32.",
+   "source": "Slides/Week 12/Lecture 21.pdf, slide 11"
+  },
+  {
+   "id": "PS-172",
+   "topic": "Continuous Uniform, Exponential, and Normal Distributions",
+   "difficulty": 3,
+   "stem": "A Continuous Uniform random variable X spans [0, 12]. What are its variance and the probability P(|X - 6| <= 3)?",
+   "options": [
+    "Variance = 12 and P(|X - 6| <= 3) = 0.50",
+    "Variance = 6 and P(|X - 6| <= 3) = 0.75",
+    "Variance = 36 and P(|X - 6| <= 3) = 0.50",
+    "Variance = 12 and P(|X - 6| <= 3) = 0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "Uniform variance is (12 - 0)^2 / 12 = 12. The condition |X - 6| <= 3 defines interval [3, 9] of length 6 inside [0, 12], giving probability 6/12 = 0.50.",
+   "source": "Slides/Week 11/Lecture 20.pdf, slides 4-5"
+  },
+  {
+   "id": "PS-173",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 1,
+   "stem": "What is the formula for the standard error of the sample mean X_bar when drawing random samples of size n from an infinite population (or with replacement) with standard deviation sigma?",
+   "options": [
+    "sigma^2 / n",
+    "sigma / sqrt(n)",
+    "sigma * sqrt(n)",
+    "sigma / n"
+   ],
+   "correct_index": 1,
+   "explanation": "For independent draws from a population with standard deviation sigma, Var(X_bar) = sigma^2 / n, so the standard error SD(X_bar) equals sigma / sqrt(n).",
+   "source": "Slides/Week 13/Lecture 22.pdf, slides 7-8"
+  },
+  {
+   "id": "PS-174",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 1,
+   "stem": "How do the means of the sampling distributions of X_bar and sample proportion p_hat compare to population parameters mu and p?",
+   "options": [
+    "E(X_bar) = mu * sqrt(n) and E(p_hat) = p * q",
+    "E(X_bar) = mu - sigma and E(p_hat) = 1 - p",
+    "E(X_bar) = mu / n and E(p_hat) = p / n",
+    "E(X_bar) = mu and E(p_hat) = p"
+   ],
+   "correct_index": 3,
+   "explanation": "Both X_bar and p_hat are centered at their respective population targets, meaning E(X_bar) = mu and E(p_hat) = p regardless of sample size n.",
+   "source": "Slides/Week 13/Lecture 22.pdf, slide 7; Slides/Week 13/Lecture 23.pdf, slide 5"
+  },
+  {
+   "id": "PS-175",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 2,
+   "stem": "Consider the finite population {1, 3, 5, 7} (which has mu = 4 and population variance sigma^2 = 5). If all possible samples of size n = 2 are drawn WITH replacement, what are the mean and variance of X_bar?",
+   "options": [
+    "Mean = 2 and Variance = 2.5",
+    "Mean = 4 and Variance = 1.67",
+    "Mean = 4 and Variance = 2.5",
+    "Mean = 4 and Variance = 5.0"
+   ],
+   "correct_index": 2,
+   "explanation": "When sampling with replacement, E(X_bar) = mu = 4 and Var(X_bar) = sigma^2 / n = 5 / 2 = 2.5.",
+   "source": "Slides/Week 13/Lecture 22.pdf, slides 5-7"
+  },
+  {
+   "id": "PS-176",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 2,
+   "stem": "A finite population of size N = 25 has standard deviation sigma = 10. If a random sample of size n = 5 is drawn WITHOUT replacement, what is the standard error of the sample mean X_bar?",
+   "options": [
+    "10/5, exactly 2.000",
+    "sqrt(20), approximately 4.472",
+    "sqrt(24), approximately 4.899",
+    "sqrt(50/3), approximately 4.082"
+   ],
+   "correct_index": 3,
+   "explanation": "Including the finite population correction gives SE = (10 / sqrt(5)) * sqrt((25 - 5)/(25 - 1)) = sqrt(20 * 20/24) = sqrt(50/3), approximately 4.082.",
+   "source": "Slides/Week 13/Lecture 22.pdf, slide 8"
+  },
+  {
+   "id": "PS-177",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 2,
+   "stem": "In a large city, 40% of households support a municipal fiber upgrade (p = 0.40). For a random sample of n = 100 households, what are the mean and standard error of the sample proportion p_hat?",
+   "options": [
+    "Mean = 0.40 and SE = 0.0490",
+    "Mean = 0.40 and SE = 0.2400",
+    "Mean = 40.0 and SE = 4.9000",
+    "Mean = 0.40 and SE = 0.0024"
+   ],
+   "correct_index": 0,
+   "explanation": "The sampling distribution of p_hat has mean p = 0.40 and standard error sqrt(p*q/n) = sqrt(0.40 * 0.60 / 100) = sqrt(0.0024) = 0.0490.",
+   "source": "Slides/Week 13/Lecture 23.pdf, slides 5-6"
+  },
+  {
+   "id": "PS-178",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 2,
+   "stem": "Monthly electric bills have population mean mu = 60 and standard deviation sigma = 12. For a random sample of n = 36 homes, using P(0 <= Z <= 1.5) = 0.4332, what is P(X_bar >= 63)?",
+   "options": [
+    "0.4013",
+    "0.9332",
+    "0.0668",
+    "0.4332"
+   ],
+   "correct_index": 2,
+   "explanation": "The standard error is 12 / sqrt(36) = 2, so z = (63 - 60) / 2 = 1.5. Thus P(X_bar >= 63) = 0.5000 - 0.4332 = 0.0668.",
+   "source": "Slides/Week 13/Lecture 22.pdf, slides 9-13"
+  },
+  {
+   "id": "PS-179",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 2,
+   "stem": "When can the sampling distribution of the sample proportion p_hat be reasonably approximated by a Normal distribution?",
+   "options": [
+    "Whenever the sample is drawn from a population of size N < 20",
+    "Whenever n > 2 regardless of the true population proportion p",
+    "Whenever both np >= 5 and nq >= 5 (where q = 1 - p)",
+    "Only when the population itself follows a continuous Uniform distribution"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 23 specifies the standard adequacy criteria np >= 5 and n(1 - p) >= 5 for approximating the distribution of p_hat with a Normal curve.",
+   "source": "Slides/Week 13/Lecture 23.pdf, slide 8"
+  },
+  {
+   "id": "PS-180",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 3,
+   "stem": "For sampling with replacement from a population with constant sigma, how must sample size n change in order to cut the standard error of X_bar in half?",
+   "options": [
+    "n must be multiplied by 4",
+    "n must be multiplied by 2",
+    "n must be divided by 2",
+    "n must be squared"
+   ],
+   "correct_index": 0,
+   "explanation": "Because SE = sigma / sqrt(n) varies inversely with the square root of n, reducing SE by a factor of 2 requires increasing n by 2^2 = 4.",
+   "source": "Slides/Week 13/Lecture 22.pdf, slide 8"
+  },
+  {
+   "id": "PS-181",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 3,
+   "stem": "A population distribution is strongly right-skewed with finite mean and variance. How does the sampling distribution of X_bar behave at sample size n = 2 compared with n = 64?",
+   "options": [
+    "It remains skewed for n = 2, whereas for n = 64 it becomes approximately Normal by the Central Limit Theorem",
+    "It stays identically skewed with the exact same shape at both n = 2 and n = 64",
+    "It is Normal for n = 2 and remains skewed for n = 64",
+    "It becomes Uniform at n = 64 whenever the original population is skewed"
+   ],
+   "correct_index": 0,
+   "explanation": "Small samples retain population skewness, but for large n (such as 64) the Central Limit Theorem ensures that X_bar follows an approximately Normal distribution.",
+   "source": "Slides/Week 13/Lecture 22.pdf, slide 9"
+  },
+  {
+   "id": "PS-182",
+   "topic": "Sampling Distributions of Sample Mean and Sample Proportion",
+   "difficulty": 3,
+   "stem": "Two independent populations have mu1 = 20, sigma1^2 = 18 and mu2 = 14, sigma2^2 = 16. If independent samples of sizes n1 = 3 and n2 = 4 are drawn, what are the mean and variance of (X_bar1 - X_bar2)?",
+   "options": [
+    "Mean = 6 and Variance = 34",
+    "Mean = 34 and Variance = 10",
+    "Mean = 6 and Variance = 2",
+    "Mean = 6 and Variance = 10"
+   ],
+   "correct_index": 3,
+   "explanation": "Means subtract directly: 20 - 14 = 6. Because the samples are independent, their variances add: 18/3 + 16/4 = 6 + 4 = 10.",
+   "source": "Assignments/Assignment 03 (Problem).jpg, page 1"
+  },
+  {
+   "id": "PS-183",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 1,
+   "stem": "What distinguishes a point estimator from a point estimate in statistical inference?",
+   "options": [
+    "An estimator requires knowing population sigma; an estimate always uses sample s",
+    "An estimator is a formula applied to sample data; an estimate is its specific numerical value",
+    "An estimator is always an interval [a, b]; an estimate is always a computed p-value",
+    "An estimator applies only to hypothesis tests; an estimate applies only to bar charts"
+   ],
+   "correct_index": 1,
+   "explanation": "An estimator (such as X_bar) is a random variable defined by a formula, whereas an estimate (such as 66.5) is the single number computed from observed sample data.",
+   "source": "Slides/Week 14/Lecture 24.pdf, slide 3"
+  },
+  {
+   "id": "PS-184",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 1,
+   "stem": "In hypothesis testing, what does the significance level alpha represent?",
+   "options": [
+    "The exact confidence coefficient 1 - alpha of a two-sided interval",
+    "The probability of failing to reject a false null hypothesis (Type II error)",
+    "The maximum probability of committing a Type I error by rejecting a true null hypothesis H0",
+    "The probability that the alternative hypothesis H1 is literally false before testing"
+   ],
+   "correct_index": 2,
+   "explanation": "Significance level alpha controls Type I error, defined as rejecting the null hypothesis H0 when H0 is in fact true.",
+   "source": "Slides/Week 15/Lecture 26.pdf, slide 8"
+  },
+  {
+   "id": "PS-185",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 2,
+   "stem": "A random sample of size n = 64 yields mean x_bar = 60 from a population with known standard deviation sigma = 8. Using z_{0.025} = 1.96, what is the 95% confidence interval for mu?",
+   "options": [
+    "[44.32, 75.68]",
+    "[58.36, 61.64]",
+    "[58.04, 61.96]",
+    "[59.76, 60.25]"
+   ],
+   "correct_index": 2,
+   "explanation": "The margin of error is z * (sigma / sqrt(n)) = 1.96 * (8 / 8) = 1.96, yielding confidence limits 60 - 1.96 = 58.04 and 60 + 1.96 = 61.96.",
+   "source": "Slides/Week 14/Lecture 25.pdf, slides 7-8"
+  },
+  {
+   "id": "PS-186",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 2,
+   "stem": "To test H0: mu = 50 against H1: mu > 50 when sigma = 12 is known, a sample of n = 36 produces x_bar = 53. What is the computed z test statistic?",
+   "options": [
+    "3.00",
+    "0.25",
+    "2.00",
+    "1.50"
+   ],
+   "correct_index": 3,
+   "explanation": "With standard error 12 / sqrt(36) = 2, the test statistic is z = (53 - 50) / 2 = 1.50.",
+   "source": "Slides/Week 15/Lecture 26.pdf, slides 13-14"
+  },
+  {
+   "id": "PS-187",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 2,
+   "stem": "When population sigma is unknown, a sample of size n = 16 gives sample mean 22 and unbiased sample standard deviation s = 4. Testing H0: mu = 20, what are the degrees of freedom and t statistic?",
+   "options": [
+    "df = 15 and t = 0.50",
+    "df = 16 and t = 2.00",
+    "df = 15 and t = 8.00",
+    "df = 15 and t = 2.00"
+   ],
+   "correct_index": 3,
+   "explanation": "Degrees of freedom for a single-sample t-test equal n - 1 = 15, and t = (22 - 20) / (4 / sqrt(16)) = 2 / 1 = 2.00.",
+   "source": "Slides/Week 15/Lecture 26.pdf, slides 17-19"
+  },
+  {
+   "id": "PS-188",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 2,
+   "stem": "Following the inference decision table in Lectures 25 and 26, which procedure applies when constructing a confidence interval for mu with unknown sigma and small sample size n <= 30?",
+   "options": [
+    "Use the chi-square distribution with n - 2 degrees of freedom",
+    "Use the Student t-distribution with n - 1 degrees of freedom and s (divisor n - 1)",
+    "Always use the z-distribution with S (divisor n) regardless of sample size",
+    "Use the z-distribution paired with population sigma"
+   ],
+   "correct_index": 1,
+   "explanation": "When sigma is unknown and n <= 30 (assuming approximate normality), the interval uses critical value t_{alpha/2, n-1} and standard error s / sqrt(n).",
+   "source": "Slides/Week 14/Lecture 25.pdf, slide 6; Slides/Week 15/Lecture 26.pdf, slide 16"
+  },
+  {
+   "id": "PS-189",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 3,
+   "stem": "Keeping sample size n and standard deviation fixed, how does raising the confidence level from 90% to 99% affect the confidence interval for mu?",
+   "options": [
+    "It widens the interval because the critical value z_{alpha/2} or t_{alpha/2} increases",
+    "It narrows the interval width and increases point-estimate bias",
+    "It leaves the interval width identical while shifting its center toward zero",
+    "It shrinks the standard error sigma / sqrt(n) automatically"
+   ],
+   "correct_index": 0,
+   "explanation": "Greater confidence requires a larger critical multiplier (for example, z moves from 1.645 to 2.576), widening the margin of error at fixed n.",
+   "source": "Slides/Week 14/Lecture 25.pdf, slide 5"
+  },
+  {
+   "id": "PS-190",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 3,
+   "stem": "A 95% confidence interval for true mean assembly time mu is computed from one sample as [58.04, 61.96]. Which interpretation is statistically sound?",
+   "options": [
+    "If many random samples of the same size are taken, about 95% of resulting intervals will capture the fixed parameter mu",
+    "The fixed population mean mu randomly moves inside [58.04, 61.96] with probability 0.95",
+    "95% of all individual items in the population have assembly times between 58.04 and 61.96",
+    "Only 5% of future sample means can fall outside [58.04, 61.96]"
+   ],
+   "correct_index": 0,
+   "explanation": "Confidence (1 - alpha) measures the long-run reliability of the interval-generating procedure across repeated random samples; the parameter mu itself is fixed, not random.",
+   "source": "Slides/Week 14/Lecture 25.pdf, slide 4"
+  },
+  {
+   "id": "PS-191",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 3,
+   "stem": "For testing H0: mu = 100 at alpha = 0.05 with known sigma, a sample yields z = +1.80. Note that two-tailed critical z_{0.025} = 1.96 while right-tailed critical z_{0.05} = 1.645. What is the correct decision?",
+   "options": [
+    "Do not reject H0 under H1: mu != 100, whereas H0 would be rejected under H1: mu > 100",
+    "Reject H0 under both two-tailed and left-tailed alternative hypotheses",
+    "Accept H0 with 100% certainty under every possible alternative hypothesis",
+    "Reject H0 under H1: mu != 100, but do not reject H0 under H1: mu > 100"
+   ],
+   "correct_index": 0,
+   "explanation": "Because 1.80 < 1.96, it falls inside the two-tailed acceptance region; however, 1.80 >= 1.645 places it inside the right-tailed rejection region.",
+   "source": "Slides/Week 15/Lecture 26.pdf, slides 10-15"
+  },
+  {
+   "id": "PS-192",
+   "topic": "Point Estimation, Confidence Intervals, and Hypothesis Testing",
+   "difficulty": 3,
+   "stem": "Suppose T1 and T2 are both unbiased estimators of theta with Var(T1) < Var(T2) for all sample sizes n. Which property of good point estimators directly identifies T1 as preferable to T2?",
+   "options": [
+    "Sufficiency, because T1 depends solely on the maximum order statistic",
+    "Relative efficiency, because smaller variance gives tighter clustering around theta",
+    "Inconsistency, because T1 diverges away from theta as n increases",
+    "Completeness, because Var(T1) must equal zero for every sample size"
+   ],
+   "correct_index": 1,
+   "explanation": "Among unbiased estimators (E(T) = theta), Efficiency selects the estimator with the smallest variance, minimizing dispersion around the true parameter.",
+   "source": "Slides/Week 14/Lecture 24.pdf, slides 5-8"
+  },
+  {
+   "id": "PS-193",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 1,
+   "stem": "In a Chi-Square Goodness-of-Fit test comparing observed frequencies f_o against expected frequencies f_e, where does the rejection region always lie?",
+   "options": [
+    "In the left tail (chi^2 <= critical value) because large discrepancies produce small chi^2",
+    "In the right tail (chi^2 >= critical value) because larger discrepancies between f_o and f_e increase chi^2",
+    "Split equally across both negative and positive tails around zero",
+    "Centered symmetrically around the degrees of freedom"
+   ],
+   "correct_index": 1,
+   "explanation": "Because terms (f_o - f_e)^2 / f_e are always non-negative and grow when observations deviate from expectations, goodness-of-fit tests are strictly right-tailed.",
+   "source": "Slides/Week 15/Lecture 27.pdf, slides 2-4, 9"
+  },
+  {
+   "id": "PS-194",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 1,
+   "stem": "When performing a Chi-Square Goodness-of-Fit test with k remaining categories after pooling and m distribution parameters estimated from the sample, how are the degrees of freedom calculated?",
+   "options": [
+    "df = k - 1 - m",
+    "df = k + m - 1",
+    "df = k - 1",
+    "df = N - k - m"
+   ],
+   "correct_index": 0,
+   "explanation": "Each chi-square goodness-of-fit test starts with k - 1 degrees of freedom (due to fixed total N) and subtracts 1 additional degree of freedom per parameter estimated from the sample.",
+   "source": "Slides/Week 15/Lecture 27.pdf, slide 4; Slides/Week 15/Lecture 28.pdf, slide 7"
+  },
+  {
+   "id": "PS-195",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 2,
+   "stem": "To test whether N = 120 customers prefer four checkout lanes equally (expected f_e = 30 per lane), observed counts are [24, 36, 33, 27]. What are the computed chi^2 statistic and degrees of freedom?",
+   "options": [
+    "chi^2 = 3.00 with df = 4",
+    "chi^2 = 1.50 with df = 3",
+    "chi^2 = 3.00 with df = 3",
+    "chi^2 = 6.00 with df = 2"
+   ],
+   "correct_index": 2,
+   "explanation": "Summing (f_o - 30)^2 / 30 gives (36 + 36 + 9 + 9) / 30 = 90 / 30 = 3.00. With k = 4 and no estimated parameters, df = 4 - 1 = 3.",
+   "source": "Slides/Week 15/Lecture 27.pdf, slides 6-8"
+  },
+  {
+   "id": "PS-196",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 2,
+   "stem": "A student tests whether observed counts across 6 outcome categories (0 through 5 heads) fit a Binomial(n = 5, p) distribution where p is estimated from the sample mean (and all f_e >= 5). How many degrees of freedom apply?",
+   "options": [
+    "df = 3",
+    "df = 6",
+    "df = 4",
+    "df = 5"
+   ],
+   "correct_index": 2,
+   "explanation": "With k = 6 categories and m = 1 parameter (p) estimated from sample data, df = 6 - 1 - 1 = 4.",
+   "source": "Slides/Week 15/Lecture 27.pdf, slide 11"
+  },
+  {
+   "id": "PS-197",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 2,
+   "stem": "A Chi-Square Goodness-of-Fit test with df = 4 yields computed statistic chi^2 = 12.50. Given the table critical value chi^2_{0.05, 4} = 9.49 at alpha = 0.05, what conclusion follows?",
+   "options": [
+    "Pool additional categories until chi^2 drops below 9.49",
+    "Fail to reject H0 because 12.50 exceeds 9.49",
+    "Conclude that expected frequencies exactly match observed frequencies",
+    "Reject H0 because 12.50 falls in the rejection region chi^2 >= 9.49"
+   ],
+   "correct_index": 3,
+   "explanation": "Because the calculated statistic 12.50 is greater than or equal to the critical threshold 9.49, the null hypothesis of goodness-of-fit is rejected at alpha = 0.05.",
+   "source": "Slides/Week 15/Lecture 27.pdf, slides 9-10"
+  },
+  {
+   "id": "PS-198",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 3,
+   "stem": "When fitting a Normal distribution to 8 grouped class intervals using sample mean x_bar and sample standard deviation S, suppose pooling two tail classes so every class has f_e >= 5 leaves 7 classes. What are the final degrees of freedom?",
+   "options": [
+    "df = 4",
+    "df = 5",
+    "df = 6",
+    "df = 3"
+   ],
+   "correct_index": 0,
+   "explanation": "After pooling leaves k = 7 classes, estimating two Normal parameters (mu and sigma) subtracts m = 2, giving df = 7 - 1 - 2 = 4.",
+   "source": "Slides/Week 15/Lecture 28.pdf, slides 4-7"
+  },
+  {
+   "id": "PS-199",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 3,
+   "stem": "In a Normal Goodness-of-Fit test for N = 200 observations with estimated x_bar = 50 and S = 10, one class has boundaries 50 to 60. Given P(Z < 0) = 0.5000 and P(Z < 1.0) = 0.8413, what is the expected frequency f_e for this class?",
+   "options": [
+    "34.13",
+    "100.00",
+    "168.26",
+    "68.26"
+   ],
+   "correct_index": 3,
+   "explanation": "The boundaries standardize to z = 0 and z = 1.0, giving class probability 0.8413 - 0.5000 = 0.3413 and expected frequency 200 * 0.3413 = 68.26.",
+   "source": "Slides/Week 15/Lecture 28.pdf, slides 4-6"
+  },
+  {
+   "id": "PS-200",
+   "topic": "Chi-Square Goodness-of-Fit Tests",
+   "difficulty": 3,
+   "stem": "In Lecture 28's Chi-Square Goodness-of-Fit procedure for grouped Normal data, why are the lowest and highest class intervals extended to -infinity and +infinity when computing expected probabilities?",
+   "options": [
+    "Because a Normal distribution spans (-infinity, +infinity), ensuring class probabilities sum to 1 and total f_e equals N",
+    "To ensure every individual observation falls strictly inside the middle class",
+    "To double the degrees of freedom available in the chi-square critical table",
+    "To eliminate the need to estimate sample standard deviation S"
+   ],
+   "correct_index": 0,
+   "explanation": "Since a Normal random variable has unbounded support from -infinity to +infinity, extending the outer class limits guarantees the partitioned probabilities sum exactly to 1.",
+   "source": "Slides/Week 15/Lecture 28.pdf, slides 3-5"
+  }
+ ]
+}

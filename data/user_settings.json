@@ -1,0 +1,10 @@
+{
+  "theme_mode": "Dark",
+  "animations_enabled": true,
+  "sidebar_collapsed": false,
+  "daily_study_hours": 3.0,
+  "confirm_on_exit": true,
+  "time_format": "12h",
+  "last_course_id": 1,
+  "theme_v2_reset": true
+}

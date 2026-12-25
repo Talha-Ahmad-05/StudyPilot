@@ -1,0 +1,3124 @@
+{
+ "course": {
+  "name": "Information Security",
+  "code": "CS-353"
+ },
+ "topics": [
+  {
+   "name": "Security Fundamentals and CIA Triad",
+   "weight": 7,
+   "prerequisites": []
+  },
+  {
+   "name": "OSI Security Architecture and Malware",
+   "weight": 6,
+   "prerequisites": [
+    "Security Fundamentals and CIA Triad"
+   ]
+  },
+  {
+   "name": "Classical Substitution Ciphers and Encoding",
+   "weight": 7,
+   "prerequisites": [
+    "Security Fundamentals and CIA Triad"
+   ]
+  },
+  {
+   "name": "Transposition Ciphers and Steganography",
+   "weight": 5,
+   "prerequisites": [
+    "Classical Substitution Ciphers and Encoding"
+   ]
+  },
+  {
+   "name": "Symmetric Cipher Principles and Feistel Structure",
+   "weight": 7,
+   "prerequisites": [
+    "Classical Substitution Ciphers and Encoding",
+    "Transposition Ciphers and Steganography"
+   ]
+  },
+  {
+   "name": "Data Encryption Standard (DES) Internals",
+   "weight": 9,
+   "prerequisites": [
+    "Symmetric Cipher Principles and Feistel Structure"
+   ]
+  },
+  {
+   "name": "Block Cipher Modes and AES Algorithm",
+   "weight": 8,
+   "prerequisites": [
+    "Data Encryption Standard (DES) Internals"
+   ]
+  },
+  {
+   "name": "Number Theory and Public-Key Cryptography",
+   "weight": 6,
+   "prerequisites": [
+    "Classical Substitution Ciphers and Encoding"
+   ]
+  },
+  {
+   "name": "RSA Cryptosystem and Key Exchange",
+   "weight": 9,
+   "prerequisites": [
+    "Number Theory and Public-Key Cryptography",
+    "Block Cipher Modes and AES Algorithm"
+   ]
+  },
+  {
+   "name": "Cryptographic Hash Functions and Integrity",
+   "weight": 8,
+   "prerequisites": [
+    "Block Cipher Modes and AES Algorithm"
+   ]
+  },
+  {
+   "name": "MACs, HMACs, and Digital Signatures",
+   "weight": 7,
+   "prerequisites": [
+    "RSA Cryptosystem and Key Exchange",
+    "Cryptographic Hash Functions and Integrity"
+   ]
+  },
+  {
+   "name": "Digital Certificates and PKI Trust",
+   "weight": 7,
+   "prerequisites": [
+    "MACs, HMACs, and Digital Signatures"
+   ]
+  },
+  {
+   "name": "Risk Management and Identification",
+   "weight": 8,
+   "prerequisites": [
+    "Security Fundamentals and CIA Triad"
+   ]
+  },
+  {
+   "name": "Quantitative Risk Analysis and Control",
+   "weight": 8,
+   "prerequisites": [
+    "Risk Management and Identification"
+   ]
+  },
+  {
+   "name": "GDPR, Privacy, Ethics, and Cyber Law",
+   "weight": 8,
+   "prerequisites": [
+    "Security Fundamentals and CIA Triad"
+   ]
+  },
+  {
+   "name": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "weight": 8,
+   "prerequisites": [
+    "OSI Security Architecture and Malware",
+    "Block Cipher Modes and AES Algorithm"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "IS-001",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 1,
+   "stem": "According to NIST as cited in the introductory lecture, information security protects information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction primarily to ensure which three core properties?",
+   "options": [
+    "Encryption, authentication, and logging",
+    "Confidentiality, integrity, and availability",
+    "Firewall filtering, patching, and backups",
+    "Usability, scalability, and portability"
+   ],
+   "correct_index": 1,
+   "explanation": "NIST defines information security in terms of safeguarding confidentiality, integrity, and availability (the CIA triad) against unauthorized actions. The remaining options list mechanisms or general software quality traits rather than the three foundational security properties.",
+   "source": "Lecture 01.pdf, slides 2, 13"
+  },
+  {
+   "id": "IS-002",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 1,
+   "stem": "Which term refers to an inherent flaw or weakness in a system or security procedure that could be exploited by a threat source?",
+   "options": [
+    "Exposure",
+    "Nonrepudiation",
+    "Countermeasure",
+    "Vulnerability"
+   ],
+   "correct_index": 3,
+   "explanation": "A vulnerability is a weakness in system procedures, design, or implementation that an attacker with access and capability can exploit. Exposure denotes a state of being open to loss, whereas a countermeasure reduces risk.",
+   "source": "Lecture 01.pdf, slide 6"
+  },
+  {
+   "id": "IS-003",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 1,
+   "stem": "In the CIA triad, which goal ensures that sensitive data is protected from disclosure to unauthorized individuals or entities?",
+   "options": [
+    "Availability",
+    "Confidentiality",
+    "Accountability",
+    "Nonrepudiation"
+   ],
+   "correct_index": 1,
+   "explanation": "Confidentiality preserves authorized restrictions on information access and disclosure so unauthorized parties cannot read private data. Availability addresses timely access, while accountability and nonrepudiation address attribution.",
+   "source": "Lecture 01.pdf, slides 13-14"
+  },
+  {
+   "id": "IS-004",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 1,
+   "stem": "Which security goal verifies the claimed identity of a user, process, or device before granting access to protected resources?",
+   "options": [
+    "Authorization",
+    "Data privacy",
+    "Availability",
+    "Authentication"
+   ],
+   "correct_index": 3,
+   "explanation": "Authentication confirms that a communicating entity or user really is who it claims to be using credentials such as passwords, tokens, or biometrics. Authorization occurs afterward to decide what that authenticated entity may do.",
+   "source": "Lecture 01.pdf, slide 17; Lab 01 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-005",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 1,
+   "stem": "Which security property prevents either the sender or the receiver from falsely denying that a transmitted message was sent or received?",
+   "options": [
+    "Nonrepudiation",
+    "Access control",
+    "Data privacy",
+    "Routing control"
+   ],
+   "correct_index": 0,
+   "explanation": "Nonrepudiation provides cryptographic proof of origin and delivery so neither communicating party can deny participating in the transaction. Access control and routing control restrict paths or resources rather than proving participation.",
+   "source": "Lecture 01.pdf, slide 17; Lab 01 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-006",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 2,
+   "stem": "A student logs into a university portal using a valid CMS ID and password and is allowed to view her own grade transcript, while attempts to modify grades or inspect another student's record are blocked. Which security attribute enforces the restriction on what she can view and edit after login?",
+   "options": [
+    "Availability",
+    "Authorization",
+    "Nonrepudiation",
+    "Traffic padding"
+   ],
+   "correct_index": 1,
+   "explanation": "Once identity is verified by authentication, authorization defines the privileges and access permissions assigned to that role. Blocking edits and other students' records enforces least-privilege authorization.",
+   "source": "Lab 01 Tasks (Solution).docx, Task 1; Lecture 01.pdf, slide 17"
+  },
+  {
+   "id": "IS-007",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 2,
+   "stem": "A hospital's electronic medical database enforces strict checksums and transaction validation so no patient dosage record can be silently altered, deleted, or replayed. Which core CIA goal is primarily being upheld?",
+   "options": [
+    "Data confidentiality",
+    "Anonymity",
+    "Data integrity",
+    "Physical portability"
+   ],
+   "correct_index": 2,
+   "explanation": "Data integrity guarantees that stored or transmitted information cannot be modified, inserted, deleted, or replayed in an unauthorized manner without detection. Confidentiality hides data content rather than detecting tampering.",
+   "source": "Lecture 01.pdf, slide 15"
+  },
+  {
+   "id": "IS-008",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 2,
+   "stem": "Which combination represents the three prerequisites that must exist simultaneously for a software weakness to be turned into an actual security breach according to Lecture 01?",
+   "options": [
+    "Encryption key, hash digest, and public certificate",
+    "Hardware failure, natural disaster, and missing insurance policy",
+    "Malware payload, open wireless link, and weak password policy",
+    "Flaw or vulnerability, attacker access to the flaw, and attacker capability to exploit it"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 01 notes that a vulnerability is a flaw in a system that requires both attacker access to the flaw and the technical capability to exploit it in order to compromise security.",
+   "source": "Lecture 01.pdf, slide 6"
+  },
+  {
+   "id": "IS-009",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 2,
+   "stem": "A company stores customer medical records on an encrypted server that runs redundant power and failover links, yet employees without clinical duties can freely query and export patient spreadsheets once logged in. Which security attribute has failed despite strong encryption and uptime?",
+   "options": [
+    "Authorization",
+    "System integrity",
+    "Availability",
+    "Digital notarization"
+   ],
+   "correct_index": 0,
+   "explanation": "Encryption protects data from outside observers and redundancy preserves availability, but allowing authenticated staff to access records outside their role violates authorization and least privilege.",
+   "source": "Lecture 01.pdf, slides 14-17; Lab 01 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-010",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 3,
+   "stem": "How does accountability differ from nonrepudiation in enterprise information security management?",
+   "options": [
+    "Accountability relies solely on symmetric encryption, whereas nonrepudiation uses firewalls",
+    "Accountability eliminates the need for authentication, whereas nonrepudiation replaces authorization",
+    "Accountability applies only to availability incidents, whereas nonrepudiation applies only to confidential files",
+    "Accountability traces actions to specific user identities via audit logs inside a system, whereas nonrepudiation provides cryptographic proof that prevents a party from denying an action to a third party"
+   ],
+   "correct_index": 3,
+   "explanation": "Accountability ties operations to a logged user identity so administrators can audit who performed an action, while nonrepudiation typically uses asymmetric digital signatures to provide indisputable proof against later denial.",
+   "source": "Lab 01 Tasks (Solution).docx, Task 1; Lecture 01.pdf, slide 17"
+  },
+  {
+   "id": "IS-011",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 3,
+   "stem": "A university registration server keeps audit logs of every grade edit with timestamps and user IDs, requires TLS encryption in transit, and deploys load-balanced web nodes during peak enrollment. If an insider uses a stolen colleague account to change a grade, which security property is directly undermined first even though CIA controls are active?",
+   "options": [
+    "Availability of the registration portal",
+    "Integrity of grade storage via hardware failure",
+    "Physical security of the data center power supply",
+    "Authentication and accurate attribution under accountability"
+   ],
+   "correct_index": 3,
+   "explanation": "Using a colleague's stolen credentials defeats identity verification (authentication) and misleads accountability logs by attributing the unauthorized modification to the wrong user.",
+   "source": "Lab 01 Tasks (Solution).docx, Task 1; Lecture 01.pdf, slides 15-17"
+  },
+  {
+   "id": "IS-012",
+   "topic": "Security Fundamentals and CIA Triad",
+   "difficulty": 3,
+   "stem": "In the SecureTech design scenario from Lab 01, why is AES-256 paired with RSA-2048 rather than encrypting entire large R&D files directly with RSA-2048?",
+   "options": [
+    "Asymmetric RSA imposes excessive computational overhead on large bulk files, whereas symmetric AES encrypts large payloads quickly once RSA exchanges the session key",
+    "AES cannot be used across untrusted networks even with a shared key",
+    "RSA cannot provide confidentiality under any key size",
+    "Combining AES and RSA automatically eliminates the need for integrity hashes or signatures"
+   ],
+   "correct_index": 0,
+   "explanation": "Hybrid encryption uses RSA to safely exchange a single-use AES-256 session key and relies on AES-256 for fast bulk payload encryption, avoiding RSA's high computational cost on large documents.",
+   "source": "Lab 01 Tasks (Solution).docx, Task 2"
+  },
+  {
+   "id": "IS-013",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 1,
+   "stem": "In the OSI Security Architecture (X.800), which three fundamental components are systematically defined to help managers organize security needs?",
+   "options": [
+    "Security attack, security mechanism, and security service",
+    "Firewall rule, intrusion signature, and antivirus scanner",
+    "Plaintext block, subkey schedule, and initialization vector",
+    "Risk appetite, insurance policy, and disaster backup"
+   ],
+   "correct_index": 0,
+   "explanation": "The OSI Security Architecture categorizes security around three concepts: security attacks (actions compromising security), security mechanisms (controls detecting/preventing/recovering from attacks), and security services (services countering attacks).",
+   "source": "Lecture 01.pdf, slide 8"
+  },
+  {
+   "id": "IS-014",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 1,
+   "stem": "Which category of security attack involves an adversary observing or monitoring transmissions without altering the data or disrupting the communication?",
+   "options": [
+    "Passive attack",
+    "Replay attack",
+    "Active attack",
+    "Denial-of-service attack"
+   ],
+   "correct_index": 0,
+   "explanation": "Passive attacks monitor or eavesdrop on transmissions to obtain information without modifying the message stream, making them difficult to detect and best countered by prevention via encryption.",
+   "source": "Lecture 01.pdf, slides 9-10"
+  },
+  {
+   "id": "IS-015",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 1,
+   "stem": "Which type of malicious software self-replicates and spreads independently across a network without needing to attach itself to a host executable file or trick a user into launching it?",
+   "options": [
+    "Trojan horse",
+    "Rootkit",
+    "Worm",
+    "Logic bomb"
+   ],
+   "correct_index": 2,
+   "explanation": "A worm is standalone malware that propagates across network connections automatically, whereas a virus attaches to host programs or files and a Trojan disguises itself as useful software.",
+   "source": "Lecture 02.pdf, slide 3"
+  },
+  {
+   "id": "IS-016",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 1,
+   "stem": "Which type of malware conceals its own presence and privileges by modifying operating system internals or system utilities so standard administrative tools fail to detect it?",
+   "options": [
+    "Adware",
+    "Macro virus",
+    "Rootkit",
+    "Packet sniffer"
+   ],
+   "correct_index": 2,
+   "explanation": "A rootkit gains privileged access and alters system files or kernel interfaces to mask its files, processes, and connections from the user and system monitoring tools.",
+   "source": "Lecture 02.pdf, slide 4"
+  },
+  {
+   "id": "IS-017",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 2,
+   "stem": "An attacker cannot decrypt an organization's VPN packets, but by recording packet lengths, communication timing, and endpoints between the headquarters and a merger target, the attacker infers an impending acquisition. Which specific attack is occurring?",
+   "options": [
+    "Traffic analysis",
+    "Masquerading",
+    "Message modification",
+    "Denial of service"
+   ],
+   "correct_index": 0,
+   "explanation": "Traffic analysis is a passive attack in which an adversary observes patterns such as message frequency, packet size, and source-destination pairs even when payloads are encrypted.",
+   "source": "Lecture 01.pdf, slide 10"
+  },
+  {
+   "id": "IS-018",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 2,
+   "stem": "An adversary captures a valid encrypted bank-transfer authorization message from the wire and later re-transmits the exact same ciphertext bytes to trigger a duplicate payout. Which active attack does this scenario illustrate?",
+   "options": [
+    "Release of message contents",
+    "Replay attack",
+    "Traffic analysis",
+    "Steganographic embedding"
+   ],
+   "correct_index": 1,
+   "explanation": "A replay attack captures an authentic data unit and retransmits it later to produce an unauthorized effect, which is why sequence numbers or timestamps are needed even on encrypted messages.",
+   "source": "Lecture 01.pdf, slides 11, 20"
+  },
+  {
+   "id": "IS-019",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 2,
+   "stem": "A student downloads a free PDF converter utility that performs the conversion normally while secretly opening a remote shell in the background for an attacker. How is this program best classified?",
+   "options": [
+    "Network worm",
+    "Symmetric stream cipher",
+    "Passive wiretap",
+    "Trojan horse"
+   ],
+   "correct_index": 3,
+   "explanation": "A Trojan horse misleads the user by appearing to be a legitimate, benign utility while carrying hidden malicious functionality inside.",
+   "source": "Lecture 02.pdf, slide 4"
+  },
+  {
+   "id": "IS-020",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 2,
+   "stem": "Which countermeasure specifically helps defend an encrypted network link against passive traffic analysis?",
+   "options": [
+    "Injecting dummy traffic and padding messages to uniform lengths",
+    "Increasing plaintext password expiration frequency",
+    "Disabling sequence numbers in packet headers",
+    "Switching from a block cipher to a Caesar cipher"
+   ],
+   "correct_index": 0,
+   "explanation": "Because traffic analysis relies on message lengths and transmission timing patterns, padding messages and generating dummy traffic obscure real communication bursts and packet sizes.",
+   "source": "Lecture 01.pdf, slides 10, 20"
+  },
+  {
+   "id": "IS-021",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 3,
+   "stem": "Why do Lecture 01 slides emphasize prevention for passive attacks while prioritizing detection and recovery for active attacks?",
+   "options": [
+    "Passive attacks never target confidentiality, whereas active attacks only affect availability",
+    "Passive attacks do not alter system state or traffic flow, making them nearly impossible to detect on the wire, whereas active attacks modify traffic or disrupt service and are harder to prevent completely",
+    "Active attacks cannot be logged by firewalls, whereas passive attacks always trigger IDS alerts",
+    "Encryption cannot protect against active modification even when combined with authentication"
+   ],
+   "correct_index": 1,
+   "explanation": "Because passive eavesdropping leaves transmitted packets untouched, victims normally receive no visible trace, making encryption-based prevention essential; active attacks leave observable disruptions or anomalies where detection and recovery are central alongside controls.",
+   "source": "Lecture 01.pdf, slides 9-12"
+  },
+  {
+   "id": "IS-022",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 3,
+   "stem": "In the COVID-19 lab certificate scenario from Assignment 01, an attacker prints a completely fabricated negative test PDF bearing a forged clinic name rather than intercepting and altering an existing genuine PDF. Which security service directly enables a border officer to reject the forged certificate offline?",
+   "options": [
+    "Digital signature authentication issued with the clinic's private key",
+    "Confidentiality via ECB block encryption only",
+    "Traffic padding on the clinic's Wi-Fi network",
+    "Availability via redundant database backups"
+   ],
+   "correct_index": 0,
+   "explanation": "Signing the test report data with the clinic's private key allows any verifier with the clinic's public key to detect fabrication or tampering, since an attacker without the private key cannot forge a valid signature.",
+   "source": "Assignment 01 (Problem).jpg; Lecture 01.pdf, slide 18"
+  },
+  {
+   "id": "IS-023",
+   "topic": "OSI Security Architecture and Malware",
+   "difficulty": 3,
+   "stem": "Suppose an encrypted chat protocol stops passive eavesdroppers and uses a MAC to block packet modification, yet omits timestamps, nonces, and sequence numbers. Which pair of active attacks can still succeed without breaking the underlying cipher or MAC key?",
+   "options": [
+    "Replay of captured messages and denial of service via flooding",
+    "Release of message content and traffic analysis",
+    "Preimage collision and key-recovery brute force",
+    "Trojan infection and rootkit kernel hooking"
+   ],
+   "correct_index": 0,
+   "explanation": "Without freshness checks such as nonces or sequence numbers, previously valid authenticated messages can be replayed, and MACs alone do not stop an attacker from flooding the channel to cause denial of service.",
+   "source": "Lecture 01.pdf, slides 11-12, 20"
+  },
+  {
+   "id": "IS-024",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 1,
+   "stem": "What does Kerckhoffs' principle state about designing a secure cryptographic system?",
+   "options": [
+    "A system's security should depend solely on keeping the cryptographic key secret, even if the algorithm is public",
+    "The encryption algorithm itself must remain a closely guarded secret",
+    "Short keys changed weekly are safer than long mathematical keys",
+    "Every user must invent a custom substitution alphabet before sending email"
+   ],
+   "correct_index": 0,
+   "explanation": "Kerckhoffs' principle holds that a cryptosystem should remain secure even if the enemy knows every detail of the algorithm, provided the secret key remains hidden.",
+   "source": "Lecture 02.pdf, slide 7"
+  },
+  {
+   "id": "IS-025",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 1,
+   "stem": "In a monoalphabetic Caesar cipher over the 26-letter English alphabet, how many total distinct shifts exist, including the identity shift of 0?",
+   "options": [
+    "13",
+    "52",
+    "26",
+    "256"
+   ],
+   "correct_index": 2,
+   "explanation": "Because encryption maps each letter using (p + k) mod 26, there are only 26 possible shift values k from 0 through 25, making exhaustive key search trivial.",
+   "source": "Lecture 02.pdf, slides 10-12"
+  },
+  {
+   "id": "IS-026",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 1,
+   "stem": "In a standard 5x5 Playfair cipher matrix over the English alphabet, which two letters are combined into a single grid cell so all remaining letters fit?",
+   "options": [
+    "U and V",
+    "C and K",
+    "I and J",
+    "Q and Z"
+   ],
+   "correct_index": 2,
+   "explanation": "The Playfair square uses a 5x5 grid of 25 cells, accommodating the 26-letter English alphabet by merging I and J into the same cell.",
+   "source": "Lecture 02.pdf, slides 19-20; Lab 03 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-027",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 1,
+   "stem": "Why do encoding formats such as Base64 and hexadecimal fail to provide confidentiality for sensitive text?",
+   "options": [
+    "They only operate on numeric passwords under 8 digits",
+    "They destroy characters permanently like a one-way hash",
+    "Their mapping rules are public and reversible by anyone without a secret key",
+    "They require an asymmetric private key stored in hardware"
+   ],
+   "correct_index": 2,
+   "explanation": "Base64 and hexadecimal are standardized data representations rather than key-based ciphers, so anyone observing the encoded output can immediately decode it back to plaintext.",
+   "source": "Lab 02 Tasks (Solution).docx, Task 2 Questions 1-2"
+  },
+  {
+   "id": "IS-028",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "Under modular arithmetic where remainders are taken as non-negative integers in 0..(n-1), what is the value of (-29) mod 7?",
+   "options": [
+    "1",
+    "5",
+    "6",
+    "0"
+   ],
+   "correct_index": 2,
+   "explanation": "Since -29 = (-5) * 7 + 6 and 0 <= 6 < 7, the non-negative remainder of -29 modulo 7 is 6.",
+   "source": "Lecture 02.pdf, slide 5"
+  },
+  {
+   "id": "IS-029",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "Using the Caesar cipher formula C = (P + k) mod 26 with A=0 through Z=25, what is the ciphertext produced when encrypting the plaintext NETWORK with key k = 15?",
+   "options": [
+    "DUJMEHA",
+    "CTILDFZ",
+    "CTILDGZ",
+    "BSHKCFY"
+   ],
+   "correct_index": 2,
+   "explanation": "Shifting each letter forward by 15 modulo 26 maps N(13)->C(2), E(4)->T(19), T(19)->I(8), W(22)->L(11), O(14)->D(3), R(17)->G(6), K(10)->Z(25), yielding CTILDGZ.",
+   "source": "Lecture 02.pdf, slides 11-12"
+  },
+  {
+   "id": "IS-030",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "Using the 5x5 Playfair grid constructed with the keyword MONARCHY (I/J combined) and filler letter X for duplicate or trailing letters, what ciphertext is produced for the plaintext BALLOON?",
+   "options": [
+    "MCSUPMNB",
+    "IBUPMNXA",
+    "IBSUPMNA",
+    "OBSUPMNA"
+   ],
+   "correct_index": 2,
+   "explanation": "BALLOON splits the repeated L into digraphs BA, LX, LO, ON; encrypting with the MONARCHY square gives IB, SU, PM, NA, producing IBSUPMNA.",
+   "source": "Lecture 02.pdf, slides 19-24; Lab 03 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-031",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "Using the Vigenere cipher with the repeating key SAFE (S=18, A=0, F=5, E=4), what is the ciphertext for the plaintext CRYPTOGRAPHY?",
+   "options": [
+    "URDTKPKVSPMC",
+    "UNDRLOJWSHTQ",
+    "VSETMPMWTQND",
+    "URDTLOLVSPMC"
+   ],
+   "correct_index": 3,
+   "explanation": "Adding repeating key shifts [18, 0, 5, 4] modulo 26 to C R Y P T O G R A P H Y gives (2+18)=U, (17+0)=R, (24+5)%26=D, (15+4)=T, and continuing across all 12 letters yields URDTLOLVSPMC.",
+   "source": "Lecture 02.pdf, slides 28-30"
+  },
+  {
+   "id": "IS-032",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "An analyst receives the ASCII string CS353-IS and encodes it in Base64 and hexadecimal during a CyberChef lab task. Which pair correctly gives its Base64 and lowercase hexadecimal encodings?",
+   "options": [
+    "Q1MzNTMtSVM= and 43533335332d4953",
+    "Q1MzNTMtSVM= and 43533235332d4953",
+    "V2VsY29tZQ== and 43533335332d4953",
+    "Q1MzNTMtSVM and 41533335332d4953"
+   ],
+   "correct_index": 0,
+   "explanation": "The ASCII bytes for C(0x43), S(0x53), 3(0x33), 5(0x35), 3(0x33), -(0x2d), I(0x49), S(0x53) serialize to 43533335332d4953 in hex and Q1MzNTMtSVM= in padded Base64.",
+   "source": "Lab 02 Tasks (Solution).docx, Tasks 1-2"
+  },
+  {
+   "id": "IS-033",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "In a CyberChef forensic challenge, a student inspects the string VGxWVFZESXdNalk9 and notices a trailing equals sign, decodes it from Base64 to get TlVTVDIwMjY=, and decodes from Base64 a second time. What original text is recovered?",
+   "options": [
+    "CS353-IS",
+    "CyberChef",
+    "SEECS-IS",
+    "NUST2026"
+   ],
+   "correct_index": 3,
+   "explanation": "Decoding VGxWVFZESXdNalk9 from Base64 yields TlVTVDIwMjY=, and decoding that second Base64 layer recovers the ASCII string NUST2026.",
+   "source": "Lab 02 Tasks (Solution).docx, Task 4"
+  },
+  {
+   "id": "IS-034",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 2,
+   "stem": "Why did URL-encoding convert the query string user=admin&id=5 into user%3Dadmin%26id%3D5 during Lab 02?",
+   "options": [
+    "To escape reserved structural characters like = and & so HTTP servers parse parameter values safely",
+    "To compress ASCII characters into fewer network bytes",
+    "To provide asymmetric confidentiality against network sniffers",
+    "To generate a fixed 128-bit cryptographic digest"
+   ],
+   "correct_index": 0,
+   "explanation": "URL percent-encoding replaces reserved delimiters (=, &) with %XX hexadecimal byte codes so parameter characters do not break HTTP query parsing.",
+   "source": "Lab 02 Tasks (Solution).docx, Task 3"
+  },
+  {
+   "id": "IS-035",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 3,
+   "stem": "Why is a polyalphabetic cipher such as Vigenere significantly more resistant to simple single-letter frequency analysis than a Caesar cipher?",
+   "options": [
+    "It increases the alphabet from 26 symbols to 256 ASCII bytes",
+    "Different occurrences of the same plaintext letter are encrypted with different shift keys across the keyword period, flattening the single-letter frequency peaks",
+    "It guarantees perfect forward secrecy even if the keyword is shorter than the message",
+    "It rearranges character positions without changing any letter identities"
+   ],
+   "correct_index": 1,
+   "explanation": "Because Vigenere cycles through multiple shift rows determined by the keyword, a frequent plaintext letter like E maps to different ciphertext letters at different positions, hiding straightforward monoalphabetic frequency spikes.",
+   "source": "Lecture 02.pdf, slides 11, 28-30"
+  },
+  {
+   "id": "IS-036",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 3,
+   "stem": "In Lab 03's Playfair implementation, why must duplicate adjacent plaintext letters within the same pair (such as the two Ls in HELLO) be separated by a filler letter like X or Q before grid lookup?",
+   "options": [
+    "Playfair only accepts plaintexts whose length is a multiple of 5",
+    "Duplicate letters always match the merged I/J cell and trigger runtime errors",
+    "Inserting X doubles the key length required by the recipient",
+    "Two identical letters map to the same grid cell, making the same-row, same-column, and rectangle rules degenerate unless separated"
+   ],
+   "correct_index": 3,
+   "explanation": "Playfair transforms pairs of distinct coordinates in the 5x5 matrix; if both characters of a pair are identical, they share the same cell and cannot uniquely select distinct row, column, or rectangle corners without inserting a filler.",
+   "source": "Lecture 02.pdf, slides 19-22; Lab 03 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-037",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 3,
+   "stem": "An investigator decodes NGY0Yg== from Base64 to get 4f4b and then applies a Hex decode to obtain OK. What happens if the investigator reverses the order and runs Hex decode first on NGY0Yg==?",
+   "options": [
+    "It still produces OK because Base64 and Hex commute",
+    "It produces a valid SHA-256 hash of OK",
+    "Hex decoding fails because characters like N, G, Y, and = are outside the valid 0-9 and a-f hexadecimal alphabet",
+    "It converts the output directly into URL percent-encoding"
+   ],
+   "correct_index": 2,
+   "explanation": "Nested encodings must be unwrapped in exact reverse order; NGY0Yg== contains non-hex characters such as N, G, Y, and =, so the outer Base64 layer must be decoded before the inner hex layer 4f4b.",
+   "source": "Lab 02 Tasks (Solution).docx, Tasks 2, 4"
+  },
+  {
+   "id": "IS-038",
+   "topic": "Classical Substitution Ciphers and Encoding",
+   "difficulty": 3,
+   "stem": "Comparing brute-force key spaces from Lecture 02, suppose an attacker can test 10^9 trial keys per second against a 56-bit DES key versus a full 26-letter monoalphabetic permutation key (26! = 4 x 10^26 keys). Why is the monoalphabetic substitution cipher still cracked far faster in practice than DES despite its vastly larger key space?",
+   "options": [
+    "Monoalphabetic substitution preserves English letter-frequency and digraph patterns, allowing statistical cryptanalysis without brute-forcing all 26! keys",
+    "26! is mathematically smaller than 2^56",
+    "DES relies on Pigpen symbols that double its effective block size",
+    "Caesar shifts automatically reveal the monoalphabetic permutation table in one trial"
+   ],
+   "correct_index": 0,
+   "explanation": "A monoalphabetic substitution leaks language structure because each plaintext symbol maps to a fixed ciphertext symbol, letting an analyst recover the key via frequency and pattern analysis rather than testing all 26! keys.",
+   "source": "Lecture 02.pdf, slides 8-14"
+  },
+  {
+   "id": "IS-039",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 1,
+   "stem": "How does a transposition cipher fundamentally differ from a substitution cipher?",
+   "options": [
+    "A transposition cipher replaces characters with unrelated symbols, while a substitution cipher keeps characters in place",
+    "A transposition cipher keeps the original plaintext symbols but rearranges their positions according to a pattern",
+    "A transposition cipher always requires two asymmetric keys, while a substitution cipher uses one",
+    "A transposition cipher embeds secrets inside image metadata rather than permuting letters"
+   ],
+   "correct_index": 1,
+   "explanation": "Substitution replaces plaintext elements with other symbols, whereas transposition performs a permutation over the positions of the plaintext characters without altering the characters themselves.",
+   "source": "Lecture 02.pdf, slides 9, 15-16"
+  },
+  {
+   "id": "IS-040",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 1,
+   "stem": "In a classical Rail Fence cipher, what acts as the secret key used by both sender and receiver?",
+   "options": [
+    "A 5x5 keyword grid without the letter J",
+    "A 48-bit permutation selected from PC-2",
+    "The number of horizontal rails (rows) used in the zigzag layout",
+    "A prime modulus paired with a primitive root"
+   ],
+   "correct_index": 2,
+   "explanation": "The Rail Fence cipher writes the plaintext diagonally down and up across a chosen number of rails and reads row by row; that rail count is the key.",
+   "source": "Lecture 02.pdf, slides 16-18; Lab 04 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-041",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 1,
+   "stem": "How does a null cipher (such as an acrostic message hidden inside a harmless cover letter) work compared to standard encryption?",
+   "options": [
+    "It hides the existence of a secret message by placing meaningful characters at predetermined positions inside innocent-looking text",
+    "It scrambles every byte with an S-box lookup table",
+    "It always compresses plaintext with Base64 before sending",
+    "It requires Diffie-Hellman exponentiation to read"
+   ],
+   "correct_index": 0,
+   "explanation": "A null cipher is a form of text steganography that conceals a secret within ordinary cover text (for example, the first letter of every word or sentence) rather than scrambling text into obvious gibberish.",
+   "source": "Assignment 02 (Problem).jpg, Question 2"
+  },
+  {
+   "id": "IS-042",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 2,
+   "stem": "Using the Rail Fence cipher with 3 rails (no trailing padding), what ciphertext is generated from the 19-letter plaintext INFORMATIONSECURITY?",
+   "options": [
+    "IRIEINOMTOCSRTFANUY",
+    "INRMNOUIYFOAITERTCS",
+    "IOAEUYNRMTCIOTCRSFN",
+    "IRIEINOMTOSCRTFANUY"
+   ],
+   "correct_index": 3,
+   "explanation": "Writing INFORMATIONSECURITY diagonally across 3 rails places letters I R I E I on rail 0, N O M T O S C R T on rail 1, and F A N U Y on rail 2, concatenating to IRIEINOMTOSCRTFANUY.",
+   "source": "Lecture 02.pdf, slides 16-18; Lab 04 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-043",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 2,
+   "stem": "Decrypt the Rail Fence ciphertext NKSERDNETOEEWF encrypted using a key of 4 rails.",
+   "options": [
+    "NETDEFENSEROOK",
+    "NETWORKDEFENSE",
+    "DEFENSENETWORK",
+    "NKSERDEETNOEWF"
+   ],
+   "correct_index": 1,
+   "explanation": "Mapping 14 zigzag positions over 4 rails gives counts [3, 4, 4, 3], filling rails NKS, ERDN, ETOE, EWF and reading diagonally yields NETWORKDEFENSE.",
+   "source": "Lab 04 Tasks (Solution).docx, Task 1; Lecture 02.pdf, slides 17-18"
+  },
+  {
+   "id": "IS-044",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 2,
+   "stem": "In Lab 04 Task 2, a brute-force attacker tries every possible key k starting from 2 on a 16-character Rail Fence ciphertext without knowing the key. What upper bound on k is sufficient to guarantee testing all non-trivial rail counts in the lab implementation?",
+   "options": [
+    "k up to 8 (or up to ciphertext length 16)",
+    "k up to 4",
+    "k up to 26!",
+    "k up to 2^56"
+   ],
+   "correct_index": 0,
+   "explanation": "Because the rail count must be an integer between 2 and the ciphertext length (or half the length in Task 1's strict validation), only a tiny linear range of keys (up to 16) needs to be tested.",
+   "source": "Lab 04 Tasks (Solution).docx, Tasks 1-2"
+  },
+  {
+   "id": "IS-045",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 2,
+   "stem": "During a product cipher design, why does Lecture 02 recommend combining substitution with transposition rather than applying two transpositions in a row?",
+   "options": [
+    "Two transpositions cannot preserve message length",
+    "Combining two substitutions automatically turns into an asymmetric cipher",
+    "Applying two transpositions in sequence yields just another permutation, whereas mixing substitution and transposition spreads both symbol changes and positional diffusion",
+    "Product ciphers eliminate the need for any secret key"
+   ],
+   "correct_index": 2,
+   "explanation": "A product cipher combines multiple stages such as substitution and transposition so neither single-technique weakness dominates, whereas composing two pure transpositions simply collapses into a single equivalent transposition.",
+   "source": "Lecture 02.pdf, slide 9"
+  },
+  {
+   "id": "IS-046",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 2,
+   "stem": "An investigator reads an ordinary office memo whose words start with S, E, N, D, H, E, L, P in sequence. Which technique did the sender use to hide SENDHELP?",
+   "options": [
+    "Playfair digraph transposition",
+    "DES expansion permutation",
+    "Null-cipher acrostic steganography",
+    "HMAC message authentication"
+   ],
+   "correct_index": 2,
+   "explanation": "Taking the initial character of consecutive words (or sentences) inside an innocent cover text is a null-cipher acrostic, a form of classical steganography.",
+   "source": "Assignment 02 (Problem).jpg, Question 2"
+  },
+  {
+   "id": "IS-047",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 3,
+   "stem": "Suppose an attacker intercepts a ciphertext created strictly by a Rail Fence transposition cipher without padding or substitution. Which statistical signal immediately hints that transposition rather than substitution was applied?",
+   "options": [
+    "The ciphertext frequency distribution of individual letters matches normal English letter frequencies (such as high E, T, A counts)",
+    "Every letter in the ciphertext shifts forward by a constant integer mod 26",
+    "The ciphertext length doubles because every byte becomes two hex characters",
+    "All repeating characters in the plaintext are replaced with X"
+   ],
+   "correct_index": 0,
+   "explanation": "Because a pure transposition only permutes character positions without substituting symbols, the counts and proportions of individual letters in the ciphertext remain identical to those of the plaintext.",
+   "source": "Lecture 02.pdf, slides 9, 15-18"
+  },
+  {
+   "id": "IS-048",
+   "topic": "Transposition Ciphers and Steganography",
+   "difficulty": 3,
+   "stem": "In Lab 04's Rail Fence brute-force solver, suppose a 12-character English message has k = 12 rails chosen as the key. What ciphertext is produced and why is that key useless?",
+   "options": [
+    "The message is reversed completely",
+    "Each character sits alone in its own row and reading row by row returns the exact plaintext unchanged",
+    "Half the characters are dropped as null padding",
+    "The ciphertext becomes twice as long as the plaintext"
+   ],
+   "correct_index": 1,
+   "explanation": "When the number of rails equals or exceeds the plaintext length, the zigzag never bounces back up, so reading rail 0 through rail n-1 emits the original plaintext in order.",
+   "source": "Lab 04 Tasks (Solution).docx, Tasks 1-2"
+  },
+  {
+   "id": "IS-049",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 1,
+   "stem": "How does a block cipher process plaintext differently from a stream cipher?",
+   "options": [
+    "A block cipher uses asymmetric public keys, whereas a stream cipher uses symmetric keys",
+    "A block cipher encrypts fixed-size blocks of bits at a time, whereas a stream cipher encrypts data one bit or byte continuously",
+    "A block cipher works only on text files, whereas a stream cipher works only on images",
+    "A block cipher avoids using round keys altogether"
+   ],
+   "correct_index": 1,
+   "explanation": "A block cipher transforms a fixed-length block (e.g., 64 or 128 bits) as a unit, while a stream cipher combines plaintext one bit or byte at a time with a pseudorandom keystream.",
+   "source": "Lecture 02.pdf, slide 6; Lecture 04.pdf, slides 2-3"
+  },
+  {
+   "id": "IS-050",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 1,
+   "stem": "In Claude Shannon's design principles for secure ciphers, what is the purpose of diffusion?",
+   "options": [
+    "To guarantee that a 1-bit change in the key stays isolated to 1 bit of ciphertext",
+    "To compress plaintext blocks before hashing",
+    "To simplify brute-force key search for authorized auditors",
+    "To spread the statistical structure of the plaintext across many ciphertext symbols so redundancies are hidden"
+   ],
+   "correct_index": 3,
+   "explanation": "Diffusion dissipates plaintext statistical patterns over the ciphertext by making each ciphertext digit depend on many plaintext digits, commonly via permutations across rounds.",
+   "source": "Lecture 04.pdf, slides 4-6; Lab 06 Tasks (Introduction...).pdf, page 2"
+  },
+  {
+   "id": "IS-051",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 1,
+   "stem": "In Claude Shannon's block cipher framework, what does confusion aim to achieve?",
+   "options": [
+    "Repeating the identical permutation table 16 times without key mixing",
+    "Making the mathematical relationship between the ciphertext statistics and the secret key as complex as possible",
+    "Transmitting the key in plaintext alongside an initialization vector",
+    "Eliminating the need for S-box substitution layers"
+   ],
+   "correct_index": 1,
+   "explanation": "Confusion complicates the link between the secret key and the ciphertext (typically via nonlinear substitution), preventing an attacker from deducing the key from ciphertext statistical patterns.",
+   "source": "Lecture 04.pdf, slides 4-6; Lab 06 Tasks (Introduction...).pdf, page 2"
+  },
+  {
+   "id": "IS-052",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 1,
+   "stem": "Who originally devised the Feistel cipher structure at IBM upon which DES was later built?",
+   "options": [
+    "Ronald Rivest",
+    "Joan Daemen",
+    "Whitfield Diffie",
+    "Horst Feistel"
+   ],
+   "correct_index": 3,
+   "explanation": "Horst Feistel developed the Feistel network architecture at IBM while designing Lucifer, which was refined into DES.",
+   "source": "Lab 05 Tasks (Solution).docx, page 1; Lab 06 Tasks (Introduction...).pdf, page 2"
+  },
+  {
+   "id": "IS-053",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 2,
+   "stem": "In a standard Feistel cipher round i, if the input halves are L(i-1) and R(i-1) and the round function output is F(R(i-1), K_i), how are the output halves L_i and R_i computed?",
+   "options": [
+    "L_i = L(i-1) XOR F(R(i-1), K_i) and R_i = R(i-1)",
+    "L_i = F(L(i-1), K_i) and R_i = F(R(i-1), K_i)",
+    "L_i = R(i-1) and R_i = L(i-1) XOR F(R(i-1), K_i)",
+    "L_i = R(i-1) + K_i and R_i = L(i-1) - K_i"
+   ],
+   "correct_index": 2,
+   "explanation": "Each Feistel round copies the previous right half directly into the new left half (L_i = R(i-1)) and sets the new right half to the XOR of the previous left half with F(R(i-1), K_i).",
+   "source": "Lecture 04.pdf, slides 7-9; Lab 06 Tasks (Introduction...).pdf, page 2-4"
+  },
+  {
+   "id": "IS-054",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 2,
+   "stem": "What is the avalanche effect in a well-designed symmetric block cipher?",
+   "options": [
+    "Flipping a single bit in the plaintext or key causes roughly half of the ciphertext bits to flip",
+    "Key schedule generation becomes faster on every subsequent round",
+    "Ciphertext length doubles whenever an input block contains consecutive zeros",
+    "Decryption automatically succeeds even when two bits of the key are corrupted"
+   ],
+   "correct_index": 0,
+   "explanation": "A strong avalanche effect ensures that a minimal 1-bit modification in either plaintext or key alters approximately 50 percent of the output ciphertext bits, thwarting statistical guesswork.",
+   "source": "Lecture 04.pdf, slide 18"
+  },
+  {
+   "id": "IS-055",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 2,
+   "stem": "Which design trade-off describes the choice of block size in a Feistel cipher according to Lecture 04?",
+   "options": [
+    "Smaller block sizes always improve both encryption speed and resistance to statistical analysis",
+    "Larger block sizes offer greater security against codebook/statistical attacks but reduce encryption and decryption throughput",
+    "Block size must always equal half the master key length",
+    "Larger block sizes make substitution boxes unnecessary"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 04 notes that larger block sizes strengthen security (shrinking susceptibility to pattern/codebook leakage) at the expense of slower encryption/decryption speed.",
+   "source": "Lecture 04.pdf, slide 10"
+  },
+  {
+   "id": "IS-056",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 3,
+   "stem": "In a Feistel network, why does decryption remain structurally reversible even when the round function F itself is non-invertible (for instance, involving lossy expansion and S-boxes)?",
+   "options": [
+    "Because DES runs F in reverse order using inverse S-boxes during decryption",
+    "Because F only operates on the half that is passed through unchanged to become the next round's other half, allowing its output to be recomputed identically and canceled via XOR",
+    "Because initial and final permutations automatically invert F without knowing the round keys",
+    "Because Feistel decryption skips the final 8 rounds"
+   ],
+   "correct_index": 1,
+   "explanation": "Since R(i-1) = L_i is directly available during decryption, the decryptor evaluates the exact same forward F(L_i, K_i) and XORs it with R_i to recover L(i-1), meaning F never needs to be mathematically invertible.",
+   "source": "Lecture 04.pdf, slides 7-11; Lab 06 Tasks (Introduction...).pdf, page 2"
+  },
+  {
+   "id": "IS-057",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 3,
+   "stem": "Why must a Feistel cipher apply the final left-right swap after the last round (or equivalently omit swapping before pairing into R16L16) for identical encryption and decryption circuits to work seamlessly?",
+   "options": [
+    "Without that final swap ordering, the first decryption step could not match L16 against the half needed to evaluate f(R15, K16)",
+    "Because XOR is non-commutative between 32-bit halves",
+    "Because skipping the final swap reduces the effective key from 56 bits to 48 bits",
+    "So that the final permutation receives only odd-numbered bits"
+   ],
+   "correct_index": 0,
+   "explanation": "Ordering the pre-FP output as R16 followed by L16 ensures that when decryption reverses the subkeys starting with K16, the first XOR removes f(R15, K16) because R16 equals L15 XOR f(R15, K16) while L16 equals R15.",
+   "source": "Lecture 03.pdf, pages 10-12; Lab 06 Tasks (Introduction...).pdf, page 4"
+  },
+  {
+   "id": "IS-058",
+   "topic": "Symmetric Cipher Principles and Feistel Structure",
+   "difficulty": 3,
+   "stem": "A student builds a toy 2-round Feistel cipher using a round function F that always outputs all zeros regardless of input or key. What happens to any 64-bit plaintext block (L0, R0) after two Feistel rounds?",
+   "options": [
+    "The output becomes all zeros",
+    "Each half simply swaps twice and returns (L0, R0) unchanged, demonstrating zero confusion or diffusion",
+    "Only the left half becomes encrypted while the right half stays plaintext",
+    "The ciphertext cannot be decrypted even with the key"
+   ],
+   "correct_index": 1,
+   "explanation": "When F = 0, round 1 produces (R0, L0 XOR 0) = (R0, L0) and round 2 produces (L0, R0 XOR 0) = (L0, R0), proving that security relies entirely on F providing strong confusion and diffusion.",
+   "source": "Lecture 04.pdf, slides 7-10; Lab 06 Tasks (Introduction...).pdf, page 2"
+  },
+  {
+   "id": "IS-059",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 1,
+   "stem": "What are the plaintext block size, effective key length, and number of Feistel rounds in standard DES?",
+   "options": [
+    "128-bit block, 128-bit key, 10 rounds",
+    "64-bit block, 64-bit effective key, 8 rounds",
+    "64-bit block, 56-bit effective key, 16 rounds",
+    "32-bit block, 48-bit effective key, 16 rounds"
+   ],
+   "correct_index": 2,
+   "explanation": "DES processes 64-bit blocks across 16 Feistel rounds using a 64-bit key input from which 8 parity bits are discarded, leaving 56 effective key bits.",
+   "source": "Lecture 03.pdf, pages 1-2; Lab 05 Tasks (Solution).docx, page 2"
+  },
+  {
+   "id": "IS-060",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 1,
+   "stem": "In DES, which prior IBM block cipher was refined with input from NSA and adopted by NBS as FIPS 46 in 1977?",
+   "options": [
+    "Rijndael",
+    "LUCIFER",
+    "RC4",
+    "Blowfish"
+   ],
+   "correct_index": 1,
+   "explanation": "IBM's LUCIFER cipher served as the basis for the Data Encryption Algorithm standardized as DES under FIPS 46 in 1977.",
+   "source": "Lecture 03.pdf, page 1; Lab 05 Tasks (Solution).docx, page 2"
+  },
+  {
+   "id": "IS-061",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 1,
+   "stem": "Inside the DES round function f(R, K), what are the input and output bit widths of each individual S-box?",
+   "options": [
+    "8 bits in, 4 bits out",
+    "32 bits in, 48 bits out",
+    "4 bits in, 6 bits out",
+    "6 bits in, 4 bits out"
+   ],
+   "correct_index": 3,
+   "explanation": "After expanding R to 48 bits and XORing with the 48-bit subkey, DES splits the result into eight 6-bit chunks, each mapped by a 4x16 S-box to a 4-bit output (totaling 32 bits).",
+   "source": "Lecture 03.pdf, pages 9-10; Lab 06 Tasks (Introduction...).pdf, pages 4-6"
+  },
+  {
+   "id": "IS-062",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 1,
+   "stem": "How does DES decryption differ from DES encryption once the 16 subkeys K1 through K16 have been generated?",
+   "options": [
+    "It skips the initial and final permutations completely",
+    "It substitutes PC-2 for PC-1 inside every round",
+    "It runs the same Feistel steps but applies the round subkeys in reverse order, from K16 down to K1",
+    "It replaces the 48-bit XOR with modular multiplication"
+   ],
+   "correct_index": 2,
+   "explanation": "DES uses the identical algorithm structure for decryption and encryption, simply feeding the 16 round keys in reverse sequence (K16 first through K1 last).",
+   "source": "Lecture 03.pdf, page 12; Lab 06 Tasks (Introduction...).pdf, page 8"
+  },
+  {
+   "id": "IS-063",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "In the DES key schedule, why does Permuted Choice 1 (PC-1) output 56 bits from the original 64-bit key block?",
+   "options": [
+    "It strips every 8th bit (bits 8, 16, 24, 32, 40, 48, 56, 64), which are reserved for parity checking",
+    "It compresses adjacent bytes with XOR to shorten brute force",
+    "It removes the 8 most significant bits of the first byte",
+    "It pads the key with 8 zero bits at the start"
+   ],
+   "correct_index": 0,
+   "explanation": "Every 8th bit of a 64-bit DES key is a parity bit and is excluded by PC-1, leaving 56 key bits split into two 28-bit halves C0 and D0.",
+   "source": "Lecture 03.pdf, page 3; Lab 05 Tasks (Solution).docx, line 120"
+  },
+  {
+   "id": "IS-064",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "Using the DES S1 lookup table from Lab 06 (row 0..3 indexed by outer bits b1b6, column 0..15 indexed by middle bits b2b3b4b5, where row 3 is [15, 12, 8, 2, 4, 9, 1, 7, 5, 11, 3, 14, 10, 0, 6, 13]), what 4-bit output does S1 produce for the 6-bit input 101101?",
+   "options": [
+    "1101",
+    "0111",
+    "1011",
+    "0001"
+   ],
+   "correct_index": 3,
+   "explanation": "For input 101101, outer bits b1b6 = 11 give row 3, and middle bits b2b3b4b5 = 0110 give column 6; entry S1[3][6] is 1, which converts in 4-bit binary to 0001.",
+   "source": "Lab 06 Tasks (Introduction...).pdf, pages 4-5; Quiz 02 (Problem & Solution).jpg"
+  },
+  {
+   "id": "IS-065",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "Using the DES S2 lookup table from Lab 06 (where row 2 is [0, 14, 7, 11, 10, 4, 13, 1, 5, 8, 12, 6, 9, 3, 2, 15]), what 4-bit output does S2 produce for the 6-bit input 110010?",
+   "options": [
+    "1000",
+    "0101",
+    "1100",
+    "0011"
+   ],
+   "correct_index": 0,
+   "explanation": "In 110010, outer bits b1b6 = 10 specify row 2 and inner bits b2b3b4b5 = 1001 specify column 9; entry S2[2][9] is 8, or 1000 in 4-bit binary.",
+   "source": "Lab 06 Tasks (Introduction...).pdf, pages 4-5; Quiz 02 (Problem & Solution).jpg"
+  },
+  {
+   "id": "IS-066",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "In the DES key schedule, which rounds rotate C and D left by only 1 bit instead of 2 bits?",
+   "options": [
+    "Rounds 1, 8, 9, and 16",
+    "All odd-numbered rounds",
+    "Rounds 1, 2, 3, and 4",
+    "Rounds 1, 2, 9, and 16"
+   ],
+   "correct_index": 3,
+   "explanation": "DES left-shift counts are 1 bit in rounds 1, 2, 9, and 16, and 2 bits in all remaining 12 rounds.",
+   "source": "Lecture 03.pdf, page 4; Lab 05 Tasks (Solution).docx, lines 127-130"
+  },
+  {
+   "id": "IS-067",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "According to the DES Expansion table E (which begins with positions 32, 1, 2, 3, 4, 5, 4, 5, 6, 7, 8, 9), if the 32-bit right half R0 equals hexadecimal F0AAF0AA (whose leading bits 1..6 are 111100 and last bit 32 is 0), what are the first 6 bits emitted by E(R0)?",
+   "options": [
+    "111100",
+    "011110",
+    "101010",
+    "011111"
+   ],
+   "correct_index": 1,
+   "explanation": "Because E takes [bit 32, bit 1, bit 2, bit 3, bit 4, bit 5] for its first 6-bit group and F0AAF0AA starts with 111100 and ends with 0, the first 6 bits of E(R0) are 011110.",
+   "source": "Lecture 03.pdf, page 7; Lab 06 Tasks (Introduction...).pdf, page 5"
+  },
+  {
+   "id": "IS-068",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "In the 1998 EFF Deep Crack demonstration cited in Lecture 03, how long did the custom $220,000 hardware machine take to crack a 56-bit DES challenge key at roughly 90 billion keys per second?",
+   "options": [
+    "3 seconds",
+    "56 hours (about 4.5 days on average)",
+    "10 years",
+    "200 days"
+   ],
+   "correct_index": 1,
+   "explanation": "EFF's Deep Crack machine checked roughly 90 billion keys per second and recovered the 56-bit DES key in 56 hours (an average search time of 4.5 days), proving 56-bit keys were insecure.",
+   "source": "Lecture 03.pdf, page 13; Lecture 04.pdf, slide 17"
+  },
+  {
+   "id": "IS-069",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 2,
+   "stem": "How does standard Triple-DES (3DES) operate in EDE mode with two 56-bit keys K1 and K2?",
+   "options": [
+    "Encrypt with K1, encrypt with K2, then encrypt with K1",
+    "Encrypt with K1, decrypt with K2, then encrypt with K1",
+    "Decrypt with K1, XOR with K2, then encrypt with K1",
+    "Split the 64-bit block into three parts encrypted independently"
+   ],
+   "correct_index": 1,
+   "explanation": "Two-key Triple-DES uses Encrypt-Decrypt-Encrypt (C = E_K1(D_K2(E_K1(P)))), which achieves roughly 112-bit effective security while remaining backward compatible with single DES when K1 = K2.",
+   "source": "Lecture 03.pdf, page 13"
+  },
+  {
+   "id": "IS-070",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 3,
+   "stem": "Across all 16 rounds of the DES key schedule, what is the cumulative number of left-shift positions applied to each 28-bit half (C and D), and what consequence does this have?",
+   "options": [
+    "28 shifts total, returning C16 and D16 back to their exact initial states C0 and D0 so decryption can run key shifts in reverse",
+    "16 shifts total, leaving C16 reversed relative to C0",
+    "32 shifts total, discarding 4 bits from C0 and D0",
+    "56 shifts total, doubling the effective key space"
+   ],
+   "correct_index": 0,
+   "explanation": "Four rounds shift by 1 bit and twelve rounds shift by 2 bits, summing to 4(1) + 12(2) = 28 rotations; because each register is 28 bits wide, C16 equals C0 and D16 equals D0, allowing reverse right-shifts during decryption.",
+   "source": "Lecture 03.pdf, page 4; Lab 05 Tasks (Solution).docx, lines 127-130"
+  },
+  {
+   "id": "IS-071",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 3,
+   "stem": "Why does the DES Expansion permutation E duplicate 16 bits of the 32-bit half R(i-1) into 48 bits, and why is permutation P applied right after the S-boxes?",
+   "options": [
+    "E adds redundancy for error correction, while P compresses 48 bits down to 32 bits",
+    "E converts ASCII text to binary, while P strips trailing zero padding",
+    "E removes parity bits from the data block, while P reverses the Initial Permutation",
+    "E lets each 32-bit input bit influence two adjacent S-boxes alongside key mixing, while P scatters the 4-bit S-box outputs across different S-boxes in the next round for rapid avalanche"
+   ],
+   "correct_index": 3,
+   "explanation": "Duplicating boundary bits in E makes multiple S-boxes depend on overlapping input bits, and P diffuses each S-box's 4-bit output across several S-box inputs in the following round so bit changes spread rapidly.",
+   "source": "Lecture 03.pdf, pages 7-10; Lab 06 Tasks (Introduction...).pdf, page 3"
+  },
+  {
+   "id": "IS-072",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 3,
+   "stem": "In Lab 05 and Lab 06, what role do the Initial Permutation (IP) and Final Permutation (FP) play with respect to each other, and do they add key-dependent cryptographic secrecy?",
+   "options": [
+    "IP is kept secret inside hardware HSMs while FP is public",
+    "FP uses subkey K16 to undo IP, adding 16 extra bits of effective key strength",
+    "IP and FP are mathematical inverses of one another; because both are fixed public wiring tables independent of the key, they do not directly increase resistance to brute-force cryptanalysis",
+    "FP removes PC-1 parity bits that IP inserted before round 1"
+   ],
+   "correct_index": 2,
+   "explanation": "FP is the exact inverse of IP (FP(IP(X)) = X); because both are unkeyed fixed bit permutations known publicly, an attacker can invert them freely without knowing the key.",
+   "source": "Lecture 03.pdf, pages 6, 12; Lab 06 Tasks (Introduction...).pdf, pages 4-5"
+  },
+  {
+   "id": "IS-073",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 3,
+   "stem": "In the first 6-bit slice of a DES round where E(R0) begins with 011110 and subkey K1 begins with 000110, what 6-bit input reaches S1? Given S1 row 0 = [14, 4, 13, 1, 2, 15, 11, 8, 3, 10, 6, 12, 5, 9, 0, 7] and row 1 = [0, 15, 7, 4, 14, 2, 13, 1, 10, 6, 12, 11, 9, 5, 3, 8], what 4-bit nibble does S1 emit?",
+   "options": [
+    "Input 011000, output 1001",
+    "Input 011110, output 0011",
+    "Input 011000, output 0101",
+    "Input 011000, output 1100"
+   ],
+   "correct_index": 2,
+   "explanation": "XORing 011110 with 000110 yields 011000; outer bits b1b6 = 00 select row 0 and middle bits b2b3b4b5 = 1100 (12) select column 12, giving S1[0][12] = 5, or 0101 in binary.",
+   "source": "Lecture 03.pdf, pages 7-10; Quiz 02 (Problem & Solution).jpg"
+  },
+  {
+   "id": "IS-074",
+   "topic": "Data Encryption Standard (DES) Internals",
+   "difficulty": 3,
+   "stem": "Why did critics including Diffie and Hellman argue in 1975 that DES's 56-bit key was already inadequate even before 1990s hardware?",
+   "options": [
+    "Because Triple-DES was mandatory from 1977 onward",
+    "Because DES could only encrypt 8-byte filenames and not network traffic",
+    "Because the 8 S-boxes leaked 8 bits of the secret key in plaintext each round",
+    "Because 56-bit DES keys were actually reduced from IBM's earlier LUCIFER 128-bit design, placing exhaustive key search within reach of specialized parallel hardware"
+   ],
+   "correct_index": 3,
+   "explanation": "Diffie and Hellman warned that trimming DES to 56 bits left 2^56 keys, which a dedicated parallel machine costing roughly $20 million in 1975 technology could exhaustively search.",
+   "source": "Lecture 03.pdf, page 13; Lecture 04.pdf, slides 15-17"
+  },
+  {
+   "id": "IS-075",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 1,
+   "stem": "In the Advanced Encryption Standard (AES), what is the fixed plaintext/ciphertext block size regardless of which valid key length is chosen?",
+   "options": [
+    "64 bits",
+    "128 bits",
+    "192 bits",
+    "256 bits"
+   ],
+   "correct_index": 1,
+   "explanation": "AES always processes fixed 128-bit (16-byte) data blocks, even though the master key size can be 128, 192, or 256 bits.",
+   "source": "Lab 07 Tasks (Solution).docx, Introduction; Lab 13 Tasks (Solution).docx, lines 21-22"
+  },
+  {
+   "id": "IS-076",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 1,
+   "stem": "Which block cipher mode encrypts each plaintext block independently with the exact same key, causing identical plaintext blocks to map to identical ciphertext blocks?",
+   "options": [
+    "Electronic Codebook (ECB)",
+    "Cipher Block Chaining (CBC)",
+    "Counter (CTR) mode",
+    "Output Feedback (OFB)"
+   ],
+   "correct_index": 0,
+   "explanation": "In Electronic Codebook (ECB) mode, C_i = E_K(P_i) with no IV or chaining, so repeated plaintext blocks produce identical ciphertext blocks and reveal visual or structural patterns.",
+   "source": "Lecture 04.pdf, slides 20-23"
+  },
+  {
+   "id": "IS-077",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 1,
+   "stem": "In AES encryption, what are the four round transformation steps performed in a standard intermediate round?",
+   "options": [
+    "SubBytes, ShiftRows, MixColumns, and AddRoundKey",
+    "Expansion, XOR, S-box substitution, and P-permutation",
+    "Initial Permutation, Left Shift, PC-2, and Swap",
+    "Key Padding, Hashing, Compression, and Signing"
+   ],
+   "correct_index": 0,
+   "explanation": "Each standard AES round applies SubBytes, ShiftRows, MixColumns, and AddRoundKey to the 4x4 byte state matrix.",
+   "source": "Lecture 04.pdf, slide 35; Lab 13 Tasks (Solution).docx, lines 28, 163-184"
+  },
+  {
+   "id": "IS-078",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 1,
+   "stem": "How many rounds does AES perform when configured with a 128-bit, 192-bit, and 256-bit key respectively?",
+   "options": [
+    "8, 10, and 12 rounds",
+    "10, 12, and 14 rounds",
+    "12, 14, and 16 rounds",
+    "16, 16, and 16 rounds"
+   ],
+   "correct_index": 1,
+   "explanation": "AES uses 10 rounds for 128-bit keys, 12 rounds for 192-bit keys, and 14 rounds for 256-bit keys.",
+   "source": "Lab 13 Tasks (Solution).docx, lines 21-22; Lecture 04.pdf, slide 35"
+  },
+  {
+   "id": "IS-079",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 2,
+   "stem": "Which transformation is intentionally omitted in the final round (round 10 of AES-128) of AES encryption?",
+   "options": [
+    "MixColumns",
+    "ShiftRows",
+    "SubBytes",
+    "AddRoundKey"
+   ],
+   "correct_index": 0,
+   "explanation": "The last round of AES executes SubBytes, ShiftRows, and AddRoundKey, omitting MixColumns so that encryption and decryption remain clean and symmetric without wasted linear mixing at the end.",
+   "source": "Lecture 04.pdf, slide 35; Lab 13 Tasks (Solution).docx, lines 174-180"
+  },
+  {
+   "id": "IS-080",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 2,
+   "stem": "In Lab 07, a 64-character AES-256 hex key was encrypted by shifting each hex nibble (0..15) forward by an unknown shift s. Given the shifted hex prefix a3f0 and knowing the decryption left-shift formula is (nibble - 5) mod 16, what is the recovered original 4-hex prefix?",
+   "options": [
+    "5e9b",
+    "5eab",
+    "f845",
+    "5fab"
+   ],
+   "correct_index": 1,
+   "explanation": "Subtracting 5 modulo 16 from each nibble of a(10), 3(3), f(15), 0(0) gives 5, 14(e), 10(a), and 11(b), yielding 5eab.",
+   "source": "Lab 07 Tasks (Advanced Encryption Standard Algorithm).pdf, page 2"
+  },
+  {
+   "id": "IS-081",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 2,
+   "stem": "In the AES-128 key expansion implemented in Lab 13, how many 4-byte words and how many 16-byte round keys (including K0) are produced from the 128-bit master key?",
+   "options": [
+    "40 words and 10 round keys",
+    "64 words and 16 round keys",
+    "48 words and 12 round keys",
+    "44 words and 11 round keys"
+   ],
+   "correct_index": 3,
+   "explanation": "AES-128 requires an initial AddRoundKey (K0) plus 10 round keys (K1..K10), totaling 11 round keys of 4 words each, or 44 32-bit words.",
+   "source": "Lab 13 Tasks (Solution).docx, lines 77-98"
+  },
+  {
+   "id": "IS-082",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 2,
+   "stem": "In AES-128 ShiftRows, how many bytes to the left is each row (0, 1, 2, 3) of the 4x4 state matrix cyclically shifted?",
+   "options": [
+    "1, 2, 3, and 4 bytes respectively",
+    "0, 1, 2, and 3 bytes respectively",
+    "3, 2, 1, and 0 bytes respectively",
+    "0, 2, 0, and 2 bytes respectively"
+   ],
+   "correct_index": 1,
+   "explanation": "ShiftRows leaves row 0 unshifted (0 bytes) and cyclically shifts row 1 by 1 byte, row 2 by 2 bytes, and row 3 by 3 bytes to the left.",
+   "source": "Lab 13 Tasks (Solution).docx, lines 101-106"
+  },
+  {
+   "id": "IS-083",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 2,
+   "stem": "Which block cipher mode behaves like a stream cipher without error propagation on a 1-bit transmission flip in the ciphertext, because the keystream depends solely on the IV and key rather than previous ciphertext blocks?",
+   "options": [
+    "OFB",
+    "CFB",
+    "CBC",
+    "ECB"
+   ],
+   "correct_index": 0,
+   "explanation": "In Output Feedback (OFB) mode, the block cipher repeatedly encrypts its previous output block independent of plaintext or ciphertext, so a 1-bit ciphertext error corrupts only that single corresponding plaintext bit.",
+   "source": "Lecture 04.pdf, slides 29-31"
+  },
+  {
+   "id": "IS-084",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 2,
+   "stem": "Why did Lab 07 instruct students to apply PKCS#7 unpadding after decrypting AES-256-ECB ciphertext?",
+   "options": [
+    "To reverse the ShiftRows permutation on the last block",
+    "To convert a 56-bit DES key into a 256-bit AES key",
+    "To remove the Base64 header added by Excel",
+    "To strip the added trailing bytes that made the original password an exact multiple of AES's 16-byte block size"
+   ],
+   "correct_index": 3,
+   "explanation": "Because ECB encrypts fixed 16-byte AES blocks, shorter plaintexts (such as a student's name or CMS ID) are padded with PKCS#7 bytes before encryption and must be unpadded after decryption.",
+   "source": "Lab 07 Tasks (Advanced Encryption Standard Algorithm).pdf, pages 2-3"
+  },
+  {
+   "id": "IS-085",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 3,
+   "stem": "In AES MixColumns over GF(2^8) with irreducible polynomial x^8 + x^4 + x^3 + x + 1 (0x11b, reduction mask 0x1B), what is the result of multiplying 0x02 by 0x87?",
+   "options": [
+    "0x0E",
+    "0x8C",
+    "0x92",
+    "0x15"
+   ],
+   "correct_index": 3,
+   "explanation": "Shifting 0x87 left by 1 bit produces 0x0E with carry out of bit 7 (0x80 set); XORing with 0x1B gives 0x0E XOR 0x1B = 0x15.",
+   "source": "Lab 13 Tasks (Solution).docx, lines 107-122"
+  },
+  {
+   "id": "IS-086",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 3,
+   "stem": "Using the same GF(2^8) arithmetic from Lab 13 where 0x02 * 0x87 = 0x15, what is 0x03 * 0x87?",
+   "options": [
+    "0x2A",
+    "0x85",
+    "0x92",
+    "0xFA"
+   ],
+   "correct_index": 2,
+   "explanation": "In GF(2^8), 0x03 * a equals (0x02 * a) XOR a; hence 0x15 XOR 0x87 = 0x92.",
+   "source": "Lab 13 Tasks (Solution).docx, lines 113-133"
+  },
+  {
+   "id": "IS-087",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 3,
+   "stem": "What catastrophic confidentiality failure occurs if a sender reuses the exact same key and counter (or key and IV) across two different messages in CTR or OFB mode?",
+   "options": [
+    "Both messages fail PKCS#7 padding validation",
+    "The block cipher silently degrades into single-key DES",
+    "Both plaintexts are XORed with the identical keystream, so an attacker who XORs the two ciphertexts cancels the keystream and obtains P1 XOR P2",
+    "Only the first 16 bits of each block remain readable"
+   ],
+   "correct_index": 2,
+   "explanation": "Because CTR and OFB produce C1 = P1 XOR S and C2 = P2 XOR S, reusing the keystream S allows an attacker to compute C1 XOR C2 = P1 XOR P2 and recover plaintext information.",
+   "source": "Lecture 04.pdf, slides 30-34"
+  },
+  {
+   "id": "IS-088",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 3,
+   "stem": "Why can encryption in Counter (CTR) mode be fully parallelized across multi-core processors and support random read access to block i of a large encrypted file, whereas CBC encryption cannot?",
+   "options": [
+    "Each CTR block depends only on E_K(Counter_i), whereas CBC encryption requires ciphertext block C(i-1) before encrypting P_i",
+    "CTR uses asymmetric RSA keys for block indices while CBC uses symmetric keys",
+    "CBC omits the Initialization Vector while CTR embeds it in every ciphertext block",
+    "CTR avoids XORing plaintext with the cipher output"
+   ],
+   "correct_index": 0,
+   "explanation": "In CBC mode, encrypting block P_i requires chaining C(i-1), forcing sequential encryption; in CTR mode, E_K(Counter_i) can be computed independently for any block index i in parallel.",
+   "source": "Lecture 04.pdf, slides 24-26, 32-34"
+  },
+  {
+   "id": "IS-089",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 3,
+   "stem": "Why does CFB (and OFB and CTR) mode require only the block cipher encryption function E_K at both the sender and the receiver, rather than implementing the block cipher's inverse decryption function D_K?",
+   "options": [
+    "Because the block cipher automatically inverts itself whenever an IV is zero",
+    "Because AES decryption does not exist for 128-bit blocks",
+    "Because all three modes XOR the plaintext and ciphertext with an encrypted keystream produced by running the forward cipher E_K",
+    "Because XORing two blocks turns E_K into a hash function"
+   ],
+   "correct_index": 2,
+   "explanation": "Since CFB, OFB, and CTR generate a keystream using E_K and combine it via symmetric XOR (which is its own inverse), the receiver runs the exact same E_K operation to reproduce the keystream and XOR it back out.",
+   "source": "Lecture 04.pdf, slides 27-34"
+  },
+  {
+   "id": "IS-090",
+   "topic": "Block Cipher Modes and AES Algorithm",
+   "difficulty": 3,
+   "stem": "Why is Electronic Codebook (ECB) mode unsuitable for encrypting an uncompressed bitmap image or multi-block database table even when powered by AES-256?",
+   "options": [
+    "AES-256 in ECB mode uses only a 56-bit effective key",
+    "ECB requires a synchronized random nonce for every byte",
+    "Identical 16-byte plaintext regions encrypt to identical ciphertext blocks, leaving visual silhouettes and repeated records discernible",
+    "ECB propagates a 1-bit transmission error across all remaining blocks of the image"
+   ],
+   "correct_index": 2,
+   "explanation": "ECB lacks randomization or block chaining, so uniform background regions or recurring database entries produce repeated identical ciphertext blocks, leaking structural patterns despite AES-256 strength.",
+   "source": "Lecture 04.pdf, slides 20-23"
+  },
+  {
+   "id": "IS-091",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 1,
+   "stem": "Which landmark 1976 paper introduced the concept of public-key cryptography to solve key distribution without a pre-shared secret?",
+   "options": [
+    "NIST FIPS 46 on DES",
+    "Claude Shannon's Communication Theory of Secrecy Systems",
+    "Rivest, Shamir, and Adleman's RSA paper",
+    "Diffie and Hellman's New Directions in Cryptography"
+   ],
+   "correct_index": 3,
+   "explanation": "Whitfield Diffie and Martin Hellman publicly introduced asymmetric (public-key) cryptography in 1976 to address key distribution and digital signatures.",
+   "source": "Lecture 05.pdf, slide 3"
+  },
+  {
+   "id": "IS-092",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 1,
+   "stem": "What does Euler's totient function phi(n) count for a positive integer n?",
+   "options": [
+    "The number of prime factors dividing n",
+    "The smallest primitive root modulo n",
+    "The count of positive integers less than n (or from 1 to n) that are relatively prime to n",
+    "The remainder when n is divided by 26"
+   ],
+   "correct_index": 2,
+   "explanation": "Euler's totient phi(n) equals the number of positive integers k < n such that gcd(k, n) = 1 (with phi(1) = 1).",
+   "source": "Lecture 05.pdf, slide 11"
+  },
+  {
+   "id": "IS-093",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 1,
+   "stem": "What are the three broad categories of applications served by public-key cryptosystems according to Lecture 05?",
+   "options": [
+    "Compression, error detection, and routing",
+    "Packet sniffing, port scanning, and deauthentication",
+    "Steganography, traffic padding, and password salting",
+    "Encryption/decryption (secrecy), digital signatures (authentication), and key exchange"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 05 classifies public-key uses into three categories: encryption/decryption for secrecy, digital signatures for authentication, and session key exchange.",
+   "source": "Lecture 05.pdf, slide 7"
+  },
+  {
+   "id": "IS-094",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 2,
+   "stem": "What is the value of Euler's totient function phi(35)?",
+   "options": [
+    "12",
+    "34",
+    "24",
+    "30"
+   ],
+   "correct_index": 2,
+   "explanation": "Because 35 = 5 * 7 is the product of two distinct primes, phi(35) = (5 - 1)(7 - 1) = 4 * 6 = 24.",
+   "source": "Lecture 05.pdf, slides 11-12"
+  },
+  {
+   "id": "IS-095",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 2,
+   "stem": "Using Euler's totient multiplicative property, what is the value of phi(36)?",
+   "options": [
+    "35",
+    "18",
+    "24",
+    "12"
+   ],
+   "correct_index": 3,
+   "explanation": "Factoring 36 = 2^2 * 3^2 gives phi(36) = (2^2 - 2^1)(3^2 - 3^1) = 2 * 6 = 12.",
+   "source": "Lecture 05.pdf, slide 12"
+  },
+  {
+   "id": "IS-096",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 2,
+   "stem": "What are the two fundamental limitations of symmetric cryptography highlighted at the beginning of Lecture 05 that public-key cryptography overcomes?",
+   "options": [
+    "Slow hardware speed and inability to pad blocks",
+    "Inability to encrypt images and fixed 8-character passwords",
+    "Secure key distribution without a KDC/courier and lack of sender nonrepudiation since both parties share the same key",
+    "Dependence on prime factorization and certificate revocation"
+   ],
+   "correct_index": 2,
+   "explanation": "Symmetric schemes make sender and receiver cryptographically equal (allowing either to forge messages and failing nonrepudiation) and require secure out-of-band distribution or a KDC for shared keys.",
+   "source": "Lecture 05.pdf, slides 2-4"
+  },
+  {
+   "id": "IS-097",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 2,
+   "stem": "In C/C++ programming, why does calling rand() after srand(20) create a security risk if used to generate cryptographic keys instead of a True Random Number Generator (TRNG)?",
+   "options": [
+    "srand(20) only outputs even numbers",
+    "PRNGs automatically broadcast their seed inside DNS queries",
+    "TRNGs cannot output numbers larger than 20",
+    "A seeded PRNG is deterministic and reproduces the exact same sequence whenever the same seed is used or guessed"
+   ],
+   "correct_index": 3,
+   "explanation": "A Pseudorandom Number Generator with a fixed or predictable seed (such as srand(20)) produces a reproducible number stream, whereas a TRNG harvests nondeterministic physical entropy.",
+   "source": "Lecture 05.pdf, slides 35-37"
+  },
+  {
+   "id": "IS-098",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 2,
+   "stem": "If p is a prime number, which formula always equals phi(p)?",
+   "options": [
+    "p / 2",
+    "p + 1",
+    "p - 1",
+    "2p - 2"
+   ],
+   "correct_index": 2,
+   "explanation": "Every positive integer from 1 through p - 1 shares no factor larger than 1 with prime p, so phi(p) = p - 1.",
+   "source": "Lecture 05.pdf, slide 11"
+  },
+  {
+   "id": "IS-099",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 3,
+   "stem": "Among the six formal requirements for a public-key cryptosystem listed in Lecture 05, why is it essential that recovering the plaintext M from ciphertext C and public key PU be computationally infeasible without the trapdoor private key PR?",
+   "options": [
+    "Because PR and PU must be mathematically identical integers",
+    "Because PU is broadcast openly to everyone; if C and PU sufficed to recover M in polynomial time, any eavesdropper could read encrypted traffic",
+    "Because C must always be shorter than M",
+    "Because public keys are never bound to user identities"
+   ],
+   "correct_index": 1,
+   "explanation": "Because the public key PU is freely distributed, encryption must behave as a trapdoor one-way function: easy to compute given PU, infeasible to invert from C and PU alone without the private trapdoor PR.",
+   "source": "Lecture 05.pdf, slides 8-9"
+  },
+  {
+   "id": "IS-100",
+   "topic": "Number Theory and Public-Key Cryptography",
+   "difficulty": 3,
+   "stem": "A common misconception is that public-key encryption completely eliminates symmetric ciphers from modern protocols. Why is this false according to Lecture 05 and Lab 01?",
+   "options": [
+    "Asymmetric algorithms cannot encrypt binary files under 1 KB",
+    "Public-key algorithms are computationally much slower than symmetric block ciphers, so practical systems use asymmetric crypto to exchange a symmetric session key and AES for bulk data",
+    "Symmetric ciphers provide better nonrepudiation than asymmetric signatures",
+    "Public-key cryptography has smaller key lengths than DES"
+   ],
+   "correct_index": 1,
+   "explanation": "Modular exponentiation on large 2048-bit numbers is orders of magnitude slower than AES/DES, so real deployments use hybrid encryption (or digital envelopes): asymmetric crypto exchanges the session key and symmetric crypto protects bulk traffic.",
+   "source": "Lecture 05.pdf, slides 7, 34; Lab 01 Tasks (Solution).docx, Task 2"
+  },
+  {
+   "id": "IS-101",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 1,
+   "stem": "Which hard mathematical problem underpins the security of the RSA public-key cryptosystem?",
+   "options": [
+    "Discrete logarithms modulo 26",
+    "Finding collisions inside a 5x5 Playfair matrix",
+    "Factoring a large composite modulus n into its two secret prime factors p and q",
+    "Inverting the DES Initial Permutation"
+   ],
+   "correct_index": 2,
+   "explanation": "Multiplying two large primes p and q to form n = pq is trivial, whereas factoring n back into p and q to recover phi(n) and the private exponent d is computationally infeasible for 2048-bit+ moduli.",
+   "source": "Lecture 05.pdf, slides 13, 19; Lab 08 Tasks (Applications...).pdf, page 2"
+  },
+  {
+   "id": "IS-102",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 1,
+   "stem": "In RSA key generation, which condition must the public exponent e satisfy relative to Euler's totient phi(n)?",
+   "options": [
+    "e must equal n / 2",
+    "gcd(e, phi(n)) = 1 with 1 < e < phi(n)",
+    "e must always be an even composite number",
+    "e must divide phi(n) evenly"
+   ],
+   "correct_index": 1,
+   "explanation": "The public exponent e must be coprime to phi(n) (gcd(e, phi(n)) = 1) so that a unique modular multiplicative inverse d exists satisfying ed mod phi(n) = 1.",
+   "source": "Lecture 05.pdf, slide 16"
+  },
+  {
+   "id": "IS-103",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 1,
+   "stem": "According to Lab 08, what minimum RSA modulus size is recommended for real-world security applications such as HTTPS and secure email?",
+   "options": [
+    "56 bits or longer",
+    "256 bits or longer",
+    "2048 bits or longer",
+    "512 bits or longer"
+   ],
+   "correct_index": 2,
+   "explanation": "Lab 08 notes that practical RSA deployments rely on primes totaling 2048+ bits so factoring n remains infeasible against modern computing power.",
+   "source": "Lab 08 Tasks (Applications...).pdf, page 3"
+  },
+  {
+   "id": "IS-104",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "An RSA key pair uses primes p = 5 and q = 11 with public exponent e = 7. What is the private exponent d?",
+   "options": [
+    "13",
+    "47",
+    "31",
+    "23"
+   ],
+   "correct_index": 3,
+   "explanation": "Here phi(55) = (5 - 1)(11 - 1) = 40; testing integers solving 7d mod 40 = 1 gives 7 * 23 = 161 = 4 * 40 + 1, so d = 23.",
+   "source": "Lecture 05.pdf, slides 16-18"
+  },
+  {
+   "id": "IS-105",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "Using the RSA public key (e = 7, n = 55), what ciphertext is produced when encrypting the numeric message M = 9 for confidentiality?",
+   "options": [
+    "36",
+    "14",
+    "29",
+    "4"
+   ],
+   "correct_index": 3,
+   "explanation": "Computing C = 9^7 mod 55: 9^2 = 81 ≡ 26, 9^4 ≡ 26^2 = 676 ≡ 16, and 9^7 = 9^4 * 9^2 * 9 ≡ 16 * 26 * 9 = 3744 = 68 * 55 + 4, yielding C = 4.",
+   "source": "Lecture 05.pdf, slides 16, 20-21"
+  },
+  {
+   "id": "IS-106",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "Using RSA with primes p = 11, q = 13, and public exponent e = 17, what is the corresponding private key exponent d?",
+   "options": [
+    "73",
+    "113",
+    "97",
+    "121"
+   ],
+   "correct_index": 1,
+   "explanation": "Here n = 143 and phi(143) = 10 * 12 = 120; since 17 * 113 = 1921 = 16 * 120 + 1, the modular inverse d is 113.",
+   "source": "Lecture 05.pdf, slides 16-18"
+  },
+  {
+   "id": "IS-107",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "In a Diffie-Hellman key exchange with public parameters p = 23 and generator g = 5, Alice selects private secret a = 6 and Bob selects private secret b = 15. What are their exchanged public values (A, B) and the shared secret K?",
+   "options": [
+    "A = 8, B = 19, K = 2",
+    "A = 19, B = 8, K = 18",
+    "A = 6, B = 15, K = 11",
+    "A = 10, B = 4, K = 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Alice computes A = 5^6 mod 23 = 8 and Bob computes B = 5^15 mod 23 = 19; the shared key is K = 19^6 mod 23 = 8^15 mod 23 = 2.",
+   "source": "Lecture 05.pdf, slides 26-29"
+  },
+  {
+   "id": "IS-108",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "In the digital envelope technique described in Lecture 05, which two cryptographic steps occur when Alice sends a confidential report to Bob?",
+   "options": [
+    "Encrypt the report with Bob's RSA public key, then hash the result with MD5",
+    "Run Diffie-Hellman twice without any symmetric cipher",
+    "Encrypt the report with Alice's RSA private key, then send the symmetric key in plaintext",
+    "Encrypt the report with a random one-time symmetric key, and encrypt that symmetric key with Bob's RSA public key"
+   ],
+   "correct_index": 3,
+   "explanation": "A digital envelope protects bulk data efficiently with a freshly generated symmetric key and seals that symmetric key under the recipient's public key.",
+   "source": "Lecture 05.pdf, slide 34; Lab 01 Tasks (Solution).docx, Task 2"
+  },
+  {
+   "id": "IS-109",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "Which key must Alice apply when using RSA strictly for confidentiality versus strictly for sender authentication to Bob?",
+   "options": [
+    "Alice's private key for both confidentiality and authentication",
+    "Alice's public key for confidentiality; Bob's private key for authentication",
+    "Bob's private key for confidentiality; Alice's public key for authentication",
+    "Bob's public key for confidentiality; Alice's private key for authentication"
+   ],
+   "correct_index": 3,
+   "explanation": "For confidentiality only Bob can decrypt, so Alice encrypts with Bob's public key; for authentication only Alice could produce the message, so Alice signs with Alice's private key.",
+   "source": "Lecture 05.pdf, slides 19-24"
+  },
+  {
+   "id": "IS-110",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 2,
+   "stem": "Which sequence of PEM and binary artifacts did Lab 08 generate when encrypting and recovering a Word document via RSA-2048?",
+   "options": [
+    "salt.json, pepper.txt, encrypted.csv, and rainbow.bin",
+    "public.pem, private.pem, encrypted.bin, and decrypted .docx",
+    "IP.table, PC1.key, ciphertext.b64, and decrypted.pdf",
+    "rootca.csr, p12.bundle, and pcap.cap"
+   ],
+   "correct_index": 1,
+   "explanation": "In Lab 08, Python generated PEM key files (public.pem, private.pem), wrote the RSA ciphertext to encrypted.bin, and saved the decrypted text back to a new .docx file.",
+   "source": "Lab 08 Tasks (Applications...).pdf, pages 2-3; Lab 08 Tasks (Solution).docx"
+  },
+  {
+   "id": "IS-111",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 3,
+   "stem": "In a Diffie-Hellman exchange (p = 23, g = 5), Alice chooses a = 4 (A = 4) and Bob chooses b = 3 (B = 10), while an active attacker Mallory intercepts both public shares and sends g^z mod p with z = 7 (which equals 17) to both Alice and Bob. What two separate session keys does Mallory end up sharing?",
+   "options": [
+    "K = 18 with both Alice and Bob",
+    "K_AM = 8 with Alice and K_BM = 14 with Bob",
+    "K_AM = 14 with Alice and K_BM = 8 with Bob",
+    "K_AM = 4 with Alice and K_BM = 10 with Bob"
+   ],
+   "correct_index": 1,
+   "explanation": "Alice computes 17^4 mod 23 = 8 (matching A^7 = 4^7 mod 23 = 8) and Bob computes 17^3 mod 23 = 14 (matching B^7 = 10^7 mod 23 = 14), letting Mallory decrypt, inspect, and re-encrypt traffic transparently.",
+   "source": "Lecture 05.pdf, slides 29-32"
+  },
+  {
+   "id": "IS-112",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 3,
+   "stem": "Why does sharing a single RSA modulus n = pq across two users with different public exponents e1 and e2 violate security through the Common Modulus Attack?",
+   "options": [
+    "Because knowing n immediately reveals e1 + e2 = phi(n)",
+    "Because any user who holds one valid (e_i, d_i) pair for n can compute multiples of phi(n) and factor n, recovering every other user's private key d_j",
+    "Because common moduli shrink ciphertext blocks from 2048 bits to 64 bits",
+    "Because RSA encryption becomes equivalent to ECB mode when n is shared"
+   ],
+   "correct_index": 1,
+   "explanation": "Any insider possessing a valid key pair (e1, d1) modulo n knows e1 * d1 - 1 is a multiple of phi(n), allowing efficient recovery of p and q and breaking all other keys sharing that same modulus n.",
+   "source": "Lecture 05.pdf, slide 18"
+  },
+  {
+   "id": "IS-113",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 3,
+   "stem": "If Alice signs plaintext M = 4 using her RSA private key (d = 23, n = 55, where e = 7), what integer signature S does she transmit, and how does Bob verify it?",
+   "options": [
+    "Alice transmits S = 4^23 mod 55 = 9, and Bob verifies that 9^7 mod 55 = 4",
+    "Alice transmits S = 4^7 mod 55 = 49, and Bob checks 49^23 mod 55",
+    "Alice transmits S = 4 * 23 mod 55 = 37, and Bob divides by 7",
+    "Alice transmits S = 9, and Bob checks 9^23 mod 55 = 4"
+   ],
+   "correct_index": 0,
+   "explanation": "To authenticate with RSA, Alice raises M to her private exponent d (4^23 mod 55 = 9), and Bob recovers M by raising S to Alice's public exponent e (9^7 mod 55 = 4).",
+   "source": "Lecture 05.pdf, slides 22-24"
+  },
+  {
+   "id": "IS-114",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 3,
+   "stem": "In Lecture 05's combined confidentiality-and-authentication RSA scheme (PU_A = {e_A, n_A}, PR_A = {d_A, n_A}, PU_B = {e_B, n_B}), why does Alice apply PR_A first and PU_B second rather than PU_B first and PR_A second?",
+   "options": [
+    "Signing with PR_A cannot produce integers larger than 26",
+    "If PR_A were applied last on the outer layer, any observer with Alice's public key PU_A could verify the outer signature and strip it or replace the signature, whereas putting PU_B outside binds the signed payload exclusively for Bob",
+    "Applying PU_B inside PR_A doubles the key length of RSA",
+    "Applying PR_A inside PU_B eliminates the requirement that gcd(e, phi(n)) = 1"
+   ],
+   "correct_index": 1,
+   "explanation": "Signing first (S = M^d_A mod n_A) and encrypting second under Bob's public key (C = S^e_B mod n_B) ensures only Bob can read the message while keeping Alice's internal signature authentic and bound to Bob's decryption.",
+   "source": "Lecture 05.pdf, slides 23-24"
+  },
+  {
+   "id": "IS-115",
+   "topic": "RSA Cryptosystem and Key Exchange",
+   "difficulty": 3,
+   "stem": "Why is an unauthenticated Diffie-Hellman key exchange vulnerable to a Man-in-the-Middle attack even when p is a 2048-bit safe prime?",
+   "options": [
+    "Because standard Diffie-Hellman exchanges public exponentials g^a mod p and g^b mod p without authenticating who generated them, allowing an active interceptor to substitute g^z mod p to each side",
+    "Because large primes cannot have primitive roots g",
+    "Because Diffie-Hellman outputs the private key a directly over the wire",
+    "Because a 2048-bit prime makes g^ab mod p solvable by trial multiplication"
+   ],
+   "correct_index": 0,
+   "explanation": "Increasing p protects against passive discrete-log attacks, but without digital signatures or certificates authenticating A and B, an active MITM can intercept and replace both public values with its own.",
+   "source": "Lecture 05.pdf, slides 30-32"
+  },
+  {
+   "id": "IS-116",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 1,
+   "stem": "What is the primary goal of a cryptographic hash function applied to an arbitrary-length file or message?",
+   "options": [
+    "Compressing the file losslessly so it can later be decompressed back into plaintext",
+    "Replacing HTTP special characters with percent signs",
+    "Encrypting a symmetric key using prime modulus multiplication",
+    "Producing a fixed-size deterministic digest that acts as a fingerprint for integrity verification"
+   ],
+   "correct_index": 3,
+   "explanation": "A cryptographic hash function maps arbitrary-length input deterministically to a short fixed-length digest so any tampering drastically alters the output.",
+   "source": "Lecture 06.pdf, slides 3-5; Lab 09 Tasks (Solution).docx, lines 30-31"
+  },
+  {
+   "id": "IS-117",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 1,
+   "stem": "Which hash algorithm tested in Lab 02 and Lab 09 produces a 512-bit message digest (128 hexadecimal characters)?",
+   "options": [
+    "MD5",
+    "SHA-1",
+    "SHA-256",
+    "SHA-512"
+   ],
+   "correct_index": 3,
+   "explanation": "SHA-512 outputs a 512-bit (64-byte, 128-hex-character) digest, compared to 128 bits for MD5, 160 bits for SHA-1, and 256 bits for SHA-256.",
+   "source": "Lab 02 Tasks (Solution).docx, Task 5; Lab 09 Tasks (Solution).docx, Task 1"
+  },
+  {
+   "id": "IS-118",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 1,
+   "stem": "In password storage, what is a salt?",
+   "options": [
+    "Unique random data combined with each user's password prior to hashing so identical passwords yield different stored digests",
+    "A secret server key kept offline inside an HSM",
+    "A public certificate signed by an Intermediate CA",
+    "An iterative left-shift rotation inside DES"
+   ],
+   "correct_index": 0,
+   "explanation": "A per-user random salt is appended or prepended to the password before hashing so two users with identical passwords produce completely distinct hashes, thwarting precomputed rainbow tables.",
+   "source": "Lab 09 Tasks (Solution).docx, lines 40-41, 96-103"
+  },
+  {
+   "id": "IS-119",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 1,
+   "stem": "Which property of a cryptographic hash function states that given only a digest y = H(x), it is computationally infeasible to find any input x' such that H(x') = y?",
+   "options": [
+    "Collision resistance",
+    "Avalanche diffusion",
+    "Preimage resistance (one-wayness)",
+    "Determinism"
+   ],
+   "correct_index": 2,
+   "explanation": "Preimage resistance (one-wayness) ensures an adversary cannot invert a hash digest y to recover a matching input message.",
+   "source": "Lecture 06.pdf, slide 9"
+  },
+  {
+   "id": "IS-120",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 2,
+   "stem": "How do collision resistance and second preimage resistance differ mathematically for a hash function H?",
+   "options": [
+    "Second preimage resistance applies only to MD5, whereas collision resistance applies only to AES",
+    "Collision resistance allows decrypting H(x), whereas second preimage resistance does not",
+    "Second preimage resistance fixes one given input x and asks for any distinct x' with H(x') = H(x), whereas collision resistance allows the attacker to pick any two distinct inputs a and b with H(a) = H(b)",
+    "They are identical problems with different output digest sizes"
+   ],
+   "correct_index": 2,
+   "explanation": "In a second-preimage attack the target x is fixed in advance, whereas in a collision attack the adversary has freedom to search for any pair a != b sharing the same hash.",
+   "source": "Lecture 06.pdf, slides 10-12"
+  },
+  {
+   "id": "IS-121",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 2,
+   "stem": "What are the hexadecimal digest lengths produced by MD5 (128-bit), SHA-1 (160-bit), and SHA-256 (256-bit) respectively?",
+   "options": [
+    "16, 20, and 32 hex characters",
+    "32, 40, and 64 hex characters",
+    "64, 80, and 128 hex characters",
+    "128, 160, and 256 hex characters"
+   ],
+   "correct_index": 1,
+   "explanation": "Because each hexadecimal character represents 4 bits, a 128-bit MD5 hash has 32 hex chars, 160-bit SHA-1 has 40 hex chars, and 256-bit SHA-256 has 64 hex chars.",
+   "source": "Lab 02 Tasks (Solution).docx, lines 29-32"
+  },
+  {
+   "id": "IS-122",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 2,
+   "stem": "Why did Lab 02 explain that SHA-256 is preferred over MD5 for verifying downloaded files and modern integrity checks?",
+   "options": [
+    "MD5 suffers from practical collision vulnerabilities allowing different inputs to share the same hash, whereas SHA-256 resists known collision attacks",
+    "MD5 requires an asymmetric key pair while SHA-256 is keyless",
+    "MD5 is reversible with Base64 decoding",
+    "SHA-256 runs faster because its digest is shorter than MD5's"
+   ],
+   "correct_index": 0,
+   "explanation": "MD5 has practical collision weaknesses where crafted distinct inputs hash to identical digests, undermining its integrity guarantees compared to SHA-256.",
+   "source": "Lab 02 Tasks (Solution).docx, lines 38-39"
+  },
+  {
+   "id": "IS-123",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 2,
+   "stem": "Why does standard Merkle-Damgard hash construction append a message-length field in the final padded block before finishing with the compression function?",
+   "options": [
+    "To increase the output digest size by 64 bits",
+    "To ensure messages of different lengths pad differently and satisfy Merkle-Damgard security reduction against trivial length-ambiguity collisions",
+    "To store the sender's user ID inside the hash",
+    "To make the compression function invertible"
+   ],
+   "correct_index": 1,
+   "explanation": "Merkle-Damgard strengthening pads the message to a multiple of the block size and encodes its exact bit length at the end so collision resistance of the compression function f implies collision resistance of the iterated hash.",
+   "source": "Lecture 06.pdf, slides 6-8"
+  },
+  {
+   "id": "IS-124",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 2,
+   "stem": "In Lab 09 Task 2, how do salt and pepper differ when protecting user credentials stored in a JSON authentication database?",
+   "options": [
+    "Salt is shared identically across all users while pepper is generated uniquely per login",
+    "The pepper is stored in plaintext inside each user's JSON record while the salt is thrown away",
+    "Salt encrypts the username while pepper compresses the password",
+    "The salt is stored per user alongside the hash in the JSON database, whereas the pepper is a secret application value kept separate from the database"
+   ],
+   "correct_index": 3,
+   "explanation": "Lab 09 stores a unique random salt per user in Task2.json alongside the hash so attackers cannot reuse precomputed tables, while keeping the pepper hardcoded/secret outside the leaked user table.",
+   "source": "Lab 09 Tasks (Solution).docx, lines 75-119"
+  },
+  {
+   "id": "IS-125",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 3,
+   "stem": "According to Lecture 06, why does encrypting a file with a symmetric block cipher alone fail to guarantee data integrity?",
+   "options": [
+    "An active attacker without the decryption key can flip, reorder, or truncate ciphertext blocks, producing altered plaintexts without encryption itself detecting the tampering",
+    "Block ciphers do not scramble binary bytes unless hashed first",
+    "Encryption keys automatically leak if an attacker observes two ciphertexts",
+    "Encryption provides only availability and authentication, not confidentiality"
+   ],
+   "correct_index": 0,
+   "explanation": "Standard encryption protects confidentiality, not integrity: an adversary can modify or swap ciphertext bits/blocks in transit so the decryptor outputs corrupted or manipulated plaintext unless an integrity check (MAC or signature) verifies it.",
+   "source": "Lecture 06.pdf, slide 2"
+  },
+  {
+   "id": "IS-126",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 3,
+   "stem": "Why can two genuinely different inputs theoretically produce the exact same SHA-512 hash even if no attacker can practically find such a pair?",
+   "options": [
+    "Because SHA-512 maps an infinite domain of arbitrary-length inputs into a finite set of 2^512 possible fixed-length outputs (pigeonhole principle)",
+    "Because SHA-512 strips the last 8 bytes of every file before hashing",
+    "Because SHA-512 relies on a 56-bit key parity mask",
+    "Because UTF-8 encoding treats uppercase and lowercase letters identically"
+   ],
+   "correct_index": 0,
+   "explanation": "By the pigeonhole principle, compressing an infinite space of possible messages into a fixed 512-bit space guarantees collisions exist mathematically, even though finding one for SHA-512 is computationally infeasible.",
+   "source": "Lecture 06.pdf, slide 4; Lab 02 Tasks (Solution).docx, lines 40-41"
+  },
+  {
+   "id": "IS-127",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 3,
+   "stem": "In Lab 09 Task 1, Alice and Bob happen to pick the exact same weak password 'qwerty', yet the program concatenates each username before hashing with SHA-512. Why is using the username as the sole discriminator weaker against a targeted brute-force attack than a high-entropy random salt stored in Task 2?",
+   "options": [
+    "Concatenating a username turns SHA-512 into MD5",
+    "SHA-512 cannot verify logins if the username is appended",
+    "Usernames are predictable and known to an attacker leaking the database, whereas a random 16-byte salt forces dedicated per-user precomputation even for common usernames",
+    "Usernames exceed the 128-bit AES block limit"
+   ],
+   "correct_index": 2,
+   "explanation": "While appending a username differentiates hashes across accounts with the same password, usernames like 'admin' are predictable across systems, whereas a random 16-byte urandom salt makes global rainbow tables infeasible.",
+   "source": "Lab 09 Tasks (Solution).docx, lines 43-108"
+  },
+  {
+   "id": "IS-128",
+   "topic": "Cryptographic Hash Functions and Integrity",
+   "difficulty": 3,
+   "stem": "How does Target Collision Resistance (TCR / universal one-way hashing with a salt s) relax the requirement of full collision resistance for a hash H(s, M)?",
+   "options": [
+    "It allows H(s, M) to be decrypted using s",
+    "The salt is kept secret forever so even the receiver cannot verify H",
+    "The adversary must commit to message a before seeing the random salt s, and only then tries to find b != a such that H(s, a) = H(s, b)",
+    "It removes the compression function from Merkle-Damgard construction"
+   ],
+   "correct_index": 2,
+   "explanation": "Under TCR (eTCR), an attacker picks message a prior to learning the random salt s and must find b != a colliding under that fresh salt s, preventing offline precomputed collision searches.",
+   "source": "Lecture 06.pdf, slide 11"
+  },
+  {
+   "id": "IS-129",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 1,
+   "stem": "What secret is required by both the sender and the verifier when creating and checking a Message Authentication Code (MAC)?",
+   "options": [
+    "The sender's private RSA key only",
+    "A shared symmetric secret key",
+    "A public X.509 certificate serial number",
+    "An unencrypted random salt"
+   ],
+   "correct_index": 1,
+   "explanation": "A MAC computes tag = MAC(K, M) using a shared secret key K held by both sender and receiver to provide symmetric integrity and source authentication.",
+   "source": "Lecture 06.pdf, slides 16-19"
+  },
+  {
+   "id": "IS-130",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 1,
+   "stem": "When creating a standard RSA digital signature over a large document, what does the sender actually sign with their private key?",
+   "options": [
+    "The compact cryptographic hash digest of the document",
+    "Only the first 16 bytes of the raw document",
+    "The receiver's public key certificate",
+    "The initialization vector from CBC mode"
+   ],
+   "correct_index": 0,
+   "explanation": "Hashing the document first and signing the fixed-size digest with the sender's private key avoids slow public-key operations on large files while still guaranteeing integrity, authentication, and nonrepudiation.",
+   "source": "Lecture 06.pdf, slides 14-15; Lab 01 Tasks (Solution).docx, lines 121-124"
+  },
+  {
+   "id": "IS-131",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 1,
+   "stem": "Which formula reflects the nested HMAC construction taught in Lecture 06 to secure key-based hashing over iterative hash functions?",
+   "options": [
+    "H(Key || Message)",
+    "H(key1 || H(key2 || Message))",
+    "H(Message || Key)",
+    "E_K(Message) XOR H(Message)"
+   ],
+   "correct_index": 1,
+   "explanation": "HMAC wraps an inner keyed hash inside an outer keyed hash, H(key1 || H(key2 || M)), where key1 and key2 are derived from the shared key via ipad and opad.",
+   "source": "Lecture 06.pdf, slides 20-23"
+  },
+  {
+   "id": "IS-132",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 2,
+   "stem": "Suppose Alice emails Bob a plaintext message M together with an unencrypted hash H(M) so Bob can detect corruption. Why does this fail against an active Man-in-the-Middle attacker Eve?",
+   "options": [
+    "Eve can decrypt H(M) to read M",
+    "Hashes exceed 2048 bits and truncate in email attachments",
+    "Bob cannot run the same hash algorithm twice on M",
+    "Eve can intercept M, substitute a fraudulent message M', recompute H(M') herself since H uses no secret key, and forward (M', H(M')) to Bob"
+   ],
+   "correct_index": 3,
+   "explanation": "A plain hash function has no secret key; an active attacker who replaces M with M' simply computes a matching H(M') so Bob's check passes unless the hash is authenticated via a MAC or signature.",
+   "source": "Lecture 06.pdf, slide 13"
+  },
+  {
+   "id": "IS-133",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 2,
+   "stem": "Which property can a digital signature provide to a neutral third-party arbitrator that a symmetric MAC cannot?",
+   "options": [
+    "Detection of accidental bit errors in transit",
+    "Fast symmetric throughput on multi-gigabyte video streams",
+    "Confidentiality against passive eavesdropping",
+    "Third-party verifiable nonrepudiation"
+   ],
+   "correct_index": 3,
+   "explanation": "Because both sender and receiver share the same symmetric key K in a MAC, either party could generate the tag, preventing third-party nonrepudiation; only the signer holds the private key in a digital signature.",
+   "source": "Lecture 06.pdf, slides 15-19; Lecture 05.pdf, slide 2"
+  },
+  {
+   "id": "IS-134",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 2,
+   "stem": "In the SecureTech protocol design from Lab 01, Marketing encrypts a project file with an AES session key and signs the SHA-256 digest of the unencrypted file with Marketing's private key. What happens when R&D verifies Marketing's signature after decrypting the payload?",
+   "options": [
+    "Matching the recomputed SHA-256 hash against the decrypted signature confirms both origin authenticity and payload integrity",
+    "It proves the AES key was derived from DES parity bits",
+    "It discloses Marketing's private RSA key so R&D can verify future transfers faster",
+    "It turns the hybrid cipher into a stream cipher"
+   ],
+   "correct_index": 0,
+   "explanation": "Verifying the signed SHA-256 hash with Marketing's public key guarantees the document originated from Marketing and was not tampered with or forged.",
+   "source": "Lab 01 Tasks (Solution).docx, lines 120-124; Lecture 06.pdf, slide 15"
+  },
+  {
+   "id": "IS-135",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 2,
+   "stem": "What two operational advantages motivate HMAC according to Lecture 06?",
+   "options": [
+    "HMAC eliminates the need for secret keys and signs certificates directly",
+    "Hash computation is faster than block encryption and lets systems reuse existing public hash codebases securely without relying purely on the hash's unkeyed collision resistance",
+    "HMAC converts MD5 into a 2048-bit asymmetric encryption cipher",
+    "HMAC provides traffic padding and physical access control simultaneously"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 06 highlights that cryptographic hashes run fast in software/hardware and HMAC builds a provably strong MAC around existing hash functions, gaining security from the secret key even if unkeyed collisions emerge.",
+   "source": "Lecture 06.pdf, slides 20-24"
+  },
+  {
+   "id": "IS-136",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 3,
+   "stem": "Why is the naive keyed hash construction H(Key || Message) insecure when built on Merkle-Damgard hashes such as MD5 or SHA-1, motivating HMAC's nested structure?",
+   "options": [
+    "H(Key || Message) is completely non-deterministic",
+    "H(Key || Message) leaks Key in the first 32 bits of the digest",
+    "Because Merkle-Damgard processes blocks iteratively, an attacker observing H(Key || Message) can append extra suffix blocks M_extra to forge H(Key || Message || pad || M_extra) without knowing Key (length-extension attack)",
+    "H(Key || Message) always outputs the exact same tag for any Key"
+   ],
+   "correct_index": 2,
+   "explanation": "In iterative Merkle-Damgard hashes, the output digest IS the internal chaining state; given H(Key || M), an attacker can continue running the compression function over extra blocks to forge tags without knowing Key, whereas HMAC's outer hash H(key1 || inner) blocks this.",
+   "source": "Lecture 06.pdf, slides 7, 20-23"
+  },
+  {
+   "id": "IS-137",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 3,
+   "stem": "Suppose Alice signs an unencrypted hash with her private key and sends (M, Sig_A(H(M))) over an untrusted network. An attacker captures the packet and forwards it unchanged. Which security properties hold and which fails?",
+   "options": [
+    "Only availability fails while confidentiality holds",
+    "Confidentiality holds, while integrity and nonrepudiation fail",
+    "All three CIA properties hold automatically",
+    "Integrity and origin authentication hold for the content, while confidentiality fails completely because M was sent unencrypted"
+   ],
+   "correct_index": 3,
+   "explanation": "Signing the hash ensures authenticity, integrity, and nonrepudiation of M, but because M itself is transmitted in clear text, passive eavesdroppers read the payload effortlessly.",
+   "source": "Lecture 06.pdf, slides 14-15"
+  },
+  {
+   "id": "IS-138",
+   "topic": "MACs, HMACs, and Digital Signatures",
+   "difficulty": 3,
+   "stem": "In Assignment 01, why is a simple QR code containing plaintext patient name and negative test date insufficient against fabrication compared to embedding a clinic's digital signature inside that QR payload?",
+   "options": [
+    "Plaintext QR codes cannot encode ASCII letters",
+    "Plaintext QR codes use CBC mode without an IV",
+    "Anyone can generate a synthetic QR code claiming a negative result, whereas a QR code signed with the clinic's private key fails verification against the clinic's public key if fabricated",
+    "Digital signatures automatically encrypt the patient's name so border officers cannot read it"
+   ],
+   "correct_index": 2,
+   "explanation": "Anyone can encode fake text into a plaintext QR code (fabrication), whereas verifying a cryptographic signature against the clinic's trusted public key proves the certificate truly came from the authorized lab.",
+   "source": "Assignment 01 (Problem).jpg; Lecture 06.pdf, slides 14-15"
+  },
+  {
+   "id": "IS-139",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 1,
+   "stem": "What is the fundamental purpose of a Digital Certificate (such as an X.509 certificate) issued by a Certification Authority?",
+   "options": [
+    "To store all users' private decryption keys in one public directory",
+    "To eliminate the need for TLS handshakes",
+    "To replace symmetric session keys with Playfair grids",
+    "To bind an entity's verified identity to its public key via the CA's digital signature"
+   ],
+   "correct_index": 3,
+   "explanation": "A CA verifies a subject's identity and digitally signs a certificate binding that subject's name to its public key so relying parties can trust the public key's ownership.",
+   "source": "Lecture 07.pdf, slides 6-8"
+  },
+  {
+   "id": "IS-140",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 1,
+   "stem": "Why does an X.509 digital certificate include a unique Serial Number assigned by the issuing CA?",
+   "options": [
+    "To uniquely identify the certificate for tracking and Certificate Revocation Lists (CRLs)",
+    "To serve as the user's symmetric AES encryption key",
+    "To encode the subject's private exponent d",
+    "To store the website's DNS IP address"
+   ],
+   "correct_index": 0,
+   "explanation": "The serial number uniquely identifies a specific certificate within a CA's domain so it can be referenced unambiguously if it must be revoked before expiry.",
+   "source": "Lecture 07.pdf, slides 8, 12"
+  },
+  {
+   "id": "IS-141",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 1,
+   "stem": "Under the three validation levels discussed in Lecture 07 (Class 1, Class 2, and Class 3 certificates), which class performs the strictest vetting including checking business registration records and physical premises?",
+   "options": [
+    "Class 1",
+    "Class 2",
+    "Class 0",
+    "Class 3"
+   ],
+   "correct_index": 3,
+   "explanation": "Class 1 performs basic automated email/domain checks, Class 2 verifies identity against online databases, and Class 3 conducts the deepest vetting including organizational documents and physical presence.",
+   "source": "Lecture 07.pdf, slide 9"
+  },
+  {
+   "id": "IS-142",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 1,
+   "stem": "Which standard file container format (.p12 or .pfx) bundles an encrypted private key together with its X.509 public certificate when keys are exported or archived?",
+   "options": [
+    "ASCII Base64 CSR",
+    "FIPS 46",
+    "RFC 1321 (MD5)",
+    "PKCS #12"
+   ],
+   "correct_index": 3,
+   "explanation": "PKCS #12 (.p12 or .pfx) packages a password-protected private key alongside its corresponding X.509 certificate and chain for secure archival or portability.",
+   "source": "Lecture 07.pdf, slide 10"
+  },
+  {
+   "id": "IS-143",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 2,
+   "stem": "Why do Lecture 07's progression from 'public forum' -> 'Trusted Center directory' -> 'Controlled Trusted Center' highlight a security flaw even when Alice queries a Trusted Center over a network without signatures?",
+   "options": [
+    "Alice cannot remember her own public key",
+    "An attacker can intercept and forge responses from the directory, so Alice needs the Trusted Center to sign each (ID, Public Key, Timestamp) response with its private key",
+    "Directories can store at most 100 public keys",
+    "Public keys expire every 5 seconds unless stored in Base64"
+   ],
+   "correct_index": 1,
+   "explanation": "Even an honest central directory can be spoofed in transit unless the center digitally signs its response with its private key and includes a timestamp T to stop replay of stale or compromised keys.",
+   "source": "Lecture 07.pdf, slides 2-5"
+  },
+  {
+   "id": "IS-144",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 2,
+   "stem": "Why does an X.509 certificate commonly specify a 'Not Before' timestamp slightly earlier than the issuance time alongside 'Not After'?",
+   "options": [
+    "To allow clients with minor system clock skew to accept a newly issued certificate immediately",
+    "To grant extra years of validity after private key compromise",
+    "To embed the Diffie-Hellman prime inside the date field",
+    "To force browsers to ignore expired certificates"
+   ],
+   "correct_index": 0,
+   "explanation": "Setting 'Not Before' slightly backdated prevents legitimate clients whose local clocks lag slightly behind the CA's clock from rejecting a freshly minted certificate.",
+   "source": "Lecture 07.pdf, slide 8"
+  },
+  {
+   "id": "IS-145",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 2,
+   "stem": "How does generating a Certificate Signing Request (CSR) protect a subscriber's private key compared to having a CA generate both keys on the subscriber's behalf?",
+   "options": [
+    "A CSR encrypts the subscriber's password using Caesar cipher",
+    "In a CSR workflow, the client generates the key pair locally and sends only the public key and identity info to the CA, so the private key never leaves the subscriber's control",
+    "A CSR lets the CA keep a plain backup of the subscriber's private key for convenience",
+    "A CSR eliminates the need for the CA's signature"
+   ],
+   "correct_index": 1,
+   "explanation": "When a subscriber creates a key pair locally and submits a CSR containing only the public key, the CA never possesses or sees the subscriber's private key.",
+   "source": "Lecture 07.pdf, slide 10"
+  },
+  {
+   "id": "IS-146",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 3,
+   "stem": "In a hierarchical PKI chain consisting of End-Entity Cert -> Intermediate CA Cert -> Root CA Cert, how does a browser ultimately trust the Root CA certificate at the top of the chain?",
+   "options": [
+    "By requesting a fourth Level-4 Super CA signature over DNS",
+    "By brute-forcing the Intermediate CA's public exponent",
+    "By checking the End-Entity certificate's Key Usage field recursively",
+    "The Root CA certificate is self-signed and pre-installed as a trusted anchor inside the operating system or browser trust store"
+   ],
+   "correct_index": 3,
+   "explanation": "A trust chain terminates at a self-signed Root CA certificate whose public key is explicitly pre-trusted in the client's local trust store, allowing signatures down the chain to be verified.",
+   "source": "Lecture 07.pdf, slides 11, 14-16"
+  },
+  {
+   "id": "IS-147",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 3,
+   "stem": "Which combination represents valid reasons why a CA must revoke an active X.509 certificate before its 'Not After' expiration date?",
+   "options": [
+    "The user's private key is compromised, the CA issued the certificate in error to the wrong identity, or the issuing CA's own private key is compromised",
+    "The user forgets their browser bookmark, or the website redesigns its HTML layout",
+    "The certificate uses RSA-2048 instead of DES, or the serial number is odd",
+    "The client's system clock lags by 2 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 07 lists three core revocation triggers: compromise of the subscriber's private key, discovery that a certificate was issued erroneously, or compromise of the CA's signing key.",
+   "source": "Lecture 07.pdf, slide 12"
+  },
+  {
+   "id": "IS-148",
+   "topic": "Digital Certificates and PKI Trust",
+   "difficulty": 3,
+   "stem": "Why does an X.509 certificate separate 'Key Usage' and 'Extended Key Usage' fields from the raw public key bytes?",
+   "options": [
+    "To restrict what cryptographic purposes the certified key is authorized for (such as TLS server authentication, code signing, or email signing), preventing key misuse across unrelated roles",
+    "To increase the bit size of the RSA modulus from 1024 to 2048",
+    "To store the subscriber's symmetric session key encrypted in PKCS #12 format",
+    "To replace the need for a CA signature algorithm"
+   ],
+   "correct_index": 0,
+   "explanation": "Key Usage and Extended Key Usage enforce policy constraints on how a certified public key may be used, stopping an email-signing certificate from being accepted as a TLS web server or sub-CA key.",
+   "source": "Lecture 07.pdf, slide 8"
+  },
+  {
+   "id": "IS-149",
+   "topic": "Risk Management and Identification",
+   "difficulty": 1,
+   "stem": "In the risk management framework taught in Lecture 08, what are the two main phases that make up Risk Management?",
+   "options": [
+    "Risk Identification/Assessment and Risk Control",
+    "Cipher Selection and Key Exchange",
+    "Packet Injection and Handshake Capture",
+    "Penetration Testing and GDPR Reporting"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 08 structures Risk Management into Risk Identification/Assessment (identifying assets, threats, vulnerabilities, and quantifying risk) followed by Risk Control (selecting and implementing mitigation strategies).",
+   "source": "Lecture 08.pdf, slides 2, 10"
+  },
+  {
+   "id": "IS-150",
+   "topic": "Risk Management and Identification",
+   "difficulty": 1,
+   "stem": "During asset inventory in Risk Identification, why should assets be cataloged before assigning monetary or priority ratings to them?",
+   "options": [
+    "Because physical hardware assets always carry a weight of zero",
+    "Because NIST SP 800-30 forbids valuing software assets",
+    "So employees can delete low-value assets using Secure Eraser first",
+    "To make sure valuable assets are not prematurely excluded or overlooked due to assumptions before formal valuation criteria are applied"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 stresses identifying assets (people, procedures, data, software, hardware, networking) without prejudging their value so the complete inventory is evaluated objectively in the valuation step.",
+   "source": "Lecture 08.pdf, slides 11-16"
+  },
+  {
+   "id": "IS-151",
+   "topic": "Risk Management and Identification",
+   "difficulty": 1,
+   "stem": "In Lecture 08's taxonomy of security control categories, which control type aims to limit the extent of damage and restore normal operations immediately after an attack has occurred?",
+   "options": [
+    "Deterrent control",
+    "Preventive control",
+    "Compensating traffic padding",
+    "Corrective or recovery control"
+   ],
+   "correct_index": 3,
+   "explanation": "Corrective and recovery controls repair damage and restore systems to an operational state after an incident, whereas deterrent and preventive controls act before compromise.",
+   "source": "Lecture 08.pdf, slides 7-8"
+  },
+  {
+   "id": "IS-152",
+   "topic": "Risk Management and Identification",
+   "difficulty": 1,
+   "stem": "What does a TVA worksheet cross-reference during Risk Identification in Lecture 08 and Lab 14-I?",
+   "options": [
+    "Timestamps, Values, and Auditors",
+    "Tokens, Vectors, and Algorithms",
+    "Threats, Vulnerabilities, and Assets",
+    "Transport, Validation, and Availability"
+   ],
+   "correct_index": 2,
+   "explanation": "A TVA (Threats-Vulnerabilities-Assets) table maps each organizational asset against the specific threats and exploitable vulnerabilities affecting it.",
+   "source": "Lecture 08.pdf, slides 43-45; Lab 14 Tasks (Risk Management 01).pdf, page 2"
+  },
+  {
+   "id": "IS-153",
+   "topic": "Risk Management and Identification",
+   "difficulty": 2,
+   "stem": "Using the Weighted Factor Analysis Worksheet method from Lecture 08 (where criterion weights sum to 100 and scores range from 0.1 to 1.0 under NIST SP 800-30), what is the weighted asset score if Impact on Revenue (weight 50) = 0.9, Impact on Profitability (weight 30) = 0.8, and Impact on Public Image (weight 20) = 0.6?",
+   "options": [
+    "77",
+    "90",
+    "85",
+    "81"
+   ],
+   "correct_index": 3,
+   "explanation": "Multiplying each weight by its criterion rating and summing gives (50 * 0.9) + (30 * 0.8) + (20 * 0.6) = 45 + 24 + 12 = 81.",
+   "source": "Lecture 08.pdf, slides 24-27"
+  },
+  {
+   "id": "IS-154",
+   "topic": "Risk Management and Identification",
+   "difficulty": 2,
+   "stem": "In the SparTax Collection Agency (SCA) case study from Lab 14-I, qualitative risk is calculated as Risk = A * T * V (Asset Value * Threat Likelihood * Vulnerability Likelihood). If Electronic Data has Asset Value A = 5, Human Error has Threat Likelihood T = 8, and Mental Stress has Vulnerability Likelihood V = 9, what risk score enters the Risk Register?",
+   "options": [
+    "360",
+    "180",
+    "320",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "Evaluating A * T * V yields 5 * 8 * 9 = 360, placing this risk among the highest entries above SCA's risk appetite threshold.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, page 10"
+  },
+  {
+   "id": "IS-155",
+   "topic": "Risk Management and Identification",
+   "difficulty": 2,
+   "stem": "In the SparTax Collection Agency case study, management sets its Risk Appetite line at 150 (midway between Risk(1,10,10) = 100 and Risk(2,10,10) = 200). Which risk entry from the case study MUST be treated rather than simply accepted under this threshold?",
+   "options": [
+    "IT Hardware humidity corrosion with A = 2, T = 4, V = 5",
+    "Electronic Data legal breach with A = 5, T = 6, V = 3",
+    "Staff illness due to weather change with A = 2, T = 7, V = 7",
+    "Revenue Management System XSS vulnerability with A = 3, T = 7, V = 10"
+   ],
+   "correct_index": 3,
+   "explanation": "The RMS XSS entry scores 3 * 7 * 10 = 210, which exceeds the 150 risk appetite threshold, whereas the other three score 40, 98, and 90 respectively.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, pages 10-11"
+  },
+  {
+   "id": "IS-156",
+   "topic": "Risk Management and Identification",
+   "difficulty": 2,
+   "stem": "In the SparTax Collection Agency case study, which category of security control includes mantraps, locks on server rooms, CCTV cameras, biometric badge doors, and backup power generators?",
+   "options": [
+    "Administrative controls",
+    "Technical controls",
+    "Physical controls",
+    "Compensating financial controls"
+   ],
+   "correct_index": 2,
+   "explanation": "The case study classifies facility access barriers, surveillance, locks, and backup generators/UPS hardware as physical controls protecting premises and hardware.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, page 12"
+  },
+  {
+   "id": "IS-157",
+   "topic": "Risk Management and Identification",
+   "difficulty": 2,
+   "stem": "In Lecture 08's discussion of organizational accountability communities (Information Security, Information Technology, General Management, and Users), how is responsibility for managing information security risks assigned?",
+   "options": [
+    "Only external compliance auditors hold accountability",
+    "Each of the four communities carries distinct, shared accountability rather than leaving risk solely to InfoSec",
+    "Only end users carry accountability after signing an AUP",
+    "Only the firewall vendor holds accountability for software bugs"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 08 emphasizes that InfoSec, IT, Management, and Users all form communities of interest sharing responsibility for evaluating and controlling organizational risk.",
+   "source": "Lecture 08.pdf, slide 5"
+  },
+  {
+   "id": "IS-158",
+   "topic": "Risk Management and Identification",
+   "difficulty": 3,
+   "stem": "According to the SparTax Collection Agency case study in Lab 14-I, what is a compensating control and when does management adopt it?",
+   "options": [
+    "A control that deletes high-risk databases rather than securing them",
+    "An insurance policy that guarantees zero technical vulnerabilities",
+    "An alternative administrative, technical, or physical safeguard that satisfies the intent of a security standard when the prescribed control is infeasible or too costly, lowering exposure to an acceptable level",
+    "A backup generator that replaces role-based access control"
+   ],
+   "correct_index": 2,
+   "explanation": "A compensating control reduces risk to meet a policy or standard's intent through alternative safeguards when the exact prescribed control cannot practically be implemented.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, pages 12-13; Lecture 08.pdf, slide 8"
+  },
+  {
+   "id": "IS-159",
+   "topic": "Risk Management and Identification",
+   "difficulty": 3,
+   "stem": "Why does Lecture 08 remind security teams of Sun Tzu's maxim ('know yourself and know your enemy') and warn that security controls are not 'install-and-forget'?",
+   "options": [
+    "Because threat likelihoods must remain constant regardless of patches",
+    "Because NIST SP 800-30 expires every 24 hours",
+    "Because AES keys decay unless re-encrypted daily",
+    "Because new assets, evolving threats, and shifting vulnerabilities continuously alter organizational risk exposure over time"
+   ],
+   "correct_index": 3,
+   "explanation": "Organizations must understand both their own assets/weaknesses and external threats continuously, because system updates, new vulnerabilities, and changing attacker tactics make ongoing monitoring essential.",
+   "source": "Lecture 08.pdf, slides 3-4, 62"
+  },
+  {
+   "id": "IS-160",
+   "topic": "Risk Management and Identification",
+   "difficulty": 3,
+   "stem": "In the SparTax case study's Likelihood x Impact heat map, how are threats categorized into Acute/Major (Red), Significant (Yellow), Minor (Green), and Insignificant zones treated?",
+   "options": [
+    "Critical/Red threats are avoided/eliminated, Significant/Yellow threats are mitigated, Minor/Green threats are transferred via insurance, and Insignificant accepted threats are monitored",
+    "All four zones are transferred to insurers equally",
+    "Only Insignificant threats receive administrative controls",
+    "Green threats are terminated while Red threats are ignored until breach"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 3.5.1 of the case study maps Red (acute/major) threats to Avoidance, Yellow (significant) to Mitigation, Green (minor) to Transference with insurers, and Insignificant accepted risks to ongoing Monitoring.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, page 11"
+  },
+  {
+   "id": "IS-161",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 1,
+   "stem": "Which quantitative metric represents the expected monetary loss from a single occurrence of a threat event on an asset?",
+   "options": [
+    "Annualized Rate of Occurrence (ARO)",
+    "Risk Appetite",
+    "Cost-Benefit Analysis (CBA)",
+    "Single Loss Expectancy (SLE)"
+   ],
+   "correct_index": 3,
+   "explanation": "Single Loss Expectancy (SLE) measures the dollar loss from one realization of a threat, calculated as Asset Value (AV) multiplied by Exposure Factor (EF).",
+   "source": "Lecture 08.pdf, slides 64-65"
+  },
+  {
+   "id": "IS-162",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 1,
+   "stem": "Which risk control strategy involves shifting the financial consequences of a realized risk to another entity such as an insurance provider or outsourcing vendor?",
+   "options": [
+    "Risk avoidance",
+    "Risk transference",
+    "Risk mitigation",
+    "Risk acceptance"
+   ],
+   "correct_index": 1,
+   "explanation": "Transference shifts risk impact onto third parties via insurance policies, service-level contracts, or outsourcing agreements.",
+   "source": "Lecture 08.pdf, slides 54-56"
+  },
+  {
+   "id": "IS-163",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 1,
+   "stem": "What is residual risk after a security control strategy has been applied?",
+   "options": [
+    "The initial unmitigated vulnerability count before Risk Identification",
+    "The total annual purchase price of a firewall license",
+    "The portion of risk that remains after safeguards and countermeasures are implemented",
+    "A vulnerability that has an Exposure Factor of zero"
+   ],
+   "correct_index": 2,
+   "explanation": "Residual risk is the remaining exposure left after controls reduce vulnerabilities or threat likelihoods, and management evaluates whether it falls within risk appetite.",
+   "source": "Lecture 08.pdf, slides 61-62; Lab 14 Tasks (Risk Management 01).pdf, page 12"
+  },
+  {
+   "id": "IS-164",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 2,
+   "stem": "Using the extended Whitman risk formula R = P * V - CC + UK (where CC and UK modify P * V by percentage fractions of P * V), an asset valued at V = 80 faces a vulnerability with likelihood P = 0.75, existing controls mitigating CC = 40%, and uncertainty UK = 15%. What is the resulting risk rating R?",
+   "options": [
+    "36",
+    "60",
+    "54",
+    "45"
+   ],
+   "correct_index": 3,
+   "explanation": "Here P * V = 0.75 * 80 = 60; subtracting 40% of 60 (-24) and adding 15% uncertainty of 60 (+9) produces R = 60 - 24 + 9 = 45.",
+   "source": "Lecture 08.pdf, slides 48-51"
+  },
+  {
+   "id": "IS-165",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 2,
+   "stem": "A database server has Asset Value AV = $200,000. A ransomware event causes an Exposure Factor EF = 35% and is expected to occur once every 5 years (ARO = 0.20). What are the Single Loss Expectancy (SLE) and Annualized Loss Expectancy (ALE)?",
+   "options": [
+    "SLE = $200,000 and ALE = $14,000",
+    "SLE = $40,000 and ALE = $8,000",
+    "SLE = $70,000 and ALE = $350,000",
+    "SLE = $70,000 and ALE = $14,000"
+   ],
+   "correct_index": 3,
+   "explanation": "SLE = AV * EF = $200,000 * 0.35 = $70,000, and ALE = SLE * ARO = $70,000 * 0.20 = $14,000 per year.",
+   "source": "Lecture 08.pdf, slides 64-67"
+  },
+  {
+   "id": "IS-166",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 2,
+   "stem": "Continuing the $200,000 server scenario (prior ALE = $14,000/yr), management evaluates an endpoint defense suite with Annual Cost of Safeguard ACS = $4,500 that lowers EF to 10% and ARO to 0.10 (post-control ALE = $2,000/yr). What is the Cost-Benefit Analysis (CBA) net benefit?",
+   "options": [
+    "+$9,500",
+    "+$7,500",
+    "+$12,000",
+    "-$2,500"
+   ],
+   "correct_index": 1,
+   "explanation": "Using CBA = ALE(prior) - ALE(post) - ACS gives $14,000 - $2,000 - $4,500 = +$7,500 net annual savings, justifying the safeguard financially.",
+   "source": "Lecture 08.pdf, slides 68-69; Lab 14 Tasks (Risk Management 02).pdf, page 2"
+  },
+  {
+   "id": "IS-167",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 2,
+   "stem": "How do Incident Response Plans (IRP), Disaster Recovery Plans (DRP), and Business Continuity Plans (BCP) differ under the Risk Mitigation strategy in Lecture 08?",
+   "options": [
+    "All three are names for the same firewall configuration script",
+    "BCP reacts during an attack in seconds while IRP plans multi-year financial audits",
+    "DRP prevents threats through policy while IRP transfers liability to insurers",
+    "IRP responds to attacks in real time, DRP focuses on short-term system restoration immediately afterward, and BCP sustains long-term critical business operations at primary or alternate sites"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 differentiates mitigation plans by horizon: IRP handles immediate attack containment/response, DRP prepares short-term IT recovery, and BCP maintains critical enterprise functions over extended disruptions.",
+   "source": "Lecture 08.pdf, slides 57-58"
+  },
+  {
+   "id": "IS-168",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 2,
+   "stem": "If a facility risk event occurs statistically once every 25 years on average, what value should be entered for its Annualized Rate of Occurrence (ARO)?",
+   "options": [
+    "25.0",
+    "0.25",
+    "0.04",
+    "0.025"
+   ],
+   "correct_index": 2,
+   "explanation": "ARO expresses expected frequency per year, so once in 25 years equals 1 / 25 = 0.04 events per year.",
+   "source": "Lecture 08.pdf, slide 66"
+  },
+  {
+   "id": "IS-169",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 2,
+   "stem": "Which security principle from the SparTax case study requires dividing critical financial or administrative workflows across multiple individuals so no single insider can commit and conceal fraud alone?",
+   "options": [
+    "Security through obscurity",
+    "Separation of duties",
+    "Risk transference",
+    "Key escrow"
+   ],
+   "correct_index": 1,
+   "explanation": "Separation of duties splits sensitive tasks across multiple roles to minimize errors and block unilateral privilege abuse.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, page 12"
+  },
+  {
+   "id": "IS-170",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 3,
+   "stem": "An asset valued at $80,000 has EF = 25% and occurs once every 25 years (ARO = 0.04). A proposed safeguard costing ACS = $1,500/year cuts ARO to 0.01 (post-control ALE = $200). What does CBA yield, and which control strategy does that support?",
+   "options": [
+    "CBA = +$600, supporting Mitigation",
+    "CBA = -$1,300, supporting Avoidance by shutting down the business",
+    "CBA = -$900, supporting Risk Acceptance because the safeguard costs more annually than the $600 risk reduction it achieves",
+    "CBA = +$1,900, supporting Transference"
+   ],
+   "correct_index": 2,
+   "explanation": "Prior SLE = $20,000 and prior ALE = $20,000 * 0.04 = $800; CBA = $800 - $200 - $1,500 = -$900, indicating the control is uneconomical so Risk Acceptance is warranted if within tolerance.",
+   "source": "Lecture 08.pdf, slides 59, 64-69"
+  },
+  {
+   "id": "IS-171",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 3,
+   "stem": "Why does Lecture 08 emphasize that the goal of risk control is NOT to bring residual risk down to zero?",
+   "options": [
+    "NIST standards prohibit organizations from fixing more than half of their CVEs",
+    "Zero risk is mathematically impossible without terminating business operations or spending prohibitive sums; controls should balance cost against value to fit risk within organizational appetite",
+    "Leaving residual risk high improves system throughput",
+    "Insurance companies invalidate policies if residual risk falls below 10%"
+   ],
+   "correct_index": 1,
+   "explanation": "Eliminating every vulnerability completely is impractical and cost-prohibitive; effective risk management reduces exposure until residual risk aligns with management's defined risk appetite.",
+   "source": "Lecture 08.pdf, slides 60-61; Lab 14 Tasks (Risk Management 01).pdf, pages 11-13"
+  },
+  {
+   "id": "IS-172",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 3,
+   "stem": "In the SparTax case study Section 4, why does the author warn that implementing overly restrictive or prohibitively expensive security controls can ironically become an existential threat itself?",
+   "options": [
+    "Controls always increase malware infection rates",
+    "Firewalls disable AES encryption across WAN links",
+    "Technical controls void GDPR compliance automatically",
+    "Excessive control costs or operational friction can cripple business feasibility and mission delivery, so CBA and practicability must ensure the end justifies the means"
+   ],
+   "correct_index": 3,
+   "explanation": "Section 4 notes that infeasible or unaffordable controls can threaten organizational viability, which is why practitioners weigh cost-effectiveness (CBA/TCO/ROI) and substitute practical compensating controls when necessary.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, page 13"
+  },
+  {
+   "id": "IS-173",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 3,
+   "stem": "Under which conditions is Risk Acceptance the ONLY appropriate strategic decision among the four control strategies in Lecture 08?",
+   "options": [
+    "Whenever a manager prefers avoiding paperwork even for catastrophic breaches",
+    "Whenever an asset has zero backup copies and high probability of theft",
+    "Only after performing a documented assessment (such as CBA) showing that the cost of protection exceeds the potential loss and that the resulting residual risk fits within management's risk appetite",
+    "Whenever a vendor provides an undocumented beta patch"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 08 stresses that genuine Risk Acceptance is a conscious, documented management decision backed by evaluation showing that the risk falls within tolerance or that controls cost more than the asset loss.",
+   "source": "Lecture 08.pdf, slide 59"
+  },
+  {
+   "id": "IS-174",
+   "topic": "Quantitative Risk Analysis and Control",
+   "difficulty": 3,
+   "stem": "Why does Defense in Depth pair Administrative, Technical, and Physical controls rather than relying exclusively on updated firewalls and antivirus scanners?",
+   "options": [
+    "Because ISO/IEC 27001 forbids combining two technical controls",
+    "Because administrative policies run faster than packet filters",
+    "Because single-layer technical controls fail against insider mistakes, social engineering, or physical tampering, whereas layered controls ensure another defense still bounds exposure if one layer is bypassed",
+    "Because physical locks eliminate the need for password hashing"
+   ],
+   "correct_index": 2,
+   "explanation": "Defense in Depth layers diverse technical, administrative (training/policies/background checks), and physical controls so compromise of any single layer does not expose critical assets completely.",
+   "source": "Lab 14 Tasks (Risk Management 01).pdf, pages 11-12"
+  },
+  {
+   "id": "IS-175",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 1,
+   "stem": "On what date did the General Data Protection Regulation (GDPR) take direct legal effect across the European Union, replacing the UK Data Protection Act 1998?",
+   "options": [
+    "1 January 2016",
+    "25 May 2018",
+    "15 July 1977",
+    "31 December 2020"
+   ],
+   "correct_index": 1,
+   "explanation": "GDPR entered into force on 25 May 2018 (comprising 99 Articles and 173 Recitals), replacing the UK's Data Protection Act 1998.",
+   "source": "Lecture 09.pdf, slides 2-4"
+  },
+  {
+   "id": "IS-176",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 1,
+   "stem": "In the UK data protection regime covered in Lecture 09, which supervisory authority enforces GDPR compliance and receives breach notifications?",
+   "options": [
+    "National Bureau of Standards (NBS)",
+    "Electronic Frontier Foundation (EFF)",
+    "Information Commissioner's Office (ICO)",
+    "Article 29 Financial Board"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 09 identifies the Information Commissioner's Office (ICO) as the UK Supervisory Authority responsible for overseeing GDPR and handling reportable data breaches.",
+   "source": "Lecture 09.pdf, slides 3, 21"
+  },
+  {
+   "id": "IS-177",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 1,
+   "stem": "Under GDPR roles, how is a Data Controller distinguished from a Data Processor?",
+   "options": [
+    "A Controller hosts cloud backups while a Processor dictates marketing policy",
+    "A Controller determines the purposes and means of processing personal data, whereas a Processor processes data strictly on behalf of the Controller",
+    "A Controller works only on paper records while a Processor handles automated servers",
+    "Only Processors are subject to GDPR territorial scope"
+   ],
+   "correct_index": 1,
+   "explanation": "The Data Controller decides why and how personal data is processed, while a Data Processor acts under the Controller's instructions (for example, an outsourced payroll or cloud vendor).",
+   "source": "Lecture 09.pdf, slides 8-9"
+  },
+  {
+   "id": "IS-178",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 1,
+   "stem": "Under GDPR Article 33, within how many hours must an organization notify the relevant Supervisory Authority (such as the ICO) after becoming aware of a personal data breach that poses a risk to individuals?",
+   "options": [
+    "72 hours",
+    "24 hours",
+    "12 hours",
+    "30 days"
+   ],
+   "correct_index": 0,
+   "explanation": "Organizations must report notifiable personal data breaches to the ICO within 72 hours of discovery, and must also inform affected individuals without undue delay when high risk exists.",
+   "source": "Lecture 09.pdf, slide 21"
+  },
+  {
+   "id": "IS-179",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 1,
+   "stem": "Which category of intellectual property protects confidential business formulas, processes, or customer strategies indefinitely with NO public registration, while permitting competitors to learn them legally via independent reverse engineering?",
+   "options": [
+    "Patent",
+    "Trade secret",
+    "Copyright",
+    "Trademark"
+   ],
+   "correct_index": 1,
+   "explanation": "Trade secrets require no patent-office filing and last indefinitely as long as kept secret, though lawful reverse engineering by competitors is permitted.",
+   "source": "Lecture 11.pdf, slides 20-26"
+  },
+  {
+   "id": "IS-180",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 2,
+   "stem": "A US-based e-commerce firm with no physical offices inside the European Union monitors EU shoppers' browsing behavior via cookies and ships goods to Berlin and Paris. Is this company subject to GDPR?",
+   "options": [
+    "Yes, because GDPR's territorial scope covers non-EU organizations offering goods/services to or monitoring the behavior of EU data subjects regardless of company size",
+    "No, unless the company employs over 250 staff inside Europe",
+    "No, because GDPR applies only to companies headquartered within EU member states",
+    "Yes, only for criminal offense data and not ordinary e-commerce orders"
+   ],
+   "correct_index": 0,
+   "explanation": "GDPR extends extraterritorially to any organization outside the EU that targets goods or services toward EU residents or monitors their behavior within the Union, regardless of organizational size.",
+   "source": "Lecture 09.pdf, slide 5"
+  },
+  {
+   "id": "IS-181",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 2,
+   "stem": "Which GDPR Article 6 lawful basis for processing personal data CANNOT be relied upon by public authorities while carrying out their official public tasks?",
+   "options": [
+    "Compliance with a legal obligation",
+    "Legitimate interests",
+    "Protection of vital interests",
+    "Performance of a contract"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 09 notes that public authorities are barred from using 'legitimate interests' when performing official duties and must instead rely on public task or legal obligation bases.",
+   "source": "Lecture 09.pdf, slide 11"
+  },
+  {
+   "id": "IS-182",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 2,
+   "stem": "How does a Subject Access Request (SAR) under GDPR differ from a Freedom of Information Act (FOIA) request?",
+   "options": [
+    "SAR entitles an individual to obtain their own personal data from any covered controller, whereas FOIA covers public-authority non-personal institutional records",
+    "FOIA discloses other citizens' encrypted medical records while SAR applies only to patents",
+    "SAR applies only to EU startups while FOIA applies to private banks",
+    "They are identical legal mechanisms with zero distinction"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 09 emphasizes that a SAR exercises a data subject's right to access their own personal data held by an organization, distinct from FOIA public transparency requests.",
+   "source": "Lecture 09.pdf, slides 19-20"
+  },
+  {
+   "id": "IS-183",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 2,
+   "stem": "Under Lecture 11's comparison between Law and Organizational Policy, when can ignorance actually serve as an acceptable defense against an employee violating a workplace Acceptable Use Policy (AUP)?",
+   "options": [
+    "Ignorance of statutory criminal law is routinely accepted in court",
+    "Ignorance of an internal company policy can excuse an employee if the policy was never properly distributed, made accessible, acknowledged, and uniformly enforced",
+    "Ignorance applies only if the employee uses a VPN",
+    "Ignorance excuses malware deployment under the Morris Worm precedent"
+   ],
+   "correct_index": 1,
+   "explanation": "Unlike public law where ignorance is no excuse, an organization cannot fairly sanction staff under an internal policy unless management distributed it, made it accessible/understood, obtained consent acknowledgment, and enforced it consistently.",
+   "source": "Lecture 11.pdf, slides 4-7"
+  },
+  {
+   "id": "IS-184",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 2,
+   "stem": "How does typosquatting differ from general cybersquatting according to Lecture 11?",
+   "options": [
+    "Cybersquatting floods DNS root servers while typosquatting cracks WPA2 handshakes",
+    "Cybersquatting registers trademarked names in bad faith to sell or profit from brand value, whereas typosquatting specifically registers common misspellings or visual keyboard typos of legitimate popular domains",
+    "Typosquatting is always legal patent registration while cybersquatting is a GDPR principle",
+    "Cybersquatting applies only to academic emails while typosquatting targets paper forms"
+   ],
+   "correct_index": 1,
+   "explanation": "Typosquatting is a targeted form of domain abuse registering likely typing mistakes of popular URLs (for ad traffic or phishing), while cybersquatting broadly holds trademarked domain names in bad faith.",
+   "source": "Lecture 11.pdf, slides 28-30"
+  },
+  {
+   "id": "IS-185",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 3,
+   "stem": "An organization collects only employee biometric fingerprints for building turnstiles rather than storing full payroll records alongside the turnstile logs, and encrypts the biometric templates before storage. Which combination of GDPR concepts does this design demonstrate?",
+   "options": [
+    "Right to be forgotten and Privacy Shield invalidation",
+    "Public authority legitimate interest exemption",
+    "Special Category Personal Data protection coupled with Data Minimization and Data Protection by Design",
+    "Cybersquatting prevention via FOIA transparency"
+   ],
+   "correct_index": 2,
+   "explanation": "Biometric data for unique identification falls under GDPR Special Category data; collecting only what is needed for turnstile access and securing it in architecture exemplifies Data Minimization and Data Protection by Design.",
+   "source": "Lecture 09.pdf, slides 7, 10, 12, 16"
+  },
+  {
+   "id": "IS-186",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 3,
+   "stem": "How do consequence-based ethics (egoism and utilitarianism) differ from rule-based ethical decision making taught in Lecture 11?",
+   "options": [
+    "Egoism maximizes net benefit for everyone while utilitarianism protects only the individual decision maker",
+    "Rule-based ethics permits breaking laws whenever profit rises",
+    "Consequence-based frameworks evaluate actions by outcomes (personal self-interest for egoism, greatest good for others/society for utilitarianism), whereas rule-based ethics requires upholding moral duties like honesty regardless of outcome",
+    "All three frameworks make law and ethics legally identical"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 11 contrasts teleological/consequence-based reasoning (egoism vs. utilitarianism) against deontological/rule-based ethics where adherence to duties and principles outweighs situational payoff.",
+   "source": "Lecture 11.pdf, slides 15-17"
+  },
+  {
+   "id": "IS-187",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 3,
+   "stem": "Under GDPR Article 44+, when an EU firm transfers customer personal data outside the European Economic Area (EEA) to a country lacking an EU adequacy decision, which mechanism provides lawful safeguards?",
+   "options": [
+    "Standard Contractual Clauses (SCCs) or binding corporate rules providing enforceable data-subject protections",
+    "Simply encrypting the database with Base64 before FTP upload",
+    "Asking local police to waive Article 6 completely",
+    "Publishing the personal data anonymously on a public Git repository"
+   ],
+   "correct_index": 0,
+   "explanation": "Absent an adequacy finding by the European Commission, international transfers outside the EEA require appropriate legal safeguards such as approved Standard Contractual Clauses.",
+   "source": "Lecture 09.pdf, slide 22"
+  },
+  {
+   "id": "IS-188",
+   "topic": "GDPR, Privacy, Ethics, and Cyber Law",
+   "difficulty": 3,
+   "stem": "Which historical precedent discussed in Lecture 11 highlighted the lack of early computer crime deterrence when a graduate student unleashed self-replicating code in 1988 that crashed roughly 6,000 computers, yet received probation, community service, and a $10,500 fine?",
+   "options": [
+    "The EFF DES Deep Crack challenge",
+    "The Robert Morris Internet Worm case",
+    "The Comodo Class 1 CA revocation",
+    "The SparTax RMS data breach"
+   ],
+   "correct_index": 1,
+   "explanation": "Robert Tappan Morris released the 1988 Morris Worm disrupting about 6,000 systems and became an early test case under US computer fraud law, receiving 3 years probation, 400 hours of community service, and a $10,500 fine.",
+   "source": "Lecture 11.pdf, slides 8-9"
+  },
+  {
+   "id": "IS-189",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 1,
+   "stem": "In Lecture 10's discussion of application security, how does an attack surface differ from an attack vector?",
+   "options": [
+    "An attack surface is a Wi-Fi password dictionary, while an attack vector is an X.509 serial number",
+    "An attack vector is always a physical cable, while an attack surface is only source code comments",
+    "An attack surface comprises all exposed entry points, interfaces, and software components through which an attacker could attempt entry, whereas an attack vector is the specific path or technique used to exploit an opening",
+    "They are interchangeable terms for brute-force password guessing"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 10 uses a sports analogy: the attack surface is the exposed goal area an attacker can shoot at, while an attack vector is the specific path or exploit mechanism targeting one weakness.",
+   "source": "Lecture 10.pdf, slides 10-12"
+  },
+  {
+   "id": "IS-190",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 1,
+   "stem": "Which encryption mechanism replaced RC4/TKIP in WPA2 to protect wireless data frames and enforce packet integrity?",
+   "options": [
+    "AES-CCMP",
+    "DES-ECB",
+    "WEP static 40-bit RC4",
+    "Caesar shift over hex"
+   ],
+   "correct_index": 0,
+   "explanation": "WPA2 replaced legacy RC4-based WEP and WPA-TKIP with AES-CCMP (Counter Mode with CBC-MAC Protocol) for confidentiality and frame integrity.",
+   "source": "Lab 10 Tasks (Solution).docx, lines 40-41, 66-69, 82-83"
+  },
+  {
+   "id": "IS-191",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 1,
+   "stem": "Before running active scanning or exploitation tools during a penetration test (such as the Hack The Box scenarios in Lab 11), what strict prerequisite separates legal pen-testing from unauthorized computer intrusion?",
+   "options": [
+    "Running Kali Linux inside a dual-boot setup",
+    "Closing Wireshark before starting reconnaissance",
+    "Using a 128-bit AES password instead of 256-bit",
+    "Obtaining explicit written authorization defining scope and boundaries from the system owner (or using controlled lab targets)"
+   ],
+   "correct_index": 3,
+   "explanation": "Lab 11 emphasizes that penetration testing must only target intentionally vulnerable lab environments or production infrastructure covered by prior written permission.",
+   "source": "Lab 11 Tasks (Penetrating Testing (HTB)).pdf, page 2"
+  },
+  {
+   "id": "IS-192",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 2,
+   "stem": "Why does Lecture 10 label the claim 'our network firewall and IDS/IPS already protect our web applications' as Application Security Myth #1?",
+   "options": [
+    "Perimeter network devices inspect traffic patterns/ports but generally allow HTTP/HTTPS through to port 80/443, missing application-layer exploits like SQL injection, XSS, and logic flaws inside allowed web requests",
+    "Firewalls cannot filter TCP port numbers",
+    "IDS appliances automatically disable AES on HTTPS connections",
+    "Network firewalls only operate on wireless Zigbee channels"
+   ],
+   "correct_index": 0,
+   "explanation": "Firewalls must pass web traffic to public application ports and lack deep understanding of application logic, leaving SQL injection, cross-site scripting, and forged URLs unblocked unless the app itself is secured.",
+   "source": "Lecture 10.pdf, slides 2, 5-6"
+  },
+  {
+   "id": "IS-193",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 2,
+   "stem": "Why must a security tester switch a wireless network adapter from standard Managed mode into Monitor mode (e.g., via airmon-ng) before capturing a WPA2 four-way handshake?",
+   "options": [
+    "Monitor mode downgrades WPA3 networks into WEP automatically",
+    "Monitor mode automatically cracks the PSK without a dictionary",
+    "Managed mode cannot transmit TCP packets",
+    "Managed mode restricts traffic strictly to packets for the connected network/adapter, whereas Monitor mode captures raw 802.11 frames from all nearby APs and clients passively over the air"
+   ],
+   "correct_index": 3,
+   "explanation": "In normal managed mode the NIC drops frames not destined for its association; monitor mode listens passively to all raw IEEE 802.11 management, control, and EAPOL handshake frames on the channel.",
+   "source": "Lab 10 Tasks (Solution).docx, lines 95-104"
+  },
+  {
+   "id": "IS-194",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 2,
+   "stem": "In Lab 12 Task 2, a Python brute-force script tests every password consisting of 1 to 4 lowercase English letters (a..z, aa..zz, aaa..zzz, aaaa..zzzz) sequentially. What is the maximum total number of candidate strings the script checks in the worst case?",
+   "options": [
+    "104",
+    "475,254",
+    "456,976",
+    "18,278"
+   ],
+   "correct_index": 1,
+   "explanation": "Summing 26^1 + 26^2 + 26^3 + 26^4 gives 26 + 676 + 17,576 + 456,976 = 475,254 total combinations across lengths 1 through 4.",
+   "source": "Lab 12 Tasks (Password Cracking & Data Protection).pdf, page 3; Lab 12 Tasks (Solution).docx, lines 50-118"
+  },
+  {
+   "id": "IS-195",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 2,
+   "stem": "In Lab 12, how does a Hybrid password attack accelerate cracking compared to pure brute-force while catching passwords missed by a simple dictionary lookup?",
+   "options": [
+    "It takes known dictionary words and applies common user mutation rules (such as appending digits, capitalizing initials, or mirroring letters) rather than searching the entire random character space",
+    "It sends deauthentication frames to the router",
+    "It builds full rainbow tables across salted SHA-512 digests",
+    "It decrypts VeraCrypt partitions by reading Secure Eraser logs"
+   ],
+   "correct_index": 0,
+   "explanation": "A hybrid attack mutates wordlist entries with predictable human patterns (like adding trailing numbers or symbols), making it faster than exhaustive brute force and broader than an unmutated dictionary.",
+   "source": "Lab 12 Tasks (Password Cracking & Data Protection).pdf, pages 2-3"
+  },
+  {
+   "id": "IS-196",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 3,
+   "stem": "Why do wireless pentesters inject spoofed deauthentication frames (for example with aireplay-ng) while capturing traffic in airodump-ng during a WPA2-PSK audit?",
+   "options": [
+    "To force the router to broadcast its PSK in plaintext",
+    "To corrupt AES-CCMP nonces into zero",
+    "To knock an already connected client briefly offline so it automatically reconnects and triggers a fresh captureable four-way EAPOL handshake",
+    "To permanently delete the client's stored Wi-Fi profile"
+   ],
+   "correct_index": 2,
+   "explanation": "Because the WPA2 four-way handshake only occurs when a station associates/authenticates, injecting spoofed deauthentication packets compels an active client to reconnect immediately so the handshake can be recorded for offline auditing.",
+   "source": "Lab 10 Tasks (Solution).docx, lines 98-108"
+  },
+  {
+   "id": "IS-197",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 3,
+   "stem": "How does WPA3's Simultaneous Authentication of Equals (SAE) defend against the main offline dictionary attack weakness present in WPA2-PSK?",
+   "options": [
+    "WPA3 encrypts frames with 40-bit RC4 instead of AES",
+    "WPA3 broadcasts the network password inside beacon frames",
+    "SAE replaces the static PSK handshake with an interactive key exchange resistant to offline guessing, preventing an attacker who records a handshake from testing millions of rockyou.txt passwords offline",
+    "WPA3 disables monitor mode on all wireless chipsets globally"
+   ],
+   "correct_index": 2,
+   "explanation": "In WPA2-PSK, capturing one 4-way handshake lets an attacker run GPU-accelerated Hashcat wordlists offline; WPA3-SAE forces interactive key-exchange proof with forward secrecy, blocking passive offline dictionary cracking.",
+   "source": "Lab 10 Tasks (Solution).docx, lines 42-49, 70-73, 122-129"
+  },
+  {
+   "id": "IS-198",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 3,
+   "stem": "In Lecture 10, why is relying solely on automated dynamic web vulnerability scanners considered Myth #2, and what percentage of vulnerabilities do automated scanners typically miss?",
+   "options": [
+    "Automated scanners detect 99% of flaws but crash production databases",
+    "Automated scanners only scan Zigbee smart home bulbs",
+    "Automated scanners typically catch only about 30 to 40 percent of vulnerabilities because they miss business-logic flaws, chained multi-step issues, and contextual controls, leaving 60 to 70 percent requiring manual security testing",
+    "Manual code review detects zero injection bugs compared to scanners"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 10 reports that automated tools uncover roughly 30-40 percent of application flaws; manual expert penetration testing and code review are essential to find complex logic, authorization, and subtle injection defects.",
+   "source": "Lecture 10.pdf, slides 7-8"
+  },
+  {
+   "id": "IS-199",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 3,
+   "stem": "In Lab 12 Task 1, why does an organization pair VeraCrypt encrypted partitions with a tool like Secure Eraser rather than simply pressing Shift+Delete in Windows Explorer when removing confidential source files?",
+   "options": [
+    "Secure Eraser speeds up GPU dictionary cracking in Hashcat",
+    "Shift+Delete encrypts files with Base64 before deleting them",
+    "Standard OS deletion only removes filesystem pointers while leaving file bytes intact on disk for forensic recovery, whereas Secure Eraser overwrites sectors permanently and VeraCrypt protects active stored data via disk encryption",
+    "VeraCrypt automatically uploads decrypted backups to public cloud servers"
+   ],
+   "correct_index": 2,
+   "explanation": "Normal OS deletion leaves data clusters recoverable until overwritten; Secure Eraser shreds deleted file blocks to defeat forensic recovery while VeraCrypt secures active confidential containers at rest.",
+   "source": "Lab 12 Tasks (Password Cracking & Data Protection).pdf, pages 2-3; Lab 12 Tasks (Solution).docx, lines 44-47"
+  },
+  {
+   "id": "IS-200",
+   "topic": "Application Attack Surfaces, Wi-Fi, and Pen-Testing",
+   "difficulty": 3,
+   "stem": "Looking at Lecture 10's four expanding circles of an organization's Software Attack Surface, why do Circle 3 (commercial third-party apps) and Circle 4 (mobile, cloud, SaaS, and user-procured apps) often pose higher unexpected exposure than Circle 1 critical web portals?",
+   "options": [
+    "Security teams rigorously inventory and patch Circle 1 flagship apps, whereas vendor-supplied, shadow-IT, SaaS, and mobile endpoints expand faster outside centralized oversight and formal SDLC testing",
+    "Circle 1 portals never connect to the internet",
+    "Circle 3 and Circle 4 software uses 256-bit AES exclusively without user passwords",
+    "Circle 4 mobile apps cannot be targeted over public Wi-Fi"
+   ],
+   "correct_index": 0,
+   "explanation": "While organizations concentrate defenses on known flagship systems (Circle 1), purchased vendor apps, cloud integrations, mobile clients, and user-adopted tools (Circles 3-4) frequently sit outside security visibility and patching cadence.",
+   "source": "Lecture 10.pdf, slides 3-4, 13-16"
+  }
+ ]
+}

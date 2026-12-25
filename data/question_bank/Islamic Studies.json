@@ -1,0 +1,3127 @@
+{
+ "course": {
+  "name": "Islamic Studies",
+  "code": "HU-101"
+ },
+ "topics": [
+  {
+   "name": "Sources of Knowledge and Need for Revelation",
+   "weight": 6,
+   "prerequisites": []
+  },
+  {
+   "name": "Revelation and Descent of the Quran",
+   "weight": 8,
+   "prerequisites": [
+    "Sources of Knowledge and Need for Revelation"
+   ]
+  },
+  {
+   "name": "Makkan and Madinan Surahs and Gradual Revelation",
+   "weight": 8,
+   "prerequisites": [
+    "Revelation and Descent of the Quran"
+   ]
+  },
+  {
+   "name": "Asbab al-Nuzul (Causes of Revelation)",
+   "weight": 7,
+   "prerequisites": [
+    "Makkan and Madinan Surahs and Gradual Revelation"
+   ]
+  },
+  {
+   "name": "Naskh (Abrogation) and Quranic Preservation",
+   "weight": 9,
+   "prerequisites": [
+    "Revelation and Descent of the Quran",
+    "Makkan and Madinan Surahs and Gradual Revelation"
+   ]
+  },
+  {
+   "name": "Hadith Authority, Types, and Early Codification",
+   "weight": 9,
+   "prerequisites": [
+    "Sources of Knowledge and Need for Revelation"
+   ]
+  },
+  {
+   "name": "Existence of God: Contingency and Kalam Arguments",
+   "weight": 8,
+   "prerequisites": [
+    "Sources of Knowledge and Need for Revelation"
+   ]
+  },
+  {
+   "name": "Tawheed and Core Theological Principles",
+   "weight": 9,
+   "prerequisites": [
+    "Existence of God: Contingency and Kalam Arguments"
+   ]
+  },
+  {
+   "name": "The Five Pillars of Islam and Moral Conduct",
+   "weight": 9,
+   "prerequisites": [
+    "Tawheed and Core Theological Principles"
+   ]
+  },
+  {
+   "name": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "weight": 6,
+   "prerequisites": [
+    "The Five Pillars of Islam and Moral Conduct"
+   ]
+  },
+  {
+   "name": "World Civilizations and Arabia Before Islam",
+   "weight": 7,
+   "prerequisites": []
+  },
+  {
+   "name": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "weight": 9,
+   "prerequisites": [
+    "World Civilizations and Arabia Before Islam"
+   ]
+  },
+  {
+   "name": "Madinan State, Battles, and Diplomacy",
+   "weight": 9,
+   "prerequisites": [
+    "Makkan Seerah: Birth, Prophethood, and Persecution"
+   ]
+  },
+  {
+   "name": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "weight": 8,
+   "prerequisites": [
+    "Madinan State, Battles, and Diplomacy"
+   ]
+  },
+  {
+   "name": "Shura (Consultation) and Islamic Decision Making",
+   "weight": 8,
+   "prerequisites": [
+    "Tawheed and Core Theological Principles",
+    "Hadith Authority, Types, and Early Codification"
+   ]
+  },
+  {
+   "name": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "weight": 8,
+   "prerequisites": [
+    "The Five Pillars of Islam and Moral Conduct"
+   ]
+  },
+  {
+   "name": "Islamic Civilization and Contributions to Science",
+   "weight": 7,
+   "prerequisites": [
+    "World Civilizations and Arabia Before Islam"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ISL-001",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 1,
+   "stem": "According to the introductory lecture on sources of knowledge, what are the three primary channels through which human beings acquire knowledge?",
+   "options": [
+    "Intuition, custom, and historical consensus",
+    "Observation, mathematical proof, and meditation",
+    "The five senses, reason, and divine revelation",
+    "Sensory perception, tradition, and judicial analogy"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 01 identifies the five senses, human reason, and revelation (Wahy) as the three basic sources of human knowledge. Each source operates within its own proper scope.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 4-5"
+  },
+  {
+   "id": "ISL-002",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 1,
+   "stem": "In the Arabic lexicon discussed in the helping material on Quranic sciences, what is the literal meaning of the word Wahy?",
+   "options": [
+    "To preserve written records across generations",
+    "To signify or communicate something quickly",
+    "To command obedience through public consensus",
+    "To organize poetry into rhythmic verses"
+   ],
+   "correct_index": 1,
+   "explanation": "Taqi Usmani explains in the helping material that Wahy literally means to signify or convey something quickly. In Islamic terminology it refers to divine revelation to the prophets.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 1-2"
+  },
+  {
+   "id": "ISL-003",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 1,
+   "stem": "What is the exact course code and credit-hour structure listed for Islamic Studies in the HU-101 course outline?",
+   "options": [
+    "HU-102 with 3-0 credit hours",
+    "IS-101 with 2-1 credit hours",
+    "HU-101 with 3-0 credit hours",
+    "HU-101 with 2-0 credit hours"
+   ],
+   "correct_index": 3,
+   "explanation": "The course outline lists Islamic Studies under course code HU-101 with 2-0 credit hours and no prerequisite. Its assessments include quizzes, assignments, participation, a mid-term, and an end-semester exam.",
+   "source": "Course Outline.pdf, pp. 1-5"
+  },
+  {
+   "id": "ISL-004",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 2,
+   "stem": "In the helping material analogy comparing how a human observer understands an object, what distinct role do the senses, reason, and revelation play?",
+   "options": [
+    "Revelation replaces sensory perception completely once rational maturity is reached",
+    "The senses grasp color and shape, reason infers a maker, and revelation explains the purpose of creation",
+    "Reason perceives physical shape alone, senses reveal moral purpose, and revelation measures geometry",
+    "The senses determine moral duty, reason perceives color, and revelation confirms physical weight"
+   ],
+   "correct_index": 1,
+   "explanation": "The helping material illustrates that the senses detect physical qualities like color and shape, reason deduces that a thing or child has a creator, and Wahy reveals why humans were created and their duties.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 2-4"
+  },
+  {
+   "id": "ISL-005",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 2,
+   "stem": "Why does Lecture 01 cite Ernst Haeckel's work The Riddle of the Universe in discussing knowledge?",
+   "options": [
+    "To show that evolutionary biology proves moral values without scripture",
+    "To demonstrate that sensory observation is the sole reliable metaphysical proof",
+    "To claim that mathematical logic can uncover the absolute origin of creation",
+    "To argue that natural science alone cannot know the essence of substance"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 01 quotes Haeckel admitting that the innermost character of nature and the essence of substance remain unknown to scientific inquiry. This highlights the natural limits of empirical observation and reason.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 7"
+  },
+  {
+   "id": "ISL-006",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 2,
+   "stem": "In Thomas Henry Huxley's essay quoted in Lecture 01, what limitation does he acknowledge for the scientific investigator?",
+   "options": [
+    "Empirical testing cannot classify biological species accurately",
+    "Science cannot explain the first origin of the universe beyond natural causes",
+    "Scientists cannot verify mathematical ratios beyond earthly planets",
+    "History cannot record events prior to written philosophical treatises"
+   ],
+   "correct_index": 1,
+   "explanation": "Huxley states that science traces the chain of natural causes, yet the investigator has no competence regarding the ultimate beginning of the universe before that chain. This supports the distinct need for divine revelation.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 8"
+  },
+  {
+   "id": "ISL-007",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 2,
+   "stem": "Which classroom guideline in Lecture 01 encourages students to move away from studying solely for grades toward deeper spiritual growth?",
+   "options": [
+    "Changing one's intention from studying solely for grades to seeking truth sincerely",
+    "Memorizing classical Arabic grammar before philosophical discussion",
+    "Postponing civic engagement until completing all university coursework",
+    "Rejecting empirical textbooks in favor of exclusive oral narration"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 01 opens with practical guidelines emphasizing sincere intention rather than studying only for marks, alongside respect, time management, and righteousness.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 9"
+  },
+  {
+   "id": "ISL-008",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 3,
+   "stem": "Suppose a thinker claims that human intellect by itself can determine every religious obligation and ultimate existential purpose. How do Lecture 01 and its helping material refute this claim?",
+   "options": [
+    "They assert that revelation routinely contradicts deductive logic on everyday physical facts",
+    "They teach that each source has its own scope, leaving unseen realities and duties to Wahy",
+    "They argue that human reason is illusory and cannot establish even physical cause and effect",
+    "They maintain that only laboratory instruments can establish the purpose of human creation"
+   ],
+   "correct_index": 1,
+   "explanation": "Both Lecture 01 and Taqi Usmani stress that senses and reason are valid within their own boundaries, not worthless. However, questions of unseen reality, ultimate purpose, and acts of worship lie beyond reason alone and require Wahy.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 4-8; Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 2-4"
+  },
+  {
+   "id": "ISL-009",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 3,
+   "stem": "In the HU-101 Course Outline, how do the Course Learning Outcomes link Islamic foundational knowledge to contemporary student competencies?",
+   "options": [
+    "By separating civic responsibility completely from empathy, integrity, and community inclusiveness",
+    "By restricting coursework exclusively to memorizing Arabic legal maxims without modern analysis",
+    "By focusing solely on pre-Islamic imperial history across every single teaching week",
+    "By progressing from basic beliefs to daily ethical values and critical analysis of modern challenges"
+   ],
+   "correct_index": 3,
+   "explanation": "The three CLOs move from understanding foundational beliefs and life's purpose, to applying ethical and social values in daily life, to critically analyzing modern challenges such as Islamophobia and multiculturalism through Islamic solutions.",
+   "source": "Course Outline.pdf, pp. 1-4"
+  },
+  {
+   "id": "ISL-010",
+   "topic": "Sources of Knowledge and Need for Revelation",
+   "difficulty": 3,
+   "stem": "Why would relying exclusively on the five senses fail even in resolving a fundamental question about why physical laws exist, according to Week 01 and Week 02?",
+   "options": [
+    "Because human reason ceases functioning whenever divine revelation is studied",
+    "Because senses detect external qualities rather than causal necessity or ultimate purpose",
+    "Because the five senses cannot register repeated patterns in physical experiments",
+    "Because sensory reports are declared inadmissible in Islamic jurisprudence"
+   ],
+   "correct_index": 1,
+   "explanation": "Senses detect external physical data like color, shape, or motion, whereas reason infers causes and relationships and Wahy supplies ultimate meaning and obligation. Neither senses nor reason can substitute for revelation on ultimate purpose.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 4-8; Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 2-4"
+  },
+  {
+   "id": "ISL-011",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 1,
+   "stem": "In the two-stage descent of the Quran, where was the entire text kept before being sent down to the lowest heaven on Laylat al-Qadr?",
+   "options": [
+    "Mount Uhud near Madinah",
+    "Masjid Quba in Madinah",
+    "Al-Lawh al-Mahfuz (Preserved Tablet)",
+    "Dar al-Arqam in Makkah"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 02 explains that in the first stage (Inzaal), the Quran was sent down as a whole from Al-Lawh al-Mahfuz to Bayt al-Izzah in the lowest heaven during Laylat al-Qadr.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 4-5"
+  },
+  {
+   "id": "ISL-012",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 1,
+   "stem": "During which blessed night did the first descent of the Quran as a whole to Bayt al-Izzah take place, as referenced by Surah Al-Qadr (97:1)?",
+   "options": [
+    "Laylat al-Qadr (Night of Power)",
+    "The night before the Battle of Uhud",
+    "The Night of Hijrah to Madinah",
+    "The Day of Arafah at Hajj"
+   ],
+   "correct_index": 0,
+   "explanation": "Surah Al-Qadr (97:1) states that the Quran was sent down on the Night of Power (Laylat al-Qadr). Scholars explain this refers to its complete descent to Bayt al-Izzah as well as the start of piecemeal revelation.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 4-5"
+  },
+  {
+   "id": "ISL-013",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 1,
+   "stem": "Which Surah's opening five verses constituted the first revelation delivered to the Prophet Muhammad (SAW) in the Cave of Hira?",
+   "options": [
+    "Surah Al-Alaq (96:1-5)",
+    "Surah Al-Qadr (97:1-5)",
+    "Surah Al-Fatihah (1:1-5)",
+    "Surah Al-Muddathir (74:1-5)"
+   ],
+   "correct_index": 0,
+   "explanation": "Angel Jibril came to the Prophet (SAW) in the Cave of Hira with the first five verses of Surah Al-Alaq (96:1-5), beginning with the command Iqra (Read).",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 7-8"
+  },
+  {
+   "id": "ISL-014",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 1,
+   "stem": "What Arabic term refers to the temporary pause in revelation that followed the first verses revealed in the Cave of Hira?",
+   "options": [
+    "Asbab al-Nuzul",
+    "Fatrat al-Wahy",
+    "Naskh al-Hukm",
+    "Tanzeel al-Kitab"
+   ],
+   "correct_index": 1,
+   "explanation": "After the initial revelation of Surah Al-Alaq, revelation paused temporarily in a period known as Fatrat al-Wahy before the opening verses of Surah Al-Muddathir were revealed.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 10"
+  },
+  {
+   "id": "ISL-015",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 2,
+   "stem": "How do the Arabic terms Inzaal and Tanzeel differ in describing the revelation of the Quran according to Lecture 02?",
+   "options": [
+    "Inzaal refers to Arabic verses, whereas Tanzeel refers to earlier scriptures",
+    "Inzaal means silent inspiration, whereas Tanzeel means written copying under Uthman",
+    "Inzaal applies only to Madinan surahs, whereas Tanzeel applies only to Makkan surahs",
+    "Inzaal denotes whole descent at once, whereas Tanzeel denotes gradual revelation over 23 years"
+   ],
+   "correct_index": 3,
+   "explanation": "Inzaal describes sending the Quran down altogether from the Preserved Tablet to Bayt al-Izzah, while Tanzeel signifies revealing it gradually to the Prophet (SAW) over 23 years (Al-Isra 17:106).",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 4-6"
+  },
+  {
+   "id": "ISL-016",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 2,
+   "stem": "Which core mission duties appear in the opening verses of Surah Al-Muddathir (74:1-7), the second revelation after the pause?",
+   "options": [
+    "Arise and warn, magnify Allah, purify garments, shun impurity, serve sincerely, and endure patiently",
+    "Regulations for collecting annual Zakat on silver coins and trade inventory",
+    "Rules for dividing inheritance shares and registering marriage contracts",
+    "Procedures for standardizing regional mushaf scripts across provincial capitals"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 02 outlines the duties in Surah Al-Muddathir (74:1-7): warning people, proclaiming Allah's greatness, maintaining purity, abandoning evil, giving sincerely without expecting gain, and persevering for Allah.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 11-12"
+  },
+  {
+   "id": "ISL-017",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 2,
+   "stem": "What lesson does Lecture 02 draw from the command Iqra and the mention of the pen in Surah Al-Alaq (96:1-5)?",
+   "options": [
+    "Only trained professional scribes in Madinah were permitted to practice reading",
+    "Scientific inquiry should remain completely separate from the name of the Creator",
+    "Learning applies to everyone regardless of gender or status, anchored in Allah's name",
+    "Written records are inferior to oral poetry when preserving historical events"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 02 highlights that Surah Al-Alaq honors the pen and mandates reading and learning for all people without restriction by gender or class, starting every endeavor in Allah's name.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 9"
+  },
+  {
+   "id": "ISL-018",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 2,
+   "stem": "According to Taqi Usmani in Lecture 02 helping material, what spatial relationship exists between Bayt al-Izzah (Bayt al-Ma'moor) and Makkah?",
+   "options": [
+    "It lies beneath Mount Safa in Makkah",
+    "It refers to the ancient library in Jerusalem",
+    "It is in the heaven directly above the Ka'bah",
+    "It was built inside the mosque of Madinah after Hijrah"
+   ],
+   "correct_index": 2,
+   "explanation": "Taqi Usmani notes that Baytul Izzah (also referred to as Baytul Ma'moor in the context of the lowest heaven) is positioned directly over the Ka'bah.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 4-5"
+  },
+  {
+   "id": "ISL-019",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 3,
+   "stem": "How does Ibn Hajar reconcile the view held by some reports that Surah Al-Muddathir was the first revelation with the majority view favoring Surah Al-Alaq?",
+   "options": [
+    "By arguing that Surah Al-Alaq was actually revealed in Madinah after the Battle of Badr",
+    "By claiming that Surah Al-Fatihah preceded both revelations during the Prophet's youth",
+    "By asserting that Surah Al-Muddathir was excluded until the caliphate of Abu Bakr",
+    "By explaining that Al-Alaq came first overall, while Al-Muddathir came first after the pause"
+   ],
+   "correct_index": 3,
+   "explanation": "Taqi Usmani records Ibn Hajar's reconciliation: Surah Al-Alaq (96:1-5) was the very first revelation overall, while Surah Al-Muddathir (74:1-7) was the first revealed after the pause in revelation.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 6-7"
+  },
+  {
+   "id": "ISL-020",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 3,
+   "stem": "How did Anwar Shah Kashmiri explain the opinion attributed to Zamakshari that Surah Al-Fatihah was the first complete Surah revealed?",
+   "options": [
+    "He maintained that every Makkan surah was revealed simultaneously on a single night",
+    "He argued that Surah Al-Fatihah was compiled by the Companions after the Farewell Pilgrimage",
+    "He proposed that Al-Alaq's five verses came first, followed by Al-Fatihah as the first whole surah",
+    "He rejected Surah Al-Alaq completely in favor of placing Surah Al-Baqarah at the beginning"
+   ],
+   "correct_index": 2,
+   "explanation": "Ibn Hajar noted Surah Al-Fatihah was the first complete surah revealed as a unit (unlike partial verses of Al-Alaq), and Anwar Shah Kashmiri harmonized reports by noting both were linked in early revelation sequence.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 6-8"
+  },
+  {
+   "id": "ISL-021",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 3,
+   "stem": "On what chronological coincidence in Islamic history does the helping material comment when citing Al-Anfal (8:41) alongside the Ramadan timing of Laylat al-Qadr?",
+   "options": [
+    "The Uthmani standardization occurred precisely on the anniversary of Fatrat al-Wahy",
+    "The Treaty of Hudaybiyyah occurred on the exact same night as the Conquest of Khaybar",
+    "The second descent concluded exactly five lunar years prior to the Hijrah",
+    "Revelation began in Ramadan at age 40, matching Badr's Ramadan date eleven years later"
+   ],
+   "correct_index": 3,
+   "explanation": "The helping material observes that the second descent began in Ramadan when the Prophet (SAW) was forty, and eleven years later the Battle of Badr (called the Day of Criterion in 8:41) also occurred in Ramadan.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 5"
+  },
+  {
+   "id": "ISL-022",
+   "topic": "Revelation and Descent of the Quran",
+   "difficulty": 3,
+   "stem": "Why does Taqi Usmani reject Orientalist claims (such as those by Noldeke, Muir, and Bell) that the Prophet or later Muslims arbitrarily rearranged Quranic verses?",
+   "options": [
+    "Because Uthman confirmed the Prophet dictated every verse's exact surah placement via Wahy",
+    "Because all Quranic verses were alphabetized from Alif to Ya before the Hijrah",
+    "Because Zayd bin Thabit testified verse order was chosen by majority vote in Madinah",
+    "Because the Companions never recited full surahs aloud during the Prophet's lifetime"
+   ],
+   "correct_index": 0,
+   "explanation": "Taqi Usmani cites Uthman's narration that the Prophet (SAW) directed scribes exactly where to insert every newly revealed verse, proving the internal order of verses is Tawqifi (determined by revelation), not human guesswork.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 14-18"
+  },
+  {
+   "id": "ISL-023",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 1,
+   "stem": "According to Lecture 02, how long did the Makkan and Madinan phases of Quranic revelation last respectively?",
+   "options": [
+    "13 years in Makkah and 10 years in Madinah",
+    "15 years in Makkah and 8 years in Madinah",
+    "12 years in Makkah and 11 years in Madinah",
+    "10 years in Makkah and 13 years in Madinah"
+   ],
+   "correct_index": 0,
+   "explanation": "The gradual revelation of the Quran spanned 23 years in total: 13 years during the Makkan period before the Hijrah and 10 years during the Madinan period after the Hijrah.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 13-14"
+  },
+  {
+   "id": "ISL-024",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 1,
+   "stem": "In classical Quranic sciences, what is the defining criterion that classifies a verse or Surah as Makkan or Madinan?",
+   "options": [
+    "Whether it was revealed before or after Hijrah",
+    "Its total word count and end-rhyme pattern",
+    "Whether earlier prophets are named in the text",
+    "The specific mountain or valley where it was written"
+   ],
+   "correct_index": 0,
+   "explanation": "Taqi Usmani emphasizes that Makkan versus Madinan is determined by time, not geographical place: anything revealed before the Hijrah is Makkan, and anything revealed after the Hijrah is Madinan.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 8-9"
+  },
+  {
+   "id": "ISL-025",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 1,
+   "stem": "Which distinctive vocative address is especially characteristic of Makkan Surahs according to Lecture 02?",
+   "options": [
+    "O People of the Book (Ya ahlal-kitab)",
+    "O judges and rulers of Madinah",
+    "O you who have believed (Ya ayyuhal-ladhina amanu)",
+    "O mankind (Ya ayyuhan-nas)"
+   ],
+   "correct_index": 3,
+   "explanation": "Makkan Surahs frequently address humanity broadly with Ya ayyuhan-nas (O mankind) while establishing core beliefs, whereas Madinan Surahs typically address believers with Ya ayyuhal-ladhina amanu regarding legal and communal duties.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 15; Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 11-12"
+  },
+  {
+   "id": "ISL-026",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 1,
+   "stem": "According to the Surah-classification comparison taught in the course, how many Makkan and Madinan Surahs exist in the Quran?",
+   "options": [
+    "74 Makkan and 40 Madinan",
+    "90 Makkan and 24 Madinan",
+    "80 Makkan and 34 Madinan",
+    "86 Makkan and 28 Madinan"
+   ],
+   "correct_index": 3,
+   "explanation": "The course material states that the Quran contains 114 surahs divided into 86 Makkan surahs (mostly shorter and more numerous) and 28 Madinan surahs (generally longer).",
+   "source": "Mid Semester Exams/Mid Semester Exams (Problem & Solution) (06).jpg, Q2(1)"
+  },
+  {
+   "id": "ISL-027",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 2,
+   "stem": "A verse such as Surah An-Nisa (4:58) was revealed inside Makkah during the year of its Conquest (8 AH). Why do Quranic scholars classify it as Madinan rather than Makkan?",
+   "options": [
+    "Because it was memorized initially only by residents of Madinah",
+    "Because it uses longer prose sentences than Makkan verses",
+    "Because verses mentioning trusts always belong to the tenth Hijri year",
+    "Because classification follows timing after Hijrah rather than place"
+   ],
+   "correct_index": 3,
+   "explanation": "Because the chronological boundary is the Hijrah, verses revealed after migration—even if revealed while the Prophet (SAW) was in Makkah or Arafat post-Hijrah—are classified as Madinan.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 8-9"
+  },
+  {
+   "id": "ISL-028",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 2,
+   "stem": "How do the primary themes of Makkan Surahs contrast with those of Madinan Surahs in Lecture 02?",
+   "options": [
+    "Makkan surahs regulate state taxation, while Madinan surahs refute idolatry exclusively",
+    "Makkan surahs prescribe state penalties, while Madinan surahs introduce creation narratives",
+    "Makkan surahs address People of the Book legally, while Madinan surahs use short oaths",
+    "Makkan surahs teach creed and Hereafter; Madinan surahs legislate law, family, and society"
+   ],
+   "correct_index": 3,
+   "explanation": "Makkan surahs built foundational faith—Oneness of Allah, Prophethood, Resurrection, and moral character—while Madinan surahs legislated detailed social, legal, economic, and political obligations for the organized community.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 13-16"
+  },
+  {
+   "id": "ISL-029",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 2,
+   "stem": "In Surah Al-Furqan (25:32-33), how does Allah respond to the disbelievers' objection asking why the Quran was not revealed all at once?",
+   "options": [
+    "That classical Arabic script required twenty-three years to stabilize",
+    "That staged revelation fortifies the Prophet's heart and clarifies truth clearly",
+    "That angels were only permitted to deliver five verses per month",
+    "That writing materials were unavailable in Makkah for a single bound book"
+   ],
+   "correct_index": 1,
+   "explanation": "Surah Al-Furqan (25:32-33) states that gradual revelation was ordained to fortify the Prophet's heart and to clarify truth step by step as questions and events arose.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 18-19"
+  },
+  {
+   "id": "ISL-030",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 2,
+   "stem": "Which linguistic and stylistic marker identifies a Surah as Makkan under the rigid rules listed in the helping material?",
+   "options": [
+    "Occurrence of the emphatic particle Kalla",
+    "Detailed rules of diplomatic treaties",
+    "Legislation permitting defensive armed struggle",
+    "Condemnation of hypocrites inside Madinah"
+   ],
+   "correct_index": 0,
+   "explanation": "Taqi Usmani notes that the word Kalla appears 33 times across 15 surahs—mostly in the second half of the Quran—and every surah containing it is Makkan.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 10"
+  },
+  {
+   "id": "ISL-031",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 2,
+   "stem": "Apart from strengthening the Prophet's heart, what practical pedagogical benefit of gradual revelation is highlighted in Lecture 02?",
+   "options": [
+    "It supported gradual command adoption, understanding, and memorization",
+    "It allowed tribes to postpone any laws they found inconvenient",
+    "It removed the need for the Prophet to explain legal verses",
+    "It restricted the Quran's message strictly to Quraishi scholars"
+   ],
+   "correct_index": 0,
+   "explanation": "Gradual revelation allowed believers to absorb commands progressively—such as moral and legal reforms—while making memorization and understanding accessible across the community.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 19-20"
+  },
+  {
+   "id": "ISL-032",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 3,
+   "stem": "Why do scholars say a Surah overall classified as Makkan, such as Surah Al-Ankabut, can still contain verses addressing hypocrisy even though hypocrisy is a rigid Madinan marker?",
+   "options": [
+    "Because Surah Al-Ankabut was revealed entirely after the Treaty of Hudaybiyyah",
+    "Because organized hypocrites openly led an army inside Makkah before Hijrah",
+    "Because a Makkan surah can hold specific Madinan verses placed inside it by Wahy",
+    "Because the hypocrisy criterion applies solely to the opening seven surahs"
+   ],
+   "correct_index": 2,
+   "explanation": "Taqi Usmani explains that Surah Al-Ankabut is Makkan overall, yet its opening verses mentioning hypocrites are recognized as Madinan verses placed within that surah.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 10-11"
+  },
+  {
+   "id": "ISL-033",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 3,
+   "stem": "Consider the rule that any Surah narrating the story of Adam and Iblis is Makkan except one. Which Surah is the sole exception?",
+   "options": [
+    "Surah Al-Kahf, due to its parabolic structure",
+    "Surah Al-Baqarah, a Madinan surah covering creed and law",
+    "Surah Al-Qasas, narrating the early life of Musa",
+    "Surah Al-Isra, focused on the Night Journey"
+   ],
+   "correct_index": 1,
+   "explanation": "Taqi Usmani lists the Adam and Iblis account as a Makkan hallmark with the single exception of Surah Al-Baqarah, a long Madinan surah covering creed, history, and community law.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 10"
+  },
+  {
+   "id": "ISL-034",
+   "topic": "Makkan and Madinan Surahs and Gradual Revelation",
+   "difficulty": 3,
+   "stem": "Among the rigid rules differentiating Makkan and Madinan Surahs, what juristic nuance does the helping material note regarding prostration verses (Sajdah) in Surah Al-Hajj?",
+   "options": [
+    "Sajdah rules mark Makkan surahs, yet Hanafi and Shafi'i jurists differ on Surah Al-Hajj's second Sajdah",
+    "Only Madinan surahs ever contain verses requiring recitation prostration (Sajdah Tilawah)",
+    "All classical schools treat both prostrations in Surah Al-Hajj as purely optional",
+    "Shafi'i jurists classify Surah Al-Hajj as exclusively Makkan without any Madinan verses"
+   ],
+   "correct_index": 0,
+   "explanation": "Taqi Usmani notes the Makkan rule for Sajdah verses while explaining the difference between Hanafi and Shafi'i jurists on whether Surah Al-Hajj contains one or two verses of prostration and its mixed Makkan-Madinan character.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 10"
+  },
+  {
+   "id": "ISL-035",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 1,
+   "stem": "In Quranic studies, what does the discipline of Asbab al-Nuzul investigate?",
+   "options": [
+    "Methods for determining the chronological length of surahs",
+    "Techniques for grading Hadith chains as weak or sound",
+    "Historical events or questions that prompted specific verses",
+    "Rules for translating Arabic metaphors into Persian prose"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 02 distinguishes general verses from those revealed in response to specific events or questions; those occasions of revelation are called Asbab al-Nuzul.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 21-22"
+  },
+  {
+   "id": "ISL-036",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 1,
+   "stem": "Which occasion is cited in Lecture 02 for the revelation of Surah Al-Baqarah (2:115) declaring that whichever way you turn, there is the Face of Allah?",
+   "options": [
+    "Questions around the Qiblah change from Bayt al-Maqdis to the Ka'bah",
+    "Disputes over inheritance shares after the Battle of Uhud",
+    "The demolition of Masjid al-Dirar after the Tabuk expedition",
+    "The prohibition of marriage between Muslim men and idolaters"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 02 cites Surah Al-Baqarah (2:115) in connection with the change of Qiblah from Jerusalem toward Makkah (and Usmani also notes travelers praying in the dark before sunrise), clarifying Allah's ubiquity.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 23; Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 22"
+  },
+  {
+   "id": "ISL-037",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 1,
+   "stem": "What concern among the Companions led to the revelation of Surah Al-Ma'idah (5:93), affirming there is no blame for what righteous believers consumed before a prohibition?",
+   "options": [
+    "Whether Safa and Marwah belonged to pre-Islamic rituals",
+    "Whether fasting was obligatory for travelers at Badr",
+    "The status of Companions who died before wine (Khamr) was banned",
+    "Whether camels sacrificed at Hudaybiyyah were valid"
+   ],
+   "correct_index": 2,
+   "explanation": "After alcohol was prohibited, believers worried about Companions who died earlier having consumed it; Surah Al-Ma'idah (5:93) reassured them that earlier righteous believers were not held culpable before the ban.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 25; Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 23"
+  },
+  {
+   "id": "ISL-038",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 2,
+   "stem": "Why were some Companions hesitant to perform Sa'y between Safa and Marwah until Surah Al-Baqarah (2:158) was revealed?",
+   "options": [
+    "Because Safa and Marwah were reserved solely for residents of Taif",
+    "Because Jahiliyyah idols Asaf and Na'ilah had stood upon those two hills",
+    "Because the distance between the two hills exceeded travel limits",
+    "Because the Prophet had abolished every pilgrimage rite before Hijrah"
+   ],
+   "correct_index": 1,
+   "explanation": "In Jahiliyyah, polytheists placed the idols Asaf and Na'ilah on Safa and Marwah; Surah Al-Baqarah (2:158) clarified that walking between them is among the symbols of Allah and carries no sin.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 27; Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 24"
+  },
+  {
+   "id": "ISL-039",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 2,
+   "stem": "To which battlefield action of the Prophet (SAW) does Surah Al-Anfal (8:17), stating 'it was not you who threw when you threw, but it was Allah who threw,' refer?",
+   "options": [
+    "Clearing idols inside the Ka'bah at Makkah's Conquest",
+    "Firing arrows from Mount Rumat during Uhud",
+    "Digging the defensive ditch around Madinah at the Trench",
+    "Throwing a handful of dust toward Quraysh ranks at Badr"
+   ],
+   "correct_index": 3,
+   "explanation": "At Badr, the Prophet (SAW) threw a handful of dust toward the enemy forces, which miraculously reached their eyes and disoriented them; 8:17 attributes the decisive effect to Allah.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slide 29; Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 26"
+  },
+  {
+   "id": "ISL-040",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 2,
+   "stem": "In Assignment 01's coverage of Surah Al-Baqarah (2:219) on intoxicants and gambling, what immediate question from Companions like Umar and Mu'adh prompted its revelation?",
+   "options": [
+    "Asking for a divine ruling on wine and gambling",
+    "Asking whether forced conversion of captives was allowed",
+    "Whether trade profits from Syria were subject to Zakat",
+    "Whether women during menstruation could recite poetry"
+   ],
+   "correct_index": 0,
+   "explanation": "Assignment 01 notes that Companions inquired about Khamr and Maysir because of their destructive effects, leading to 2:219 acknowledging great sin alongside minor benefit before the eventual total prohibition.",
+   "source": "Assignments/Assignment 01 (Solution) (01).jpg; Assignments/Assignment 01 (Problem).pdf"
+  },
+  {
+   "id": "ISL-041",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 2,
+   "stem": "How did knowledge of Asbab al-Nuzul prevent a serious legal error when some companions under Umar RA misread Surah Al-Ma'idah (5:93) in the case of Qudamah ibn Maz'un?",
+   "options": [
+    "It showed that the verse referred exclusively to sacrificial camel meat",
+    "It demonstrated that Surah Al-Ma'idah was abrogated by Al-Baqarah",
+    "It proved that Qudamah ibn Maz'un had never attended Badr",
+    "Ibn Abbas showed 5:93 concerned deaths prior to prohibition, not Hadd exemption"
+   ],
+   "correct_index": 3,
+   "explanation": "Taqi Usmani recounts how Ibn Abbas corrected the misinterpretation of 5:93 by citing its occasion of revelation, showing that pious believers remain bound by Shariah prohibitions once revealed.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, p. 23"
+  },
+  {
+   "id": "ISL-042",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 3,
+   "stem": "According to the helping material, which marriage request involving Marthid ibn Abi Marthid prompted the revelation of Surah Al-Baqarah (2:221)?",
+   "options": [
+    "Inquiring whether Muslim men could marry two biological sisters simultaneously",
+    "Asking to marry 'Anaq, an idolatrous woman, leading to banning marriage with mushrik partners",
+    "Seeking permission to marry a Byzantine governor's daughter in Syria",
+    "Requesting to shorten the waiting period prescribed for widows in Madinah"
+   ],
+   "correct_index": 1,
+   "explanation": "Taqi Usmani cites Marthid's request concerning 'Anaq as the occasion of revelation for 2:221, forbidding marriage with polytheists and preferring believing spouses.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 21-22"
+  },
+  {
+   "id": "ISL-043",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 3,
+   "stem": "What did Assignment 01 highlight as the background of Surah Al-Baqarah (2:256), 'There shall be no compulsion in religion'?",
+   "options": [
+    "Quraysh elders offered to worship Allah for one year if Muslims worshipped Makkan idols the following year",
+    "A Byzantine trade delegation demanded tax exemption after reaching the northern frontier at Tabuk",
+    "Ansari parents had vowed earlier to raise surviving children as Jews and later tried forcing them into Islam",
+    "Abu Bakr inquired whether captives from Badr could pay ransom by teaching Madinan youths to read"
+   ],
+   "correct_index": 2,
+   "explanation": "Assignment 01 explains that some Ansar had placed children among Jewish tribes under pre-Islamic vows and wanted to compel them to embrace Islam after conversion, whereupon 2:256 forbade coercion in faith.",
+   "source": "Assignments/Assignment 01 (Solution) (03).jpg"
+  },
+  {
+   "id": "ISL-044",
+   "topic": "Asbab al-Nuzul (Causes of Revelation)",
+   "difficulty": 3,
+   "stem": "Which scholar's principle in Al-Fawzul Kabir is cited by Taqi Usmani to clarify the difference between literal situational causes and broader Quranic applications?",
+   "options": [
+    "Al-Idrisi",
+    "Al-Khwarizmi",
+    "Shah Wali-ullah",
+    "Ibn Battuta"
+   ],
+   "correct_index": 2,
+   "explanation": "Taqi Usmani cites Shah Wali-ullah's Al-Fawzul Kabir to explain that exegetes sometimes mention events merely as illustrative contexts, whereas genuine Asbab al-Nuzul pinpoint the historical question or incident behind a verse.",
+   "source": "Slides/Week 02/Lecture 02 (Helping Material).pdf, pp. 26-28"
+  },
+  {
+   "id": "ISL-045",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 1,
+   "stem": "In Islamic jurisprudence, what term designates the earlier verse whose legal ruling is replaced, and what term designates the later verse that replaces it?",
+   "options": [
+    "Tanzeel is earlier; Inzaal is later",
+    "Mutawatir is earlier; Ahad is later",
+    "Mansukh is earlier; Nasikh is later",
+    "Sabab is earlier; Fiqh is later"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 03 defines Naskh as lifting an earlier legal ruling by later divine evidence: the replaced ruling is Mansukh and the replacing evidence is Nasikh.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 4-6"
+  },
+  {
+   "id": "ISL-046",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 1,
+   "stem": "Which tragic battle during the caliphate of Abu Bakr (RA) resulted in the martyrdom of many memorizers (Qurra') and prompted the first bound compilation of the Quran?",
+   "options": [
+    "Battle of Hunayn",
+    "Battle of Mu'tah",
+    "Battle of Badr",
+    "Battle of Yamamah"
+   ],
+   "correct_index": 3,
+   "explanation": "At the Battle of Yamamah against Musaylimah, large numbers of Huffaz and Qurra' were martyred, leading Umar (RA) to persuade Abu Bakr (RA) to compile the Quran into a single book.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 24"
+  },
+  {
+   "id": "ISL-047",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 1,
+   "stem": "Who chaired both Abu Bakr's compilation effort and Uthman's standardization committee for the Quran?",
+   "options": [
+    "Hudhaifah ibn al-Yaman (RA)",
+    "Abdullah ibn Mas'ud (RA)",
+    "Zayd ibn Thabit (RA)",
+    "Muawiyah ibn Abi Sufyan (RA)"
+   ],
+   "correct_index": 2,
+   "explanation": "Zayd ibn Thabit (RA), one of the Prophet's principal scribes, led the compilation under Abu Bakr (RA) and later headed the four-member committee under Uthman (RA).",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 24-30"
+  },
+  {
+   "id": "ISL-048",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 1,
+   "stem": "Which companion witnessed recitation disputes among soldiers from Iraq and Syria in Armenia and Azerbaijan, alerting Caliph Uthman (RA) to standardize the Mushaf?",
+   "options": [
+    "Abu Khuzaymah al-Ansari (RA)",
+    "Salman al-Farsi (RA)",
+    "Saeed ibn al-Aas (RA)",
+    "Hudhaifah ibn al-Yaman (RA)"
+   ],
+   "correct_index": 3,
+   "explanation": "Hudhaifah ibn al-Yaman (RA) observed Syrian and Iraqi forces disputing dialectal recitations during campaigns in Armenia and Azerbaijan and urgently asked Uthman (RA) to unite the Ummah on one standard text.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 28"
+  },
+  {
+   "id": "ISL-049",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 2,
+   "stem": "How did the waiting period (iddah) and provision for widows change through abrogation inside Surah Al-Baqarah?",
+   "options": [
+    "From 4 months and 10 days to 3 menstrual cycles",
+    "From mandatory remarriage to a 1-year vow of silence",
+    "From 6 months of isolation to 2 full lunar years",
+    "From 1-year provision (2:240) to 4 months and 10 days (2:234)"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 03 explains that the earlier ruling in 2:240 provided for a widow for a full year, which was later eased and replaced by the 4-month and 10-day waiting period in 2:234.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 11"
+  },
+  {
+   "id": "ISL-050",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 2,
+   "stem": "What happened to the earlier command in Surah Al-Baqarah (2:180) instructing a dying person to make a bequest for parents and close relatives?",
+   "options": [
+    "It remained binding alongside full An-Nisa (4:11) shares",
+    "It was replaced for heirs by fixed shares in An-Nisa (4:11)",
+    "It was converted into an optional state land tax",
+    "It was transferred exclusively to orphanages in Madinah"
+   ],
+   "correct_index": 1,
+   "explanation": "Once Allah revealed detailed fixed inheritance shares for parents and relatives in Surah An-Nisa (4:11), the mandatory bequest to heirs under 2:180 was lifted (though voluntary bequests to non-heirs up to one-third remain).",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 10; Slides/Week 03/Lecture 03 (Helping Material).pdf, p. 8"
+  },
+  {
+   "id": "ISL-051",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 2,
+   "stem": "In the four-level verification protocol Zayd ibn Thabit (RA) used under Abu Bakr (RA), why was written evidence verified alongside memory?",
+   "options": [
+    "Because Abu Bakr prohibited oral recitation during the compilation work",
+    "To cross-check his and Umar's memory with two witnesses and existing scripts",
+    "Because paper manuscripts had never existed in Madinah before Yamamah",
+    "Because no companion had memorized Surah Al-Fatihah completely yet"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 03 specifies Zayd's four safeguards: his own memorization, Umar's memorization, confirmation by two trustworthy witnesses that the parchment was written before the Prophet (SAW), and comparison with other companions' manuscripts.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 25-26"
+  },
+  {
+   "id": "ISL-052",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 2,
+   "stem": "Why do scholars say abrogated (Mansukh) verses remain preserved inside the Quranic text even after their legal injunctions were replaced?",
+   "options": [
+    "To keep historical record, show progressive easing, and prove truthfulness",
+    "Because scribes accidentally left them inside during Uthman's copying",
+    "So judges may randomly pick either the older or newer rule in court",
+    "Because non-Muslim historians asked Caliph Abu Bakr to retain them"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 03 and the Mid Semester Exam solution list four reasons: preserving the complete historical record, learning from progressive easing, demonstrating earlier truthfulness, and recognizing merciful relief for the Ummah.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 13-14; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (07)-(08).jpg"
+  },
+  {
+   "id": "ISL-053",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 2,
+   "stem": "During Uthman's standardization, what four-member committee was tasked with producing the authoritative copies from Hafsah's (RA) Mushaf?",
+   "options": [
+    "Abu Hurayrah, Jabir ibn Abdullah, Khalid ibn al-Walid, and Amr ibn al-As",
+    "Hudhaifah, Anas ibn Malik, Muawiyah, and Ibn Abbas",
+    "Zayd ibn Thabit, Abdullah ibn Zubair, Saeed ibn al-Aas, and Abd al-Rahman ibn al-Harith",
+    "Abu Bakr, Umar, Ali, and Talhah"
+   ],
+   "correct_index": 2,
+   "explanation": "Uthman (RA) appointed Zayd ibn Thabit alongside Abdullah ibn al-Zubayr, Saeed ibn al-Aas, and Abd al-Rahman ibn al-Harith to retrieve Hafsah's sheets and prepare standardized copies.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 29"
+  },
+  {
+   "id": "ISL-054",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 2,
+   "stem": "How were the seven standardized copies produced under Uthman (RA) distributed across the expanding Muslim territories?",
+   "options": [
+    "All seven copies remained locked inside Madinah solely for pilgrims",
+    "Divided evenly between Abyssinia and Alexandria under royal guard",
+    "Sent to Makkah, Madinah, Syria, Yemen, Bahrain, Basrah, and Kufah",
+    "Split so each province received only Makkan or Madinan surahs"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 03 lists the seven provincial centers receiving official Uthmani manuscripts: Makkah, Madinah, Syria, Yemen, Bahrain, Basrah, and Kufah.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 31"
+  },
+  {
+   "id": "ISL-055",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 3,
+   "stem": "How does Taqi Usmani refute the theological objection comparing Naskh to Buda' (claiming Allah changed His mind out of new information)?",
+   "options": [
+    "He concedes that Naskh only affects personal prophetic advice rather than Quranic laws",
+    "He compares it to a physician changing seasonal prescriptions without any ignorance",
+    "He denies that earlier prophetic laws ever differed from Muhammad's Shariah",
+    "He argues that early Abbasid jurists invented abrogation after the Companions passed"
+   ],
+   "correct_index": 1,
+   "explanation": "Taqi Usmani explains that just as a skilled doctor prescribes one medicine in winter and another in summer knowing both stages beforehand, Allah legislates temporally appropriate rulings without any ignorance or regret (Buda').",
+   "source": "Slides/Week 03/Lecture 03 (Helping Material).pdf, pp. 1-4"
+  },
+  {
+   "id": "ISL-056",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 3,
+   "stem": "Why did later scholars like Shah Wali-ullah narrow the count of abrogated verses remaining in the Quran from Al-Suyuti's 19 down to 5?",
+   "options": [
+    "Because later scholars restricted Naskh to full repeal rather than partial restriction",
+    "Because only verses revealed at Arafat qualify under later legal terminology",
+    "Because fourteen verses were physically removed from Hafsah's manuscript by Zayd",
+    "Because Shah Wali-ullah rejected the inheritance ratios stated in Surah An-Nisa"
+   ],
+   "correct_index": 0,
+   "explanation": "Earlier exegetes used Naskh broadly to include specification or clarification, yielding Suyuti's 19 cases; restricting Naskh strictly to total repeal of an earlier textual ruling led Shah Wali-ullah to confirm 5 instances.",
+   "source": "Slides/Week 03/Lecture 03 (Helping Material).pdf, pp. 7-10"
+  },
+  {
+   "id": "ISL-057",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 3,
+   "stem": "Under Uthman's directive to the four-member committee, how were spelling disagreements resolved, and how did the unpointed script serve unity?",
+   "options": [
+    "Alternate spellings were placed into separate marginal footnotes outside the mushaf",
+    "Disputes followed Quraysh dialect, and unpointed script accommodated valid readings",
+    "Only one verse per surah was standardized while others remained regional",
+    "Zayd's Madinan dialect overrode the committee, and full vowel marks were added"
+   ],
+   "correct_index": 1,
+   "explanation": "Uthman instructed the three Qurayshi members to write any disputed word in Qurayshi dialect because the Quran was revealed in it, while omitting dots and diacritics allowed valid transmitted readings like Nanshuruhā / Nunshizuhā.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 29-30; Slides/Week 03/Lecture 03 (Helping Material).pdf, pp. 26-28"
+  },
+  {
+   "id": "ISL-058",
+   "topic": "Naskh (Abrogation) and Quranic Preservation",
+   "difficulty": 3,
+   "stem": "During Abu Bakr's compilation, why did finding only one written fragment of Surah At-Tawbah (9:128-129) with Abu Khuzaymah al-Ansari (RA) not cast doubt on authenticity?",
+   "options": [
+    "Because those two verses originally belonged to Surah Al-Ahzab before Yamamah",
+    "Because living memory already preserved it universally; the sheet served physical corroboration",
+    "Because Abu Khuzaymah transcribed it privately without needing prophetic verification",
+    "Because Abu Bakr accepted unmemorized verses whenever carved on stone tablets"
+   ],
+   "correct_index": 1,
+   "explanation": "Taqi Usmani stresses that the Quran's primary foundation was universal memorization (including the Prophet's annual Ramadan review with Jibril, twice in his final year), and Zayd sought physical sheets simply as a dual confirmation.",
+   "source": "Slides/Week 03/Lecture 03 (Helping Material).pdf, pp. 13-14, 21-22"
+  },
+  {
+   "id": "ISL-059",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 1,
+   "stem": "In classical Islamic terminology, which three categories comprise the Sunnah or Hadith of the Prophet Muhammad (SAW)?",
+   "options": [
+    "Financial contracts, military maps, and mosque architecture",
+    "Quranic commentary, Arabic poetry, and tribal genealogies",
+    "Qawl (sayings), Fi'l (actions), and Taqrir (tacit approvals)",
+    "Makkan verses, Madinan verses, and abrogated rulings"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 04 defines Hadith/Sunnah technically as comprising the Prophet's statements (Qawl), deeds or practices (Fi'l), and silent or tacit approvals (Taqrir).",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 4-5"
+  },
+  {
+   "id": "ISL-060",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 1,
+   "stem": "What is the name of the famous early Hadith compilation written directly by Abdullah ibn Amr ibn al-As (RA) during the Prophet's lifetime?",
+   "options": [
+    "Kitab al-Mansuri",
+    "Al-Sahifah al-Sadiqah",
+    "Muwatta Imam Malik",
+    "Al-Fawzul Kabir"
+   ],
+   "correct_index": 1,
+   "explanation": "With explicit permission from the Prophet (SAW) to record his words in all states, Abdullah ibn Amr ibn al-As (RA) compiled Al-Sahifah al-Sadiqah, containing around 1,000 Hadiths.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slide 21"
+  },
+  {
+   "id": "ISL-061",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 1,
+   "stem": "Which Quranic verse explicitly affirms that the Prophet (SAW) was sent to explain and clarify what was revealed to humanity?",
+   "options": [
+    "Surah Al-Fil (105:1)",
+    "Surah Al-Ikhlas (112:1)",
+    "Surah Al-Qadr (97:1)",
+    "Surah An-Nahl (16:44)"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 04 cites Surah An-Nahl (16:44)—telling the Prophet he was sent the Reminder so that he might make clear to people what was sent down to them—as a Quranic proof of Hadith authority.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slide 9"
+  },
+  {
+   "id": "ISL-062",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 1,
+   "stem": "According to Dr. Hamidullah's helping material, approximately how many Hadiths are contained in Hammam ibn Munabbih's preserved Sahifah transmitted from Abu Hurayrah (RA)?",
+   "options": [
+    "500",
+    "21",
+    "138",
+    "1,500"
+   ],
+   "correct_index": 2,
+   "explanation": "Hamidullah notes that Hammam ibn Munabbih, a pupil of Abu Hurayrah (RA), preserved a written Sahifah of 138 Hadiths dictated by his teacher.",
+   "source": "Slides/Week 04/Lecture 04 (Helping Material).pdf, pp. 5-7 (paras 89-93)"
+  },
+  {
+   "id": "ISL-063",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 2,
+   "stem": "How does Lecture 04 explain the Prophet's silent approval (Sunnah Taqririyyah) using commercial partnerships from pre-Islamic Arab practice?",
+   "options": [
+    "The Prophet authored a separate commercial tax code for Syrian caravans",
+    "The Prophet outlawed all joint capital contracts immediately after Hijrah",
+    "Mudarabah was restricted exclusively to non-Muslim merchants in Madinah",
+    "Existing Mudarabah and Musharakah continued unopposed, proving permissibility"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 04 cites Mudarabah (profit-sharing capital partnership) and Musharakah (joint venture) as pre-existing economic arrangements known to the Prophet (SAW) that he did not forbid, thereby approving them by Taqrir.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slide 6"
+  },
+  {
+   "id": "ISL-064",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 2,
+   "stem": "When two Companions on a journey performed Tayammum for prayer and found water later before prayer time expired, what was the Prophet's response to their differing choices?",
+   "options": [
+    "He prohibited performing Tayammum on journeys shorter than three lunar days",
+    "He commanded both men to repeat their prayer after reaching Madinah",
+    "He praised the non-repeater for following Sunnah and gave the repeater double reward",
+    "He invalidated the prayer of the Companion who had relied on Tayammum alone"
+   ],
+   "correct_index": 2,
+   "explanation": "This Taqrir example in Lecture 04 shows both acts were validated without censure: the one who did not repeat followed the legal sufficiency of Sunnah, while the one who repeated sought greater reward.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slide 7"
+  },
+  {
+   "id": "ISL-065",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 2,
+   "stem": "In the Hadith warning against people reclining comfortably on couches and rejecting Prophetic teachings (Tirmidhi 2664; Abu Dawood 4605), what core error does the Prophet (SAW) criticize?",
+   "options": [
+    "Relying exclusively on the Quran while dismissing Prophetic commands",
+    "Failing to memorize all seven canonical styles of Quranic recitation",
+    "Traveling on trade expeditions without consulting tribal elders",
+    "Recording Hadith reports on animal leather instead of parchment"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 04 quotes this Hadith where the Prophet (SAW) warns that someone sitting on a couch will say 'Between us and you is only the Book of Allah,' whereas what the Messenger forbids is just like what Allah forbids.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 11-12"
+  },
+  {
+   "id": "ISL-066",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 2,
+   "stem": "Why would a Muslim face insurmountable practical difficulty in performing Salah, Zakat, and Hajj using the Quran without Hadith?",
+   "options": [
+    "Because the Quran prohibits performing daily prayers inside congregations",
+    "Because the Quran commands concisely while Sunnah specifies prayer units, Nisab, and rites",
+    "Because neither Zakat nor Hajj is ever mentioned by name anywhere in the Quran",
+    "Because only Madinan citizens were instructed how to perform five daily prayers"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 04 explains the practical necessity of Hadith: the Quran mandates core pillars concisely, whereas exact prayer units, timings, Zakat Nisab rates, Hajj rituals, and legal details are known through Sunnah.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 13-14"
+  },
+  {
+   "id": "ISL-067",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 2,
+   "stem": "Which Madinan administrative records does Lecture 04 cite alongside letters to rulers to prove written documentation existed during the Prophet's lifetime?",
+   "options": [
+    "The Council of Nicaea decrees and Sassanian land deeds",
+    "Abbasid scholarly translations produced inside Bayt al-Hikmah",
+    "Livestock statistical survey tables from classical empires",
+    "Mithaq al-Madinah, Treaty of Hudaybiyyah, and official lists"
+   ],
+   "correct_index": 3,
+   "explanation": "To refute the claim that nothing was written for 250 years, Lecture 04 cites diplomatic letters (to Najashi, Heraclius, Muqawqis, Kisra), the Constitution of Madinah, Treaty of Hudaybiyyah, and official lists.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 16-20"
+  },
+  {
+   "id": "ISL-068",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 2,
+   "stem": "In the transmission chain (Isnad) cited by Dr. Hamidullah leading down to Sahih al-Bukhari, which companion sits at the origin of the chain?",
+   "options": [
+    "Zayd ibn Thabit (RA)",
+    "Abdullah ibn Mas'ud (RA)",
+    "Abu Hurayrah (RA)",
+    "Anas ibn Malik (RA)"
+   ],
+   "correct_index": 2,
+   "explanation": "Hamidullah traces an exact documented Isnad: al-Bukhari -> Ahmad ibn Hanbal -> Abd ar-Razzaq -> Ma'mar -> Hammam ibn Munabbih -> Abu Hurayrah (RA).",
+   "source": "Slides/Week 04/Lecture 04 (Helping Material).pdf, p. 7 (para 93)"
+  },
+  {
+   "id": "ISL-069",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 3,
+   "stem": "If the Prophet (SAW) permitted Abdullah ibn Amr (RA) and Abu Shah at the Conquest of Makkah to record his words in writing, why did an early report mention prohibiting some Companions from writing Hadith?",
+   "options": [
+    "Because early Companions completely rejected paper transmission in favor of poetry",
+    "As a temporary safeguard against mixing Hadith and Quran on one sheet during revelation",
+    "Because only non-Arab war captives were permitted to possess writing materials",
+    "Because the Prophet outlawed literacy permanently across Madinah after Badr"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 04 and Hamidullah explain the selective/temporary restriction: while revelation was still ongoing, writing Hadith beside Quranic verses risked confusion (and Hamidullah also notes shortage/legibility of early Himyarite scribes and avoiding over-reliance without memory), whereas authorized private collections were allowed.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slide 22; Slides/Week 04/Lecture 04 (Helping Material).pdf, pp. 4-6"
+  },
+  {
+   "id": "ISL-070",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 3,
+   "stem": "How does Lecture 04 summarize the distinction between 'later compilation' and 'later origin' when responding to critics who point to 3rd-century Hijri works like Sahih al-Bukhari?",
+   "options": [
+    "Early Muslims practiced prayer for 250 years without remembering any prophetic words",
+    "Imam al-Bukhari composed new moral sayings by adapting local customs",
+    "Imam al-Bukhari verified and gathered oral and written chains already preserved since Companions",
+    "Sahih al-Bukhari translated chapters directly from pre-Islamic Roman legal handbooks"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 04 concludes that later encyclopedic compilation is not the same as later origin: Bukhari collected and rigorously verified pre-existing written Sahifahs and oral Isnad chains tracing directly to the Companions.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slide 23; Slides/Week 04/Lecture 04 (Helping Material).pdf, pp. 6-7"
+  },
+  {
+   "id": "ISL-071",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 3,
+   "stem": "Why did Abu Bakr (RA) reportedly burn a personal notebook of 500 Hadiths, and why did Umar (RA) refrain from officially codifying Hadith after consulting for a month, according to Hamidullah?",
+   "options": [
+    "Because both notebooks suffered fire damage during the Battle of Yamamah",
+    "Because both caliphs rejected the legal standing of prophetic Sunnah in governance",
+    "Because neither companion had learned to read the early Hijazi script",
+    "From scruple over exact wording accuracy (Abu Bakr) and fear of overshadowing the Quran (Umar)"
+   ],
+   "correct_index": 3,
+   "explanation": "Hamidullah notes Abu Bakr's pious caution lest a memory slip introduce a slight wording error, and Umar's concern after a month of Istikharah that official Hadith codification might divert public focus from the Quran.",
+   "source": "Slides/Week 04/Lecture 04 (Helping Material).pdf, pp. 5-6 (paras 89-90)"
+  },
+  {
+   "id": "ISL-072",
+   "topic": "Hadith Authority, Types, and Early Codification",
+   "difficulty": 3,
+   "stem": "What constitutes the 'triple safeguard' described by Dr. Hamidullah in the preservation of Hadith?",
+   "options": [
+    "Uniting memorization, written Sahifahs, and authorized Isnad teachers together",
+    "Replacing written notebooks with annual public poetry recitations in Madinah",
+    "Restricting Hadith transmission strictly to close blood relatives of the Prophet",
+    "Destroying all non-Hijazi dialects across Basrah, Kufah, and Damascus"
+   ],
+   "correct_index": 0,
+   "explanation": "Hamidullah highlights that Islamic scholarship preserved Hadith not by memory or writing alone, but via all three together: memorization, written Sahifahs/books, and verified transmission from authorized teachers (Isnad).",
+   "source": "Slides/Week 04/Lecture 04 (Helping Material).pdf, pp. 7-8 (paras 94-98)"
+  },
+  {
+   "id": "ISL-073",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 1,
+   "stem": "In the Contingency Argument taught in Lecture 05, what defines a 'contingent being'?",
+   "options": [
+    "An uncaused entity existing outside space and physical time",
+    "A dependent being relying on another cause for its existence",
+    "A being whose existence is completely self-sufficient and eternal",
+    "A concept invented solely in modern physics without causal dependence"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 05 defines a contingent being as something dependent whose existence relies on external factors or causes, in contrast to the Necessary Being who depends on nothing.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slides 4-5"
+  },
+  {
+   "id": "ISL-074",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 1,
+   "stem": "Which three core steps make up the Kalam Cosmological Argument presented in Lecture 05?",
+   "options": [
+    "Everything beginning has a cause; the universe began; therefore it has a cause",
+    "All humans seek happiness; society needs laws; therefore revelation exists",
+    "Everything eternal changes; space is infinite; therefore matter is necessary",
+    "The five senses perceive color; reason perceives weight; therefore scripture is true"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 05 states the three premises/conclusion of the Kalam Cosmological Argument: (1) everything that begins to exist needs a cause, (2) the universe began to exist, (3) hence the universe has a transcendent cause.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slides 9-10"
+  },
+  {
+   "id": "ISL-075",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 1,
+   "stem": "In Lecture 05, how did Sir Francis Bacon characterize atheism when contrasting shallow and deep philosophy?",
+   "options": [
+    "As only a lip-deep claim overturned by deeper thought",
+    "As an unbreakable mathematical deduction",
+    "As the necessary foundation of civil morality",
+    "As the highest culmination of natural science"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 05 quotes Sir Francis Bacon stating that shallow philosophy inclines toward atheism, whereas deeper study brings the mind back to religion, calling atheism 'rather in the lip than in the heart of man.'",
+   "source": "Slides/Week 06/Lecture 05.pdf, slide 15"
+  },
+  {
+   "id": "ISL-076",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 2,
+   "stem": "How does the 1,000-rupee borrower analogy in Lecture 05 clarify the impossibility of an infinite chain of contingent causes?",
+   "options": [
+    "It argues that charitable almsgiving cancels human causal dependence upon the Creator completely",
+    "It demonstrates that borrowing currency repeatedly creates real economic wealth out of thin air",
+    "If everyone borrows 1,000 rupees endlessly without an independent owner, nobody ever holds the money",
+    "It shows how infinite loops explain gravitational orbits without needing any external cause"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 05 illustrates infinite regress through borrowing 1,000 rupees: unless there is an original source who possesses existence independently (the Necessary Being, Allah), nothing dependent could ever come to exist.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slides 6-7"
+  },
+  {
+   "id": "ISL-077",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 2,
+   "stem": "What attributes must the ultimate cause of the universe possess according to the Kalam Cosmological Argument in Lecture 05?",
+   "options": [
+    "Contingent upon prior physical laws and bounded by solar motion",
+    "Material, localized in a galaxy, and subject to gradual aging",
+    "Composed of dense atomic energy formed inside earlier dying stars",
+    "Timeless, spaceless, immaterial, uncaused, transcendent, and wholly free from imperfection"
+   ],
+   "correct_index": 3,
+   "explanation": "Since time, space, and matter began with the universe, Lecture 05 concludes their cause must be outside them: timeless, spaceless, immaterial, uncaused, transcendent, and wholly free from deficiency—attributes of Allah.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slides 10-12"
+  },
+  {
+   "id": "ISL-078",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 2,
+   "stem": "Why does Lecture 05 include Rene Descartes's reflection on imperfection and perfection alongside philosophers' testimonies?",
+   "options": [
+    "To show that radical human doubt disproves mathematical certainty",
+    "Awareness of human imperfection points to a perfect Being who caused it",
+    "To demonstrate that sensory perception ranks above metaphysical reasoning",
+    "Because Descartes rejected the philosophical necessity of a First Cause"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 05 quotes Descartes noting that an imperfect, dependent being could not be its own author; awareness of one's imperfection points toward a truly perfect Creator.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slide 16"
+  },
+  {
+   "id": "ISL-079",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 2,
+   "stem": "Which scientific figure is quoted in Lecture 05 declaring that the exquisite system of the sun, planets, and comets could only proceed from the counsel and dominion of an intelligent and powerful Being?",
+   "options": [
+    "Thomas Henry Huxley",
+    "Isaac Newton",
+    "Ernst Haeckel",
+    "Bertrand Russell"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 05 cites Sir Isaac Newton's famous statement in the Principia attributing the harmony of the solar system to the counsel and sovereignty of an intelligent, powerful Creator.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slide 17"
+  },
+  {
+   "id": "ISL-080",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 3,
+   "stem": "How does the comparison table in Lecture 05 distinguish the core question of the Contingency Argument from that of the Kalam Cosmological Argument?",
+   "options": [
+    "Contingency relies solely on prophetic reports, whereas Kalam denies causal principles in nature",
+    "Contingency asks why dependent things exist at all; Kalam asks what caused the universe's beginning",
+    "Both arguments assert that physical space itself functions as the eternal Necessary Being",
+    "Contingency asks only about ancient historical dates, whereas Kalam asks only about moral character"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 05 contrasts the two: the Contingency Argument argues from dependency versus necessity (why anything contingent exists at all), while the Kalam argument argues from the universe's beginning in time to an external First Cause.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slide 13"
+  },
+  {
+   "id": "ISL-081",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 3,
+   "stem": "If a critic asserts that 'the universe always existed and therefore needs no cause,' which argument from Lecture 05 remains applicable even apart from cosmic age, and why?",
+   "options": [
+    "Only the empirical five-senses boundary discussed in the first week",
+    "Neither argument, because both rely exclusively on estimating the Big Bang date",
+    "The Contingency Argument, because even an eternal contingent universe still needs a Necessary Being",
+    "Only Albert Einstein's remarks regarding education and political science"
+   ],
+   "correct_index": 2,
+   "explanation": "As Lecture 05's comparison highlights, Kalam relies specifically on the universe having a beginning, whereas the Contingency Argument rests on dependency versus self-existence—so even a hypothetical eternal contingent universe would still depend on a Necessary Being.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slides 4-7, 13"
+  },
+  {
+   "id": "ISL-082",
+   "topic": "Existence of God: Contingency and Kalam Arguments",
+   "difficulty": 3,
+   "stem": "Why does Lecture 05 argue that positing an infinite chain of prior natural causes fails to satisfy rational explanation?",
+   "options": [
+    "Because natural physical causes operate strictly inside dry desert climates",
+    "Because classical arithmetic forbids numbering series beyond one thousand",
+    "Because uncaused material events occur continuously in daily scientific tests",
+    "Because endless dependent links cannot account for existence without an uncaused Necessary Being"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 05 rejects infinite regress of contingent causes: an infinite sequence of purely dependent items cannot explain why the sequence exists or has causal power without a self-sufficient Necessary Being outside the chain.",
+   "source": "Slides/Week 06/Lecture 05.pdf, slides 5-8, 11-12"
+  },
+  {
+   "id": "ISL-083",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 1,
+   "stem": "Which category of Tawheed affirms that Allah alone is the sole Creator, Sustainer, Owner, and Controller of the universe?",
+   "options": [
+    "Tawhid al-Rububiyyah",
+    "Tawhid al-Sifat",
+    "Tawhid al-Uluhiyyah",
+    "Tawhid al-Shura"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 06 defines Tawhid al-Rububiyyah (Oneness of Lordship) as believing that Allah alone creates, sustains, owns, and governs everything in existence (citing 39:62 and 7:54).",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 3"
+  },
+  {
+   "id": "ISL-084",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 1,
+   "stem": "What does Tawhid al-Uluhiyyah require of a believer?",
+   "options": [
+    "Comparing divine attributes directly with human qualities",
+    "Offering prayers through tribal ancestors as intermediaries",
+    "Directing all worship, prayer, and devotion to Allah alone",
+    "Memorizing the exact astronomical distances between planets"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 06 defines Tawhid al-Uluhiyyah (Oneness of Worship) as dedicating every act of worship, obedience, and supplication solely to Allah, citing Adh-Dhariyat (51:56) and An-Nisa (4:36).",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 4"
+  },
+  {
+   "id": "ISL-085",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 1,
+   "stem": "According to the Hadith in Sahih al-Bukhari cited in Lecture 06, reciting which Surah once carries a reward equivalent to one-third of the Quran because it summarizes pure Tawheed?",
+   "options": [
+    "Surah Al-Alaq",
+    "Surah Al-Qadr",
+    "Surah Al-Ikhlas",
+    "Surah Al-Muddathir"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 06 notes that Surah Al-Ikhlas encapsulates Islamic monotheism, and Sahih al-Bukhari records the Prophet (SAW) affirming its equivalence to one-third of the Quran.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 8"
+  },
+  {
+   "id": "ISL-086",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 1,
+   "stem": "According to Surah An-Nisa (4:48) cited in Lecture 06, which sin does Allah not forgive if a person dies upon it without repentance?",
+   "options": [
+    "Delaying a commercial journey",
+    "Forgetting a voluntary fast",
+    "Shirk (associating partners with Allah)",
+    "Mistaking the direction of travel in darkness"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 06 cites Surah An-Nisa (4:48) emphasizing that Tawheed is the condition for salvation, whereas dying upon unrepented Shirk is never forgiven.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 9"
+  },
+  {
+   "id": "ISL-087",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 2,
+   "stem": "How does Tawhid al-Asma wa al-Sifat (Oneness of Names and Attributes) instruct Muslims to understand Allah's descriptions?",
+   "options": [
+    "By assuming divine hearing and sight work identically to human organs",
+    "By rejecting every attribute mentioned across Quranic chapters",
+    "By inventing new divine names based on changing social customs",
+    "By affirming revealed Names and Attributes without distortion or human likeness"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 06 cites Ash-Shura (42:11)—'There is nothing like unto Him'—and Al-A'raf (7:180) to explain that believers affirm Allah's revealed Names and Attributes without likeness to creation or distortion.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 5"
+  },
+  {
+   "id": "ISL-088",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 2,
+   "stem": "Which universal prophetic mission is emphasized in Surah An-Nahl (16:36) as quoted in Lecture 06?",
+   "options": [
+    "Prophets were sent exclusively to tribes inside the Arabian Peninsula",
+    "All nations remained exempt from moral accountability prior to the Hijrah",
+    "Every nation received a scripture inscribed solely on stone tablets",
+    "Every community received a messenger commanding worship of Allah and avoiding Taghut"
+   ],
+   "correct_index": 3,
+   "explanation": "Surah An-Nahl (16:36) demonstrates that Tawheed was not unique to one messenger, but the shared core call of every prophet sent to humanity.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 6"
+  },
+  {
+   "id": "ISL-089",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 2,
+   "stem": "What promise is stated in the Sahih Muslim narration cited in Lecture 06 for the person who dies firmly knowing that there is no deity worthy of worship except Allah?",
+   "options": [
+    "Entry into Paradise (Jannah)",
+    "Automatic appointment as community judge",
+    "Exemption from five daily prayers",
+    "Exemption from paying annual Zakat"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 06 quotes Sahih Muslim: 'Whoever dies knowing that there is no god worthy of worship except Allah will enter Paradise,' highlighting the centrality of genuine Tawheed.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 7"
+  },
+  {
+   "id": "ISL-090",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 2,
+   "stem": "In the HU-101 Course Outline under 'Fundamental Theological Principles', which belief alongside Tawheed and Prophethood governs human accountability before Allah?",
+   "options": [
+    "Monastic isolation",
+    "Akhirah (Belief in the Hereafter)",
+    "Seasonal astrology",
+    "Tribal lineage"
+   ],
+   "correct_index": 1,
+   "explanation": "The Course Outline lists Belief in the Oneness of Allah (Tawheed), Prophethood (Risalat), and Belief in the Hereafter (Akhirah) as the foundational theological principles linking belief to ethical accountability.",
+   "source": "Course Outline.pdf, p. 2 (Week 5)"
+  },
+  {
+   "id": "ISL-091",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 3,
+   "stem": "If someone acknowledges that Allah created the heavens and gives rain, yet still prays to idols or shrines for salvation, which specific dimension of Tawheed have they violated?",
+   "options": [
+    "Merely a minor seasonal local custom",
+    "Tawhid al-Uluhiyyah, because worship is directed away from Allah",
+    "Tawhid al-Shura in public assemblies",
+    "None, since believing Allah is Creator suffices alone"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 06 distinguishes Rububiyyah (recognizing Allah as Creator/Sustainer) from Uluhiyyah (directing worship solely to Him); directing worship or supplication to anything else violates Tawhid al-Uluhiyyah.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slides 3-4, 9"
+  },
+  {
+   "id": "ISL-092",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 3,
+   "stem": "Why does Lecture 06 describe Tawheed as liberating human beings psychologically and socially rather than being merely a metaphysical dogma?",
+   "options": [
+    "Because exclusive submission to Allah frees humans from servitude to created beings or wealth",
+    "Because it rejects all organized human governance and legal consultation",
+    "Because it absolves believers from civic duties and community taxes",
+    "Because it teaches that every individual defines personal morality independently"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 06 and Lecture 07 connect Tawheed directly to human dignity: submitting exclusively to Allah breaks slavery to status, wealth, or human rulers and anchors moral purpose.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slides 4, 9; Slides/Week 07/Lecture 07.pdf, slides 4-5"
+  },
+  {
+   "id": "ISL-093",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 3,
+   "stem": "How does Surah Al-Ikhlas (112:1-4), discussed in Lecture 06 and the Mid Semester Exam solution, simultaneously reject both polytheism and anthropomorphism?",
+   "options": [
+    "By declaring Allah One (Ahad), Eternal (Samad), unbegotten, and incomparable",
+    "By narrating the first emigration from Makkah to Abyssinia",
+    "By outlining the civil governance charter of Madinah",
+    "By listing all historical names of earlier prophets and tribes"
+   ],
+   "correct_index": 0,
+   "explanation": "Surah Al-Ikhlas declares absolute unity (Ahad), self-sufficiency (Samad), freedom from biological lineage (no parents or offspring), and complete incomparability—refuting multiplicity and created likeness alike.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 8; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (10).jpg"
+  },
+  {
+   "id": "ISL-094",
+   "topic": "Tawheed and Core Theological Principles",
+   "difficulty": 3,
+   "stem": "In the dual testimony of Shahadah discussed across Lectures 06 and 07, why is affirming Muhammad (SAW) as the Messenger inseparable from affirming Allah's Oneness?",
+   "options": [
+    "Because the Prophet is worshipped alongside Allah in daily ritual prayer",
+    "Because Quraishi lineage is a required condition for eternal salvation",
+    "Because the Messenger decided which Quranic verses remained valid after his death",
+    "Because authentic knowledge of worship and obedience comes through Allah's final Messenger"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 07 notes that Shahadah combines pure monotheism with accepting Muhammad (SAW) as the final Messenger whose guidance defines genuine worship, honesty, and moral responsibility.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 3-5"
+  },
+  {
+   "id": "ISL-095",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 1,
+   "stem": "What is the literal meaning of the Arabic word 'Islam' as introduced at the start of Lecture 07?",
+   "options": [
+    "Philosophical debate",
+    "Financial redistribution",
+    "Submission to the will of Allah",
+    "Historical preservation"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 07 defines Islam as submission to the will of Allah, fulfilled through accepting His final revelation and living according to the Five Pillars.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 3"
+  },
+  {
+   "id": "ISL-096",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 1,
+   "stem": "Approximately how many times is Salah (ritual prayer) mentioned in the Quran, according to Lecture 07?",
+   "options": [
+    "Around 750 times",
+    "Fewer than 20 times",
+    "Exactly 114 times",
+    "About 50 times"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 07 notes that Salah is the second pillar of Islam and is mentioned around 750 times in the Quran as the believer's daily spiritual connection with Allah.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 6"
+  },
+  {
+   "id": "ISL-097",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 1,
+   "stem": "According to Surah Al-Baqarah (2:183) cited in Lecture 07, what is the primary spiritual objective of prescribed fasting (Saum)?",
+   "options": [
+    "Attaining Taqwa (God-consciousness / piety)",
+    "Demonstrating physical superiority over other nations",
+    "Increasing commercial livestock yields",
+    "Replacing the requirement of Zakat"
+   ],
+   "correct_index": 0,
+   "explanation": "Surah Al-Baqarah (2:183) states that fasting was prescribed so that believers may develop Taqwa—self-restraint, mindfulness of Allah, and empathy for the needy.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 8"
+  },
+  {
+   "id": "ISL-098",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 2,
+   "stem": "What are the two mandatory prerequisites stated in Lecture 07 before Zakat becomes obligatory upon a Muslim's wealth?",
+   "options": [
+    "Having zero trade income and owning only cattle",
+    "Meeting the Nisab threshold and holding it one lunar year (Hawl)",
+    "Owning agricultural farmland and completing Hajj once",
+    "Being married and residing permanently in Madinah"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 lists two conditions for Zakat: reaching the minimum threshold (Nisab) and maintaining ownership over one complete lunar year (Hawl).",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 10"
+  },
+  {
+   "id": "ISL-099",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 2,
+   "stem": "According to the Nisab figures in Lecture 07, what are the gold and silver thresholds in tolas and grams respectively?",
+   "options": [
+    "5 tolas of gold and 40 tolas of silver",
+    "7.5 tolas (about 87.48 g) of gold and 52.5 tolas (about 612.36 g) of silver",
+    "52.5 tolas (612.36 g) of gold and 7.5 tolas (87.48 g) of silver",
+    "10 tolas (120 g) of gold and 70 tolas (800 g) of silver"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 specifies Nisab as 7.5 tolas (approx. 87.48 grams) for gold and 52.5 tolas (approx. 612.36 grams) for silver (calculating 1 tola at ~11.664 g).",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 11"
+  },
+  {
+   "id": "ISL-100",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 2,
+   "stem": "Which Hadith collections are cited in Lecture 07 stating that Salah is the covenant separating faith from disbelief?",
+   "options": [
+    "Tirmidhi and Tabarani on abandoning the covenant of prayer",
+    "Ibn Majah and Nasai on commercial honesty",
+    "Al-Muwatta and Abu Dawood on Monday fasting",
+    "Bukhari alone regarding treaty enforcement"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 07 cites Tirmidhi and Tabarani on the vital covenantal status of Salah ('The covenant between us and them is prayer; whoever abandons it has committed disbelief').",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 6"
+  },
+  {
+   "id": "ISL-101",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 2,
+   "stem": "Under the economic rationale of Zakat quoting Surah Al-Hashr (59:7) in Lecture 07, what broad socioeconomic harm does Zakat prevent?",
+   "options": [
+    "Wealth circulating exclusively among the wealthy elite",
+    "Agricultural overproduction during drought years",
+    "Private merchants exporting grain across borders",
+    "Families saving silver jewelry for annual sacrifice"
+   ],
+   "correct_index": 0,
+   "explanation": "Surah Al-Hashr (59:7) is quoted in Lecture 07 to show Islam's anti-hoarding objective: wealth must circulate fairly rather than remaining locked within a wealthy elite.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 12"
+  },
+  {
+   "id": "ISL-102",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 2,
+   "stem": "When evaluating cash savings and liquid assets under the Hanafi approach cited in Lecture 07, against which metal's Nisab are savings typically benchmarked, and how are trade goods valued?",
+   "options": [
+    "Silver Nisab for land only, while liquid cash is never zakatable",
+    "Silver Nisab (52.5 tolas) for savings, trade goods at market value",
+    "Gold Nisab for cash, while trade goods remain exempt",
+    "Copper weight for cash savings and purchase cost for inventory"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 notes that under the Hanafi approach, cash and savings are typically benchmarked against the silver Nisab (maximizing benefit to the poor), and merchandise intended for trade is valued at market value.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 11"
+  },
+  {
+   "id": "ISL-103",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 2,
+   "stem": "According to Surah Aal-Imran (3:97) and the Tirmidhi Hadith cited in Lecture 07, on whom is Hajj obligatory, and what social value does its gathering cultivate?",
+   "options": [
+    "Only Makkah and Madinah residents, promoting local trade",
+    "Physically and financially able believers, promoting equality and unity",
+    "Only religious scholars, replacing daily prayers during Dhul-Hijjah",
+    "Every citizen regardless of means, promoting tribal pride"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 cites 3:97 requiring Hajj from those who can afford the way (with a warning in Tirmidhi for refusing despite means), while emphasizing its social lesson of equality before Allah.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 13-14"
+  },
+  {
+   "id": "ISL-104",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 3,
+   "stem": "Suppose a believer holds 55 grams of gold (below 87.48 g) alongside cash savings equivalent in value to 700 grams of silver for a full lunar year. Using Lecture 07's rules, which assessment is accurate?",
+   "options": [
+    "Zakat obligation waits until the believer performs obligatory Hajj",
+    "Only six lunar months of ownership apply when gold mixes with cash",
+    "Under Hanafi rules, silver-benchmarked savings exceed 612.36 g, obligating Zakat",
+    "No Zakat applies because gold alone remains under 7.5 tolas"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 07 specifies silver Nisab as 52.5 tolas (approx. 612.36 g) and explains that cash/savings are evaluated using silver Nisab under the Hanafi methodology, so 700 g silver equivalent held for one Hawl exceeds Nisab.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 10-11"
+  },
+  {
+   "id": "ISL-105",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 3,
+   "stem": "How does Lecture 07 counter the perception that the Five Pillars are merely private rituals disconnected from social ethics?",
+   "options": [
+    "By linking every pillar directly to honesty, empathy, economic justice, and equality",
+    "By explaining that Muslims observe all five pillars strictly once in a lifetime",
+    "By separating outward worship completely from truthfulness, humility, and social conduct",
+    "By arguing that ritual prayer replaces legal contracts and public governance completely"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 07 systematically pairs each pillar with its moral and communal impact—honesty, sin-restraint, compassion, economic justice, and egalitarian unity—demonstrating that worship and moral conduct are inseparable.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 4-15"
+  },
+  {
+   "id": "ISL-106",
+   "topic": "The Five Pillars of Islam and Moral Conduct",
+   "difficulty": 3,
+   "stem": "Why does fasting in Ramadan cultivate deeper social awareness than merely donating spare money without fasting, according to Lecture 07?",
+   "options": [
+    "Because prescribed fasting only takes place during short winter days",
+    "Because fasting exempts wealthy citizens from paying annual Zakat on merchandise",
+    "Because voluntary hunger automatically doubles the market price of silver",
+    "Because firsthand hunger builds sincere empathy for the poor alongside self-control"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 07 explains that fasting goes beyond dietary abstinence: enduring hunger unites rich and poor in shared physical humility, awakening sincere empathy and self-control.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 8-9"
+  },
+  {
+   "id": "ISL-107",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 1,
+   "stem": "During which exact days of Dhul-Hijjah does annual animal sacrifice (Qurbani/Udhiyah) become obligatory on eligible Muslims according to Lecture 12?",
+   "options": [
+    "27, 28, and 29 Dhul-Hijjah",
+    "15, 16, and 17 Dhul-Hijjah",
+    "1, 2, and 3 Dhul-Hijjah",
+    "10, 11, and 12 Dhul-Hijjah"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 12 states that sacrifice becomes obligatory on an adult Muslim possessing excess wealth equivalent to 52.5 tolas (612.35 g) of silver specifically on 10, 11, and 12 Dhul-Hijjah.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 6-7"
+  },
+  {
+   "id": "ISL-108",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 1,
+   "stem": "Which Surah and verse in Lecture 12 calls sacrificial camels among the 'symbols (Sha'a'ir) of Allah' and commands feeding both the contented poor and the needy beggar?",
+   "options": [
+    "Surah Al-Masad (111:1)",
+    "Surah Al-Kafirun (109:6)",
+    "Surah Al-Hajj (22:36)",
+    "Surah Al-Alaq (96:1)"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 12 quotes Surah Al-Hajj (22:36) along with 22:28 and Al-An'am (6:162) to establish the Quranic basis and charitable distribution of Qurbani.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 2-4"
+  },
+  {
+   "id": "ISL-109",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 1,
+   "stem": "What strong warning from the Sunnah is cited in Lecture 12 regarding a person who has financial means yet neglects the Eid sacrifice?",
+   "options": [
+    "They forfeit their legal inheritance share",
+    "They must fast for sixty consecutive days",
+    "Their earlier pilgrimage becomes invalidated",
+    "Let them not approach our place of prayer"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 12 cites the Hadith: 'Whoever has the means to offer sacrifice and does not do so, let him not approach our place of prayer,' demonstrating strong Sunnah accountability.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slide 5"
+  },
+  {
+   "id": "ISL-110",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 2,
+   "stem": "Suppose a household includes a father and two adult financially independent sons, each owning excess cash or jewelry above 52.5 tolas of silver during 10-12 Dhul-Hijjah. How many sacrifices are required under Lecture 12?",
+   "options": [
+    "Zero sacrifices unless traveling as Hajj pilgrims",
+    "One collective sacrifice covering the whole house",
+    "Two sacrifices, exempting the youngest adult son",
+    "Three separate sacrifices, one per eligible adult"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 12 stresses that Qurbani is obligatory on each capable individual separately—not merely once per house—and counts gold or silver whether currently worn/in use or stored.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 6-7"
+  },
+  {
+   "id": "ISL-111",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 2,
+   "stem": "Which economic principle does Lecture 12 invoke to refute the objection that giving cash directly to the poor would always be economically superior to Eid sacrifice?",
+   "options": [
+    "Strict zero-sum state mercantilism",
+    "Keynes's multiplier effect across rural and trade sectors",
+    "Gresham's monetary hoarding law",
+    "Mandated grain price ceilings"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 12 explains via Keynes's multiplier law that Eid sacrifice triggers massive productive economic activity benefiting rural breeders, transport workers, tanneries, and poor recipients alike—generating jobs rather than temporary cash dependency.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 8-10"
+  },
+  {
+   "id": "ISL-112",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 2,
+   "stem": "Using the livestock population figures reported in Lecture 12 (Pakistan Economic Survey 2016-19 and Gallup 2024), how did cattle and goat numbers change despite millions of annual sacrifices?",
+   "options": [
+    "Cattle numbers doubled while national sheep herds dropped to zero",
+    "Both cattle and goat totals declined sharply by over thirty percent",
+    "Cattle grew from 44.4M to 47.8M to 52.8M and goats from 72.2M to 76.1M",
+    "All domestic livestock totals remained unchanged from 2016 through 2024"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 12 presents livestock data proving Qurbani stimulates rather than depletes herds: cattle rose 44.4M -> 47.8M -> 52.8M, goats rose 72.2M -> 76.1M, and sheep rose 30.1M -> 31.4M.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 13-14"
+  },
+  {
+   "id": "ISL-113",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 2,
+   "stem": "How does Lecture 12 refute the claim that animal sacrifice is obligatory exclusively on pilgrims performing Hajj?",
+   "options": [
+    "Pilgrims at Arafat are actually prohibited from offering sacrifice during Dhul-Hijjah",
+    "Surah Al-An'am (6:162) addresses all Muslims and the Prophet sacrificed in Madinah",
+    "Eid al-Adha sacrifice replaced Ramadan fasting for all non-pilgrim citizens",
+    "Only merchants remaining outside Makkah had flocks large enough for slaughter"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 12 refutes restricting sacrifice to pilgrims by citing Surah Al-An'am (6:162) and the Prophet's regular practice of sacrificing in Madinah every Eid al-Adha.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 11-12"
+  },
+  {
+   "id": "ISL-114",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 3,
+   "stem": "Contrast the requirement of one full lunar year (Hawl) in Zakat (Lecture 07) with the eligibility criterion for annual Eid sacrifice (Lecture 12). What key distinction is taught?",
+   "options": [
+    "Sacrifice exempts gold jewelry worn daily, whereas Zakat exempts all silver savings",
+    "Zakat requires one full lunar year (Hawl), while sacrifice checks 10-12 Dhul-Hijjah surplus",
+    "Zakat covers only herds of cattle, whereas sacrifice covers only commercial trade stocks",
+    "Both Zakat and Eid sacrifice require holding surplus wealth for three full lunar years"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 07 requires both Nisab and Hawl (1 lunar year) for Zakat, whereas Lecture 12 states sacrifice depends on possessing surplus above basic needs worth 52.5 tolas silver on 10-12 Dhul-Hijjah (including jewelry in use).",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 10; Slides/Week 15/Lecture 12.pdf, slides 6-7"
+  },
+  {
+   "id": "ISL-115",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 3,
+   "stem": "How does Lecture 12 address the moral and biological objection accusing Islamic animal sacrifice of cruelty?",
+   "options": [
+    "It restricts Eid slaughter exclusively to aged animals incapable of walking",
+    "It claims human digestive enzymes cannot process vegetable or grain proteins",
+    "It cites omnivorous teeth, essential meat amino acids, and routine animal utility",
+    "It argues that non-Muslim societies abstain from every form of animal product"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 12 responds biologically and ethically: human dentition and digestion are designed for both plants and meat, meat supplies essential amino acids, and society constantly utilizes living organisms for human welfare under humane Islamic slaughter rules.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 15-17"
+  },
+  {
+   "id": "ISL-116",
+   "topic": "Sacrifice in Islam: Legal and Economic Dimensions",
+   "difficulty": 3,
+   "stem": "Why does Lecture 12 argue that simply replacing all Eid sacrifices with cash donations would weaken rather than solve structural rural poverty?",
+   "options": [
+    "Because direct cash charity to orphans is prohibited throughout the month of Dhul-Hijjah",
+    "Because urban banks receive all profit generated by livestock breeding cooperatives",
+    "Because lasting poverty relief needs active livestock, farm, and labor markets, not one-off cash",
+    "Because low-income households refuse to accept paper currency during Dhul-Hijjah"
+   ],
+   "correct_index": 2,
+   "explanation": "Building on Keynes's multiplier effect, Lecture 12 explains that temporary cash handouts do not build livelihoods, whereas Eid demand sustains rural herders, fodder markets, transport, and leather industries year-round alongside providing protein to the poor.",
+   "source": "Slides/Week 15/Lecture 12.pdf, slides 8-10"
+  },
+  {
+   "id": "ISL-117",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 1,
+   "stem": "Which literary opening by Charles Dickens is quoted in the reading 'The World Before & After the Advent of Islam' to capture the paradoxes of pre-Islamic 6th-century civilization?",
+   "options": [
+    "Great Expectations",
+    "Hard Times",
+    "A Tale of Two Cities",
+    "Oliver Twist"
+   ],
+   "correct_index": 2,
+   "explanation": "Muhammad Ukasha Niazi opens Chapter 1 with Dickens's famous lines from A Tale of Two Cities ('It was the best of times, it was the worst of times...') to introduce the moral decay alongside material empires of the 6th century CE.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 1"
+  },
+  {
+   "id": "ISL-118",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 1,
+   "stem": "According to the Oxford dictionary concept cited in 'The World Before & After the Advent of Islam', what term describes the collapse of shared moral and social standards?",
+   "options": [
+    "Taqrir",
+    "Asbab",
+    "Rububiyyah",
+    "Anomie"
+   ],
+   "correct_index": 3,
+   "explanation": "The article cites the Oxford Dictionary definition of 'anomie'—a breakdown of moral standards and social values—to diagnose sixth-century global decline before the advent of Islam.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 1"
+  },
+  {
+   "id": "ISL-119",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 1,
+   "stem": "How many years did the pre-Islamic tribal war of Basus last in Arabia over the killing of a she-camel?",
+   "options": [
+    "3 years",
+    "10 years",
+    "7 years",
+    "40 years"
+   ],
+   "correct_index": 3,
+   "explanation": "Both Lecture 11 and the article cite the War of Basus (40 years over a single she-camel) and the War of Dahis and Ghabra (over a horse race) to illustrate senseless pre-Islamic tribal bloodshed.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 3; Articles/The World Before & After the Advent of Islam.pdf, p. 12"
+  },
+  {
+   "id": "ISL-120",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 2,
+   "stem": "How did Ibn Khaldun's Muqaddimah explain the necessity of prophetic revival when societies reach severe moral decay?",
+   "options": [
+    "Moral renewal depends strictly on predictable Mediterranean climate shifts",
+    "A decadent society cannot self-reform without an extraordinary guiding revivalist",
+    "Extreme monastic withdrawal serves as the quickest cure for imperial corruption",
+    "Secular fiscal policy automatically restores public virtue within one decade"
+   ],
+   "correct_index": 1,
+   "explanation": "Quoted in the article's first chapter, Ibn Khaldun argues in the Muqaddimah that when values collapse thoroughly, a transformative prophet or reformer is needed to redirect humanity.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 2"
+  },
+  {
+   "id": "ISL-121",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 2,
+   "stem": "Which historical examples of extreme Christian monasticism are cited in Chapter 1 of the article to show devotion separated from balanced society?",
+   "options": [
+    "Clerics building charitable medical hospitals throughout northern Syria",
+    "Saint Macers sitting in a puddle six months and Monk Yovanna standing three years",
+    "Monks translating Aristotelian treatises inside Abbasid Baghdad",
+    "Monasteries abolishing private livestock ownership across Constantinople"
+   ],
+   "correct_index": 1,
+   "explanation": "The article illustrates distorted pre-Islamic Christian asceticism through Saint Macers remaining in a dirty puddle for six months and Monk Yovanna standing for three years.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 3-4"
+  },
+  {
+   "id": "ISL-122",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 2,
+   "stem": "What three causes of sixth-century decay in Indian religious life are quoted from Abul Hasan Ali Nadwi in Chapter 1 of the article?",
+   "options": [
+    "Adoption of Arabic coinage and expulsion of hereditary temple priests",
+    "Loss of Sanskrit literacy, drying riverbeds, and prohibition of astronomy",
+    "Foreign naval blockades, monsoon droughts, and urban price inflation",
+    "Multiplying polytheism, dominance of sensual desires, and four rigid Varna castes"
+   ],
+   "correct_index": 3,
+   "explanation": "Nadwi's diagnosis in the article points to expanding idolatry, indulgence of desires, and the entrenched four-tier Varna caste hierarchy (Brahmins, Kshatriyas, Vaishyas, Shudras).",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 6-7"
+  },
+  {
+   "id": "ISL-123",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 2,
+   "stem": "What two historical markers in Rome and Persia illustrate the internal brutality and extravagance of those superpowers prior to Islam?",
+   "options": [
+    "Rome's 532 CE Nika massacre (30,000 dead) and Khusraw II's 55-kg gold crown",
+    "Rome's peaceful abolition of slavery and Persia's balanced land taxation",
+    "Mutual disarmament uniting Alexandria and Taxila under a single senate",
+    "Roman trade pacts with Makkah and Persian closure of royal fire temples"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 1 cites the 532 CE Nika riot massacre of 30,000 in Constantinople, Dr. Alfred Butler on Roman plunder of Egypt/Syria, and Persian royal excess such as Khusraw II's 55-kg (120-lb) gold crown.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 9-11"
+  },
+  {
+   "id": "ISL-124",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 3,
+   "stem": "According to Chapter 1 of the article, how did pre-Islamic Judaism and Buddhism each suffer internal shifts that weakened their original foundations?",
+   "options": [
+    "Judaism faced exiles and textual doubts; Buddhism later adopted idol worship in Taxila",
+    "Judaism embraced the four Hindu Varnas while Buddhism merged with Roman governance",
+    "Both traditions permanently outlawed every written scripture prior to 500 BCE",
+    "Both communities banned all religious pilgrimage throughout West Asia"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 1 traces Israelite tribulations (722-721 BC Assyrian loss of 10 tribes, 587-586 BC Babylonian exile) and Torah/Talmud concerns alongside Buddhism sliding from anti-caste reform into idol veneration in regions like Taxila.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 4-8"
+  },
+  {
+   "id": "ISL-125",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 3,
+   "stem": "How do Lecture 11 and the article portray the moral paradox of pre-Islamic Arab society—often called Jahiliyyah—prior to Prophethood?",
+   "options": [
+    "Arabian towns enforced a written charter defending every widow and orphan",
+    "Arabs paired bravery and eloquence with infanticide, 360 idols, and tribal feuds",
+    "Only northern Byzantine provinces worshipped idols while Makkah remained pure",
+    "Arabs lacked all poetic eloquence, courage, or desert hospitality traditions"
+   ],
+   "correct_index": 1,
+   "explanation": "Both texts emphasize that Arabia combined raw virtues like courage and Arabic eloquence with systemic evils—infanticide, class contempt, 360 idols in the Ka'bah, alcohol, and endless vengeance wars like Basus and Dahis-Ghabra.",
+   "source": "Slides/Week 14/Lecture 11.pdf, pp. 2-4; Articles/The World Before & After the Advent of Islam.pdf, pp. 11-13"
+  },
+  {
+   "id": "ISL-126",
+   "topic": "World Civilizations and Arabia Before Islam",
+   "difficulty": 3,
+   "stem": "In contrasting pre-Islamic European Christendom with early Islamic civilization, how does Lecture 11 characterize the conflict between European Church authority and scientific thinkers?",
+   "options": [
+    "European astronomy flourished chiefly inside sixth-century Byzantine frontier fortresses",
+    "Church authorities suppressed inquiry, prosecuting scientists like Copernicus and Galileo",
+    "The medieval Church actively funded heliocentric observatories during the Dark Ages",
+    "Christian monasteries required parish priests to study Islamic laboratory chemistry"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 11 notes that before Islamic stimulus, medieval Europe endured stagnation where Church opposition persecuted scientists like Copernicus and Galileo for heliocentric discoveries.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 5"
+  },
+  {
+   "id": "ISL-127",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 1,
+   "stem": "During which lunar month and historical year-name was the Prophet Muhammad (SAW) born in Makkah, according to Sahih Muslim cited in the Seerah reading?",
+   "options": [
+    "Dhul-Hijjah in the Year of Delegations",
+    "Rabi al-Awwal on a Monday in the Year of the Elephant",
+    "Ramadan in the Year of the Trench",
+    "Safar during the Abyssinian migration"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 cites Sahih Muslim confirming the Prophet's Monday birth in Rabi al-Awwal in Makkah during the Year of the Elephant.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 13-14"
+  },
+  {
+   "id": "ISL-128",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 1,
+   "stem": "Who assumed guardianship of the young Muhammad (SAW) after his mother Amina passed away at age six and his grandfather Abdulmutallab died two years later?",
+   "options": [
+    "Abu Talib",
+    "Waraqah bin Nawfal",
+    "Abu Lahab",
+    "Al-Abbas ibn Abd al-Muttalib"
+   ],
+   "correct_index": 0,
+   "explanation": "After Amina passed away when Muhammad (SAW) was six and Abdulmutallab died when he was eight, his paternal uncle Abu Talib took full responsibility for raising and protecting him.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 14"
+  },
+  {
+   "id": "ISL-129",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 1,
+   "stem": "Which Christian scholar and cousin of Khadijah (RA) reassured the Prophet (SAW) after the first revelation in Cave Hira, recognizing that the same angel who visited Musa had come to him?",
+   "options": [
+    "Salman al-Farsi",
+    "Heraclius",
+    "Najashi",
+    "Waraqah ibn Nawfal"
+   ],
+   "correct_index": 3,
+   "explanation": "Khadijah (RA) brought the Prophet (SAW) to Waraqah ibn Nawfal, who confirmed that he had witnessed the Namus (Jibril) sent to Musa and predicted his people would expel him.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 15"
+  },
+  {
+   "id": "ISL-130",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 1,
+   "stem": "Which two losses within three days led the tenth year of Prophethood in Makkah to be remembered as the Year of Sorrow (Am al-Huzn)?",
+   "options": [
+    "The deaths of Abu Talib and Khadijah (RA)",
+    "The exile of Abu Bakr and Uthman to Syria",
+    "The loss of the Ka'bah keys and burning of Dar al-Arqam",
+    "The martyrdom of Hamzah and Mus'ab ibn Umayr"
+   ],
+   "correct_index": 0,
+   "explanation": "In the tenth year after prophethood, both the Prophet's loyal uncle-protector Abu Talib and his devoted wife Khadijah (RA) passed away within days of each other, earning that year the title Year of Sorrow.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 17"
+  },
+  {
+   "id": "ISL-131",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 2,
+   "stem": "How did the size of the second migration of Muslims from Makkah to Abyssinia compare with the first smaller group?",
+   "options": [
+    "Both waves numbered precisely 45 men and 45 women",
+    "First had 11 men and 4 women; second had 83 men and 18 women",
+    "Only one small household ever sailed across to Abyssinia",
+    "First had 83 men and 18 women; second had 11 men and 4 women"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 records that the first migration to Abyssinia involved 11 men and 4 women (15 total), followed by a second major migration of 83 men and 18 women (101 total).",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 17"
+  },
+  {
+   "id": "ISL-132",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 2,
+   "stem": "What happened to the written boycott document hung inside the Ka'bah during the three-year siege of Banu Hashim in Sha'b Abi Talib?",
+   "options": [
+    "A Roman caravan envoy purchased and removed it before Hijrah",
+    "Abu Jahl voluntarily tore down the agreement after thirty days",
+    "Termites ate the entire scroll except the opening name of Allah",
+    "Rain floods washed every single word cleanly off the parchment"
+   ],
+   "correct_index": 2,
+   "explanation": "Both Lecture 10 and the Seerah article describe the three-year boycott in Sha'b of Abu Talib ending when Quraysh discovered termites had eaten the unjust pact except the name of Allah.",
+   "source": "Slides/Week 13/Lecture 10.pdf, p. 2; Articles/The World Before & After the Advent of Islam.pdf, p. 16"
+  },
+  {
+   "id": "ISL-133",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 2,
+   "stem": "When the Prophet (SAW) traveled to Taif and suffered stones pelted by street youths until bleeding, how did he respond to the Angel of the Mountains offering to crush the inhabitants?",
+   "options": [
+    "He requested immediate punishment against the town rulers alone",
+    "He marched back swiftly with allied troops from Madinah",
+    "He stayed inside Taif for three more months demanding tribute",
+    "He refused destruction and prayed their descendants would worship Allah"
+   ],
+   "correct_index": 3,
+   "explanation": "Shielded by Zayd ibn Harithah during the stone-pelting at Taif, the Prophet (SAW) turned down the angel's offer to crush the town, hoping future generations from Taif would embrace pure worship of Allah.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 17-18; Slides/Week 13/Lecture 10.pdf, p. 1"
+  },
+  {
+   "id": "ISL-134",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 2,
+   "stem": "How does Lecture 10 illustrate early Muslim steadfastness through the examples of Bilal (RA), Yasir (RA), and Sumayyah (RA)?",
+   "options": [
+    "Bilal chanted Ahad under boulders, while Yasir and Sumayyah were martyred",
+    "They formed an armed nocturnal defense council inside Makkah",
+    "They concealed their faith privately until arriving safely in Madinah",
+    "They departed directly for Abyssinia prior to any public opposition"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 10 recounts Bilal's unwavering declaration 'Ahad, Ahad' under burning boulders and the martyrdom of Yasir (RA) and Sumayyah (RA) (killed by Abu Jahl) as proof that faith grew through conviction, not coercion.",
+   "source": "Slides/Week 13/Lecture 10.pdf, p. 3"
+  },
+  {
+   "id": "ISL-135",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 2,
+   "stem": "How did the pledges at Aqabah progress over years 11, 12, and 13 of Prophethood to prepare the Hijrah to Madinah?",
+   "options": [
+    "All 75 Madinans accepted Islam on the opening night without needing teachers",
+    "Only Makkan merchants traveled to Aqabah seeking Syrian trade treaties",
+    "Year 11 saw 6 pledge; year 12 saw 12 plus Mus'ab sent; year 13 saw 73 men and 2 women",
+    "Abdullah ibn Ubay led the first Madinan delegation to Cave Hira"
+   ],
+   "correct_index": 2,
+   "explanation": "Chapter 2 details the staged preparation: 6 Yathrib pilgrims in year 11, a pledge of 12 in year 12 followed by Mus'ab ibn Umayr teaching in Madinah, and the Second Aqabah Pledge of 73 men and 2 women in year 13.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 18-19"
+  },
+  {
+   "id": "ISL-136",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 3,
+   "stem": "Why does Lecture 10 cite thirteen years of non-violent endurance in Makkah—such as Abu Bakr defending the Prophet (SAW) from Uqbah ibn Abi Mu'eet—when refuting sword-spread claims?",
+   "options": [
+    "Because Makkah stationed impartial Byzantine peacekeepers guarding converts",
+    "Because the Prophet had already conquered Taif years before migrating",
+    "Because Muslims endured years of torture and boycott peacefully before defensive permission",
+    "Because Muslims outnumbered Quraysh forces ten to one inside Makkah"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 10 underscores that throughout the Makkan period Muslims faced severe abuse—from choking attacks by Uqbah ibn Abi Mu'eet to three-year starvation—without lifting a sword, disproving coercion theories.",
+   "source": "Slides/Week 13/Lecture 10.pdf, pp. 1-4"
+  },
+  {
+   "id": "ISL-137",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 3,
+   "stem": "Compare the age and marital profile of Khadijah (RA) and Muhammad (SAW) at their marriage, and identify what motivated her proposal.",
+   "options": [
+    "Both were aged 30 in a pact arranged by Quraysh clan leaders",
+    "He was 25 and she was 40, inspired by his Al-Sadiq and Al-Amin integrity",
+    "He was 40 and she was 25, inspired by his battlefield victories",
+    "He was 18 and she was 25 following his return from Abyssinia"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 states that Muhammad (SAW) was universally honored in Makkah as Al-Sadiq and Al-Amin, and after managing Khadijah's caravan honorably at age 25, he married Khadijah (aged 40).",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 14-15"
+  },
+  {
+   "id": "ISL-138",
+   "topic": "Makkan Seerah: Birth, Prophethood, and Persecution",
+   "difficulty": 3,
+   "stem": "What strategic effect did sending Mus'ab ibn Umayr (RA) to Madinah after the 12th-year pledge achieve before the Prophet's arrival?",
+   "options": [
+    "He directed workers to excavate Madinah's defensive trench prior to Badr",
+    "He concluded a defensive military alliance with Khusraw II of Persia",
+    "He expelled hostile Makkan merchant families from Quba before Safar",
+    "His peaceful Quranic teaching entered most homes and prepared a welcoming base"
+   ],
+   "correct_index": 3,
+   "explanation": "Sent as Madinah's first teacher-ambassador, Mus'ab ibn Umayr educated the Aws and Khazraj so effectively that by year 13 a broad, committed community could shelter the Prophet (SAW) and Makkan emigrants.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 18-19"
+  },
+  {
+   "id": "ISL-139",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 1,
+   "stem": "Upon reaching the outskirts of Madinah during the Hijrah, what was the very first mosque founded by the Prophet Muhammad (SAW)?",
+   "options": [
+    "Masjid al-Aqsa",
+    "Masjid al-Dirar",
+    "Masjid al-Haram",
+    "Masjid Quba"
+   ],
+   "correct_index": 3,
+   "explanation": "Chapter 2 records that the Prophet (SAW) rested in Quba upon arriving in Madinah and built Masjid Quba as the first mosque in Islam before proceeding to establish Masjid al-Nabawi.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 19-20"
+  },
+  {
+   "id": "ISL-140",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 1,
+   "stem": "What were the army sizes on both sides at the Battle of Badr in 2 AH, as reported in Chapter 2?",
+   "options": [
+    "1,600 Muslims vs. 10,000 confederates",
+    "313 Muslims vs. 1,000 Quraysh",
+    "700 Muslims vs. 3,000 Quraysh",
+    "12,000 Muslims vs. 3,000 Byzantines"
+   ],
+   "correct_index": 1,
+   "explanation": "At Badr (2 AH), 313 modestly equipped Muslims—possessing only 2 horses and 70 camels—faced a heavily armed Quraysh army of 1,000; 70 Quraysh (including Abu Jahl) were killed, 70 captured, and 14 Muslims martyred.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 22; Slides/Week 13/Lecture 10.pdf, p. 5"
+  },
+  {
+   "id": "ISL-141",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 1,
+   "stem": "Whose strategic suggestion led Muslims to dig a deep defensive trench across Madinah's exposed northern approach in 5 AH?",
+   "options": [
+    "Khalid ibn al-Walid (RA)",
+    "Sa'd ibn Mu'adh (RA)",
+    "Suhayl ibn Amr",
+    "Salman al-Farsi (RA)"
+   ],
+   "correct_index": 3,
+   "explanation": "Salman al-Farsi (RA) proposed digging a trench—an unfamiliar military tactic in Arabia—which 3,000 Muslims excavated in six days to block the 10,000-strong confederate siege.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 25-26"
+  },
+  {
+   "id": "ISL-142",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 1,
+   "stem": "Who served as the principal scribe writing down the six terms of the Treaty of Hudaybiyyah on the Muslim side while Suhayl ibn Amr represented Quraysh?",
+   "options": [
+    "Abdullah ibn Ubay",
+    "Ali ibn Abi Talib (RA)",
+    "Abu Bakr al-Siddiq (RA)",
+    "Zayd ibn Harithah (RA)"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 notes that Ali ibn Abi Talib (RA) wrote out the Treaty of Hudaybiyyah negotiated between the Prophet (SAW) and Quraysh's representative Suhayl ibn Amr in 6 AH.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 27-28"
+  },
+  {
+   "id": "ISL-143",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 2,
+   "stem": "At the Battle of Uhud (3 AH), 1,000 Muslim troops marched against 3,000 Quraysh. How many remained after Abdullah ibn Ubay withdrew 300, and what caused the tactical reversal?",
+   "options": [
+    "850 remained, and winter rain flooded the defensive trench",
+    "313 remained, and Madinan tribal allies delayed reaching Uhud",
+    "500 remained, and cavalry horses broke formation near Quba",
+    "700 remained, and archers leaving their pass let Khalid ibn al-Walid flank"
+   ],
+   "correct_index": 3,
+   "explanation": "Abdullah ibn Ubay deserted with 300 hypocrites (leaving 700 Muslims), and later most of the 50 archers assigned to guard the mountain pass under Abdullah ibn Jubayr descended for spoils, enabling Khalid ibn al-Walid's devastating rear attack.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 22-23; Slides/Week 13/Lecture 10.pdf, p. 5"
+  },
+  {
+   "id": "ISL-144",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 2,
+   "stem": "How did the Prophet (SAW) resolve the immediate economic and social integration of destitute Makkan immigrants (Muhajireen) upon arriving in Madinah?",
+   "options": [
+    "He imposed special customs tariffs solely upon Byzantine merchants",
+    "He confiscated fertile farmland from passing Arabian caravans",
+    "He established Brotherhood (Mu'akhat) pairing 45 Muhajireen with Ansar at Anas's house",
+    "He ordered destitute Muhajireen families to relocate back toward Abyssinia"
+   ],
+   "correct_index": 2,
+   "explanation": "Chapter 2 records both the Constitution of Madinah (defining civic duties of Muslims and Jewish tribes) and Mu'akhat—pairing 45 Muhajireen with Ansar brothers at Anas's house so homes and livelihoods were shared.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 20-21"
+  },
+  {
+   "id": "ISL-145",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 2,
+   "stem": "Why did the Prophet (SAW) take the Pledge of Ridwan (Bay'at al-Ridwan) under a tree at Hudaybiyyah in 6 AH?",
+   "options": [
+    "To celebrate winning control over Khaybar's palm orchards",
+    "To select three regional commanders for the Syrian expedition of Mu'tah",
+    "Because rumors reported that his envoy Uthman (RA) was killed in Makkah",
+    "To divide war spoils evenly among 1,600 mounted soldiers"
+   ],
+   "correct_index": 2,
+   "explanation": "When Uthman (RA), sent into Makkah as envoy, was detained and rumored killed, the ~1,400 Muslims pledged allegiance to the Prophet (SAW) under a tree (Bay'at al-Ridwan) to stand firm.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 27-28"
+  },
+  {
+   "id": "ISL-146",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 2,
+   "stem": "What prompted the actions against Banu Qaynuqa, Banu Nadir, and Banu Qurayzah in Madinah according to Chapter 2?",
+   "options": [
+    "Treaty violations, an assassination plot against the Prophet, and betrayal at the Trench",
+    "Rivalry over desert horse races held outside Quba",
+    "Disputes over classical Arabic grammar during Friday mosque sermons",
+    "Refusal to adopt Persian silver coins inside the Madinah market"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 2 details specific treaty violations: Banu Qaynuqa broke pact after Badr, Banu Nadir conspired to drop a boulder on the Prophet in 4 AH (exiled to Khaybar), and Banu Qurayzah sided with the 10,000-strong siege at Ahzab.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 24-26"
+  },
+  {
+   "id": "ISL-147",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 2,
+   "stem": "In 7 AH, when dispatching diplomatic letters inviting neighboring rulers (including Heraclius, Khusraw II, Najashi, and Muqawqis) to Islam, what three-line silver seal authenticated the Prophet's letters?",
+   "options": [
+    "Muhammad Rasul Allah",
+    "Bismillah al-Rahman al-Rahim",
+    "Bayt al-Hikmah",
+    "Al-Sadiq Al-Amin"
+   ],
+   "correct_index": 0,
+   "explanation": "Because foreign monarchs did not accept unsealed correspondence, the Prophet (SAW) had a silver signet ring engraved in three lines reading Muhammad Rasul Allah, and sent letters via envoys—with Khusraw II infamously tearing his copy.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 29-30"
+  },
+  {
+   "id": "ISL-148",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 2,
+   "stem": "After the assassination of Muslim envoy al-Harith ibn Umayr by Shurahbil, how did the Battle of Mu'tah (8 AH) unfold when 3,000 Muslims met a Byzantine-Ghassanid force?",
+   "options": [
+    "Zayd, Ja'far, and Ibn Rawahah were martyred before Khalid ibn al-Walid led a safe withdrawal",
+    "The Prophet arrived suddenly at Mu'tah commanding 30,000 fresh reinforcements",
+    "The Madinan army surrendered without combat before crossing into Syria",
+    "Emperor Heraclius immediately signed a ten-year mutual peace treaty"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 2 narrates Mu'tah (8 AH): after the sequential martyrdom of Zayd ibn Harithah, Ja'far ibn Abi Talib, and Abd Allah ibn Rawahah, Khalid ibn al-Walid took the banner, broke nine swords, and safely extracted the 3,000-man force.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 31-32"
+  },
+  {
+   "id": "ISL-149",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 3,
+   "stem": "How did the tragic events of Al-Raji and Bi'r Ma'unah in 4 AH affect Madinah, and what liturgical response did the Prophet (SAW) perform?",
+   "options": [
+    "He annulled the Treaty of Hudaybiyyah six lunar years ahead of schedule",
+    "After 10 at Al-Raji and 70 Qurra' at Bi'r Ma'unah were ambushed, he prayed Qunut 30 days",
+    "He permanently forbade sending Quranic teachers outside Madinah",
+    "He ordered the immediate closure and demolition of Masjid Quba"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 pairs these twin betrayals of 4 AH: preachers invited under protection were slaughtered at Al-Raji and Bi'r Ma'unah (with only Ka'ab ibn Zayd surviving at Bi'r Ma'unah), deeply grieving the Prophet (SAW) who recited Qunut against the killers for a month.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 23-24"
+  },
+  {
+   "id": "ISL-150",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 3,
+   "stem": "Why did the Quran describe the Treaty of Hudaybiyyah in Surah Al-Fath as a 'clear victory' despite clauses that initially troubled some Companions?",
+   "options": [
+    "Because the truce exempted Madinan merchants from paying annual Zakat",
+    "Because Emperor Heraclius co-signed the pact as guarantor in Madinah",
+    "Because Quraysh surrendered all keys to the Ka'bah immediately in 6 AH",
+    "Because ten-year peace opened interaction and multiplied peaceful conversions to Islam"
+   ],
+   "correct_index": 3,
+   "explanation": "Chapter 2 explains that Hudaybiyyah's truce halted hostilities so people could interact freely and examine Islam objectively, turning a seemingly asymmetric diplomatic compromise into a transformative victory.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 27-29"
+  },
+  {
+   "id": "ISL-151",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 3,
+   "stem": "At the Battle of the Trench (5 AH), what geographic combination made digging a ditch on only one sector sufficient to defend Madinah against 10,000 confederates?",
+   "options": [
+    "Makkah allied forces refused on principle to cross flat open desert plains",
+    "Three sides were shielded by houses and date groves (Nakhlistan), leaving one northern gap",
+    "Ancient Byzantine stone walls already enclosed the entire oasis of Madinah",
+    "Madinah lay bordered by deep coastal sea channels along three directions"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 notes that Madinah's terrain had natural defenses—compact dwellings and thick date orchards (Nakhlistan)—on three sides, allowing 3,000 Muslims to fortify the sole exposed gap in six days until a winter storm dispersed the siege.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 25-26"
+  },
+  {
+   "id": "ISL-152",
+   "topic": "Madinan State, Battles, and Diplomacy",
+   "difficulty": 3,
+   "stem": "After the capture of Khaybar in 7 AH with 1,600 Muslim troops (including 200 cavalry), what economic arrangement did the Prophet (SAW) agree to with the remaining Jewish farmers?",
+   "options": [
+    "He imposed a fixed gold bullion tax regardless of annual harvest",
+    "He allowed them to farm the land in exchange for half the harvest",
+    "He burned all palm orchards to prevent future rebellions",
+    "He compelled all inhabitants to relocate immediately to Abyssinia"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 describes Khaybar's settlement: since the local inhabitants possessed farming expertise, the Prophet (SAW) allowed them to stay and tend the orchards on a half-yield sharecropping basis.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 30-31"
+  },
+  {
+   "id": "ISL-153",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 1,
+   "stem": "In which year and month did the Prophet Muhammad (SAW) enter Makkah at the head of 10,000 Companions for the peaceful Conquest of Makkah?",
+   "options": [
+    "Dhul-Hijjah 10 AH",
+    "Shawwal 6 AH",
+    "Rabi al-Awwal 11 AH",
+    "Ramadan 8 AH"
+   ],
+   "correct_index": 3,
+   "explanation": "Following Quraysh's breach of Hudaybiyyah via Banu Bakr's attack on Banu Khuza'ah at al-Watir, the Prophet (SAW) marched silently and conquered Makkah in Ramadan 8 AH with 10,000 Companions.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 32-34"
+  },
+  {
+   "id": "ISL-154",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 1,
+   "stem": "At the Battle of Hunayn in Shawwal 8 AH, how many Muslim troops fought Hawazin and Thaqif, and which Quranic passage remarks on their initial reliance on numbers?",
+   "options": [
+    "12,000 troops; Surah At-Tawbah (9:25-26)",
+    "3,000 troops; Surah Al-Anfal (8:17)",
+    "1,400 troops; Surah Al-Baqarah (2:115)",
+    "30,000 troops; Surah Al-Fath (48:1)"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 2 records that 12,000 Muslims (10,000 from Madinah plus 2,000 newly converted Makkans) fought at Hunayn, where an initial ambush forced a retreat until al-Abbas rallied them; At-Tawbah (9:25-26) reminds Muslims that vast numbers failed until Allah sent tranquility.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 34-35"
+  },
+  {
+   "id": "ISL-155",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 1,
+   "stem": "On what date during the Farewell Pilgrimage (10 AH) did the Prophet (SAW) deliver his famous Khutbah at Arafat?",
+   "options": [
+    "12 Rabi al-Awwal",
+    "9 Dhul-Hijjah",
+    "25 Dhul-Qa'dah",
+    "1 Ramadan"
+   ],
+   "correct_index": 1,
+   "explanation": "Departing Madinah on 25 Dhul-Qa'dah 10 AH and entering Ihram at Dhul-Hulayfah, the Prophet (SAW) delivered the Farewell Sermon on 9 Dhul-Hijjah at the plains of Arafat.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 37-38"
+  },
+  {
+   "id": "ISL-156",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 2,
+   "stem": "What three options did the Prophet (SAW) offer Quraysh after Banu Bakr attacked Banu Khuza'ah at al-Watir, and how did Quraysh respond?",
+   "options": [
+    "Pay blood-money, drop Banu Bakr, or void Hudaybiyyah; Quraysh voided it",
+    "Arbitrate via Heraclius, meet at Badr, or yield Khaybar orchards",
+    "Convert within three days, vacate the Ka'bah, or retreat toward Yemen",
+    "Surrender Makkah at once, exile Abu Sufyan, or pay double Jizyah"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 2 states the Prophet (SAW) gave Quraysh three fair alternatives: compensate Banu Khuza'ah, cut alliance with Banu Bakr, or accept that Hudaybiyyah was dissolved; Quraysh rashly chose the third, leaving Abu Sufyan's late diplomacy futile.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 32-33"
+  },
+  {
+   "id": "ISL-157",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 2,
+   "stem": "How did the Prophet (SAW) treat his former persecutors inside Makkah upon its conquest in 8 AH, and which Quranic precedent did he quote in pardoning them?",
+   "options": [
+    "He enslaved six thousand Makkan residents for ten years",
+    "He banished the entire population of Quraysh north toward Tabuk",
+    "Clearing 360 idols (17:81), he granted amnesty echoing Yusuf's words (12:92)",
+    "He executed every Quraishi clan elder and confiscated their residences"
+   ],
+   "correct_index": 2,
+   "explanation": "Chapter 2 and Lecture 10 recount that the Prophet (SAW) cleansed the Ka'bah's 360 idols reciting 17:81 and pardoned Makkah's inhabitants with Yusuf's words in 12:92—extending forgiveness even to figures like Wahshi and Habbar.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 33-34; Slides/Week 13/Lecture 10.pdf, p. 2"
+  },
+  {
+   "id": "ISL-158",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 2,
+   "stem": "Why did Malik ibn Awf instruct the Hawazin and Thaqif forces at Hunayn to bring their families and livestock behind the battlefield, and what ensued after Muslim victory?",
+   "options": [
+    "To discourage troops from fleeing; later all 6,000 captives were freed",
+    "To sign a livestock trade deal with Abu Bakr prior to sunset",
+    "So families could harvest grain; all 6,000 captives were permanently sold",
+    "To establish a defensive settlement outside Makkah near Arafat"
+   ],
+   "correct_index": 0,
+   "explanation": "Malik ibn Awf positioned families and flocks behind Hawazin's lines as psychological pressure against retreat; when Hawazin broke, 6,000 captives were taken and subsequently released unconditionally by the Muslims.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 34-35"
+  },
+  {
+   "id": "ISL-159",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 2,
+   "stem": "Which major expedition in 9 AH earned the title 'Army of Hardship' due to extreme summer heat, ripe date-harvest temptation, and a 30,000-strong march toward the Byzantine frontier?",
+   "options": [
+    "Expedition of Usamah ibn Zayd",
+    "Expedition of Khaybar",
+    "Expedition of Mu'tah",
+    "Expedition of Tabuk"
+   ],
+   "correct_index": 3,
+   "explanation": "Chapter 2 describes Tabuk (9 AH): 30,000 Muslims endured scorching heat, drought, and economic sacrifice to confront rumored Byzantine mobilization, remaining at Tabuk 20 days while hypocrites exposed themselves.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 35-36"
+  },
+  {
+   "id": "ISL-160",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 2,
+   "stem": "Which moral and legal principles did the Prophet (SAW) proclaim in his Farewell Sermon on 9 Dhul-Hijjah 10 AH at Arafat?",
+   "options": [
+    "Maintaining Arabian blood feuds and hereditary tribal privileges",
+    "Transferring civic governance to Byzantine provincial envoys",
+    "Sanctity of life/property, racial equality in Taqwa, ending riba, women's rights, and Quran",
+    "Exempting all new Arabian converts from Zakat and daily prayer"
+   ],
+   "correct_index": 2,
+   "explanation": "Chapter 2 summarizes the Arafat sermon: equality of humanity regardless of race, sanctity of life and wealth, canceling riba (starting with his uncle al-Abbas) and blood vengeance, upholding women's rights, and holding fast to the Quran.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 37-39"
+  },
+  {
+   "id": "ISL-161",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 3,
+   "stem": "Contrast how the Prophet (SAW) handled the three sincere Companions who stayed behind from Tabuk without excuse versus how he dealt with Masjid al-Dirar built by hypocrites.",
+   "options": [
+    "He appointed the builders of Masjid al-Dirar to lead the ninth-year pilgrimage in Makkah",
+    "Masjid al-Dirar was razed (9:107-110), while the three honest men faced a 50-day boycott until 9:118",
+    "He imposed immediate execution upon both groups upon the army's return from Tabuk",
+    "He spared Masjid al-Dirar while permanently expelling the three sincere Companions from Madinah"
+   ],
+   "correct_index": 1,
+   "explanation": "Chapter 2 contrasts sincerity with hypocrisy after Tabuk: Masjid al-Dirar was razed per 9:107-110 to stop covert subversion, whereas the three truthful Companions (Ka'b ibn Malik, Murarah ibn al-Rabi', Hilal ibn Umayyah) refused to fabricate excuses, endured 50 days of estrangement, and were forgiven in 9:118.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, p. 36"
+  },
+  {
+   "id": "ISL-162",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 3,
+   "stem": "Why did Abu Bakr (RA) lead the Hajj in 9 AH ahead of the Prophet's own Farewell Pilgrimage in 10 AH, and why was 9 AH named 'Am al-Wufud'?",
+   "options": [
+    "Because the Prophet had already shifted the capital permanently back to Taif",
+    "Because only Quraishi families were permitted at Arafat during the tenth Hijri year",
+    "Abu Bakr led the 9 AH Hajj proclaiming sanctuary purity while ~70 tribes sent delegations",
+    "Because idol worship had returned inside Makkah throughout the ninth Hijri year"
+   ],
+   "correct_index": 2,
+   "explanation": "Chapter 2 details 9 AH as Am al-Wufud (~70 tribal delegations entering Islam) and records Abu Bakr leading the 9 AH Hajj before the Prophet's own grand Farewell Pilgrimage on his camel al-Qaswa in 10 AH.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 36-38"
+  },
+  {
+   "id": "ISL-163",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 3,
+   "stem": "During his final illness in early Rabi al-Awwal 11 AH in A'ishah's (RA) chamber, what prayer arrangement and final counsels did the Prophet (SAW) leave?",
+   "options": [
+    "He appointed Abu Bakr to lead Salah, urged care for prayer and dependents, and whispered Al-Rafiq al-A'la",
+    "He instructed envoys from Persia to arbitrate community leadership after his death",
+    "He suspended Fajr congregational prayer until Usamah ibn Zayd returned from Syria",
+    "He left written instructions prohibiting all future defensive expeditions outside Madinah"
+   ],
+   "correct_index": 0,
+   "explanation": "Chapter 2 closes with the Prophet's passing on a Monday in Rabi al-Awwal 11 AH at A'ishah's house: he insisted Abu Bakr lead Salah, urged care for prayer and dependents ('those whom your right hands possess'), and chose 'the Highest Companion' (Al-Rafiq al-A'la).",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 39-41"
+  },
+  {
+   "id": "ISL-164",
+   "topic": "Conquest of Makkah, Farewell Pilgrimage, and Prophetic Passing",
+   "difficulty": 3,
+   "stem": "What stark contrast appears between the Prophet's conquest of Makkah (8 AH) and the imperial conquests described in Chapter 1 of the Seerah reading?",
+   "options": [
+    "The victorious Muslims demanded a 55-kg golden crown tribute from Quraysh",
+    "Makkah suffered thirty thousand fatalities mirroring Constantinople's Nika upheaval",
+    "Unlike looting empires, the Prophet entered humbly and granted Makkah general amnesty",
+    "All non-converting Makkan elders were permanently deported across the sea to Bahrain"
+   ],
+   "correct_index": 2,
+   "explanation": "Juxtaposing Chapter 1 (Nika massacre of 30,000; Roman looting) with Chapter 2 highlights Islamic ethics of power: despite overwhelming 10,000-man strength, Makkah fell virtually bloodlessly under general pardon.",
+   "source": "Articles/The World Before & After the Advent of Islam.pdf, pp. 9-10, 33-34"
+  },
+  {
+   "id": "ISL-165",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 1,
+   "stem": "In Lecture 08, how are 'Shura' and 'Mushawarah' defined in Islamic governance and social life?",
+   "options": [
+    "Shura applies solely to wartime battles; Mushawarah applies solely to marriage",
+    "Both words refer exclusively to pre-Islamic poetry competitions",
+    "Shura is mutual consultation in decisions; Mushawarah is giving sincere counsel",
+    "Shura means unilateral executive decree; Mushawarah means silent compliance"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 08 defines Shura as collective decision-making through consultation and Mushawarah as giving good advice, characterizing it as continuous dialogue aiming at consensus.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 2-3"
+  },
+  {
+   "id": "ISL-166",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 1,
+   "stem": "Which Surah of the Quran is literally named Ash-Shura (Chapter 42), praising believers who conduct their affairs through mutual consultation?",
+   "options": [
+    "Surah An-Nahl (Chapter 16)",
+    "Surah Al-Anfal (Chapter 8)",
+    "Surah Ash-Shura (Chapter 42, specifically verse 38)",
+    "Surah Al-Baqarah (Chapter 2)"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 08 and the Mid Semester Exam solution highlight Surah Ash-Shura (42:38)—'and whose affair is [determined by] consultation among themselves'—making Shura a defining mark of the believing community.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 4; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (12).jpg"
+  },
+  {
+   "id": "ISL-167",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 1,
+   "stem": "According to Surah Aal-Imran (3:159) quoted in Lecture 08, what sequence must a leader follow after consulting companions on an open matter?",
+   "options": [
+    "Discard the council's advice and rely solely on personal dreams",
+    "Delay action indefinitely until every citizen signs a charter",
+    "Refer every civic decision to foreign visiting ambassadors",
+    "Resolve upon a course and place trust in Allah (Tawakkul)"
+   ],
+   "correct_index": 3,
+   "explanation": "Surah Aal-Imran (3:159) commands the Prophet (SAW) to consult companions in affairs, and once a firm decision is reached, to put trust in Allah.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 4"
+  },
+  {
+   "id": "ISL-168",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 1,
+   "stem": "Which prayer of seeking Allah's guidance before important lawful decisions is cited from Sahih al-Bukhari (1166) in Lecture 08?",
+   "options": [
+    "Tarawih",
+    "Salat al-Kusuf",
+    "Salat al-Istikharah",
+    "Qunut Nazilah"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 08 cites Sahih al-Bukhari 1166 on Istikharah—praying two rak'ahs and supplicating to Allah for what is best—complementing human Shura with divine guidance.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 5"
+  },
+  {
+   "id": "ISL-169",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 2,
+   "stem": "Before finalizing a decision in the Shura framework taught in Lecture 08, what three rights-scrutiny steps must be checked?",
+   "options": [
+    "Huquq-Allah, Huququn-Nafs, and Huquq-ul-Ibad",
+    "Makkan customs, Madinan customs, and Roman tariffs",
+    "Sensory impression, artistic style, and poetic rhyme",
+    "Tribal prestige, trade profit, and personal taste"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 08 specifies three verification checks before committing to any decision: ensuring it violates neither Allah's commands (Huquq-Allah), one's own rightful wellbeing (Huququn-Nafs), nor other people's rights (Huquq-ul-Ibad).",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 6"
+  },
+  {
+   "id": "ISL-170",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 2,
+   "stem": "Across what five levels of social life does Lecture 08 state that Shura should be implemented?",
+   "options": [
+    "Exclusively mosque construction finance committees",
+    "Only royal palaces and wartime military expeditions",
+    "Solely university student disciplinary boards",
+    "Individual, family, public, organizational, and governmental levels"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 emphasizes that Islamic consultation is not merely parliamentary; it operates across five levels: individual (consulting elders/experts), family, public society, organizations, and state governance.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 11"
+  },
+  {
+   "id": "ISL-171",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 2,
+   "stem": "What two foundational boundaries restrict the scope and outcome of any Shura council according to Lecture 08?",
+   "options": [
+    "Shura can vote to alter Islamic pillars whenever 75 percent agree",
+    "Shura applies solely to seasonal irrigation disputes in Madinah",
+    "Only citizens over age sixty are permitted to raise objections",
+    "Shura avoids settled texts, and anti-Shariah outcomes are null and void"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 and the Mid Semester Exam essay stress two strict guardrails: Shura deliberates where divine text has left discretion, never altering explicit Quranic/Sunnah mandates (such as the ban on Riba), and any anti-Shariah decision is invalid.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 7; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (14).jpg"
+  },
+  {
+   "id": "ISL-172",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 2,
+   "stem": "Which combination of intellectual and moral traits must qualified Shura members possess according to the ten-point criterion in Lecture 08?",
+   "options": [
+    "Taqwa, Quran/Sunnah literacy, research honesty, Amin, Adl, and no power lust",
+    "Unquestioning agreement with every ruler's proposal without verification",
+    "Solely mastery of Persian rhetoric and pre-Islamic battle tactics",
+    "Inherited nobility, vast land wealth, and indifference to public opinion"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 08 lists ten qualifications uniting piety (Iman/Taqwa, knowledge and practice of Quran/Sunnah), competence (research ability, contemporary knowledge, maturity), and ethics (Amin, Adl, public choice/trust, no greed for office or wealth).",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 8-9"
+  },
+  {
+   "id": "ISL-173",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 3,
+   "stem": "Suppose an elected Shura board debates whether to finance a public project using interest-bearing Riba loans and passes it by majority vote. How does Lecture 08 classify this outcome?",
+   "options": [
+    "Valid provided Salat al-Istikharah is offered after voting",
+    "Null and void, since Shura cannot override explicit prohibitions",
+    "Valid temporarily for one lunar year pending court confirmation",
+    "Valid and enforceable because it obtained clear majority consent"
+   ],
+   "correct_index": 1,
+   "explanation": "Both Lecture 08 and the Mid Semester Exam solution explicitly use interest (Riba) as the example of a pre-determined Islamic prohibition: no Shura vote may legitimize what Allah and His Messenger (33:36) have decisively forbidden.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slide 7; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (14).jpg"
+  },
+  {
+   "id": "ISL-174",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 3,
+   "stem": "Why do Lecture 08 and the exam solution include 'contemporary knowledge' and 'research ability' alongside 'knowledge of Quran and Sunnah' in Shura qualifications?",
+   "options": [
+    "Because every municipal councilor must hold a degree in astronomy",
+    "To exclude senior companions who speak only classical Hijazi Arabic",
+    "Because secular economic polling overrides Quranic moral principles entirely",
+    "Because wise Shariah application requires both revealed guidance and current facts"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 pairs religious literacy (Quran/Sunnah + Taqwa) with investigative rigor and up-to-date awareness so consultants neither violate revelation nor misjudge contemporary realities.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 8-9; Mid Semester Exams/Mid Semester Exams (Problem & Solution) (15).jpg"
+  },
+  {
+   "id": "ISL-175",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 3,
+   "stem": "How does Islamic Shura resolve disputes when members hold differing lawful opinions on a public policy, according to Surah An-Nisa (4:59) cited in Lecture 08?",
+   "options": [
+    "By letting the wealthiest clan representative issue a final verdict",
+    "By drawing random arrows without hearing minority viewpoints",
+    "By referring differences back to Quran and Sunnah principles without autocracy",
+    "By dividing the city permanently into rival autonomous districts"
+   ],
+   "correct_index": 2,
+   "explanation": "Surah An-Nisa (4:59) in Lecture 08 directs believers who disagree to refer matters back to Allah and the Messenger—grounding policy debates in revealed values rather than arbitrary autocracy or factionalism.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 4, 10"
+  },
+  {
+   "id": "ISL-176",
+   "topic": "Shura (Consultation) and Islamic Decision Making",
+   "difficulty": 3,
+   "stem": "How did the Prophet's own consultation practice in Madinan history—despite receiving divine revelation—demonstrate Shura's anti-autocratic purpose as emphasized in Lecture 08?",
+   "options": [
+    "He asked tribal councils to vote on whether ongoing verses should be recorded",
+    "He consulted Companions solely on minor dietary preferences after battles concluded",
+    "He forbade dissenting opinions during both family and civic assemblies",
+    "He invited Companions' counsel on unlegislated public affairs to curb unilateral rule"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 08 notes under Surah Aal-Imran (3:159) that commanding the Prophet (SAW) to consult believers establishes institutional consultation as an anti-autocratic norm uniting community wisdom.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 3-4, 10"
+  },
+  {
+   "id": "ISL-177",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 1,
+   "stem": "Which Arabic terms are contrasted throughout Lecture 09 to distinguish praiseworthy Islamic moral traits from blameworthy traits?",
+   "options": [
+    "Akhlaq Hasanah and Akhlaq Sayyiah",
+    "Rububiyyah and Uluhiyyah",
+    "Inzaal and Tanzeel",
+    "Nasikh and Mansukh"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 09 frames Islamic character education around sixteen opposing pairs contrasting Akhlaq Hasanah (virtues such as truthfulness, patience, kindness, and justice) with Akhlaq Sayyiah (vices such as lying, cowardice, and arrogance).",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 2-18"
+  },
+  {
+   "id": "ISL-178",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 1,
+   "stem": "In the Hadith of Jibril (Sahih al-Bukhari 48) cited in Lecture 09, how is Ihsan (excellence/kindness in devotion) defined?",
+   "options": [
+    "Giving half of one's camel herd away during Ramadan alone",
+    "Debating metaphysical puzzles publicly in town markets",
+    "Worshipping Allah as if seeing Him, knowing He sees you",
+    "Leaving all worldly professions to live inside mountain caves"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 09 quotes Sahih al-Bukhari 48 defining Ihsan as worshipping Allah with constant awareness of His presence—as if seeing Him, knowing He always sees you.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 10"
+  },
+  {
+   "id": "ISL-179",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 1,
+   "stem": "In Surah Al-Baqarah (2:143) quoted in Lecture 09, what phrase describes the Muslim community's ideal stance of balance between extremes?",
+   "options": [
+    "Al-Lawh al-Mahfuz",
+    "Am al-Huzn",
+    "Ummatan Wasatan (a moderate community)",
+    "Bay'at al-Ridwan"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 09 cites Surah Al-Baqarah (2:143), 'Thus We have made you a balanced/justly moderate community (Ummatan Wasatan),' alongside 28:77 to promote moderation over immoderate excess.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 11"
+  },
+  {
+   "id": "ISL-180",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 1,
+   "stem": "According to the Hadith in Al-Muwatta (1644) and Sahih Muslim (35) cited in Lecture 09, what distinct moral virtue is described as the innate character of Islam and a branch of Iman?",
+   "options": [
+    "Haya (modesty)",
+    "Hoarding silver",
+    "Tribal boasting",
+    "Silent fasting"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 09 quotes Muwatta 1644 ('Every religion has an innate character, and the character of Islam is modesty/Haya') and Muslim 35 naming modesty a branch of faith.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 6"
+  },
+  {
+   "id": "ISL-181",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 2,
+   "stem": "In Sahih al-Bukhari (6091) cited under 'Truth vs. Lie' in Lecture 09, what three behavioral signs identify a hypocrite?",
+   "options": [
+    "Lying when speaking, breaking promises, and betraying trusts",
+    "Reciting brief surahs, cultivating palms, and praying alone",
+    "Eating hurriedly, oversleeping, and traveling without companions",
+    "Asking council questions, weeping silently, and Monday fasting"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 09 contrasts truthfulness (9:119, Muslim 6309) with lying and hypocrisy using Bukhari 6091: lying in speech, breaking promises, and betraying trusts.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 4"
+  },
+  {
+   "id": "ISL-182",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 2,
+   "stem": "What does the virtue of Ithar (altruism) mean in Surah Al-Hashr (59:9) as taught in Lecture 09?",
+   "options": [
+    "Withholding private charity while traveling abroad",
+    "Forcing neighbors to divide harvest profits equally",
+    "Donating only surplus items one no longer uses",
+    "Prioritizing others over oneself despite personal need"
+   ],
+   "correct_index": 3,
+   "explanation": "Surah Al-Hashr (59:9) praises the Ansar for Ithar—prioritizing needy brothers over themselves despite their own poverty—contrasted with selfishness in Lecture 09.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 12"
+  },
+  {
+   "id": "ISL-183",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 2,
+   "stem": "In the Hadith from An-Nasai (1869) cited under 'Patience vs. Impatience' in Lecture 09, when does true Islamic patience (Sabr) show its real measure?",
+   "options": [
+    "Only during fasting hours in Ramadan",
+    "At the first strike or initial shock of calamity",
+    "After several months once grief has naturally faded",
+    "When onlookers praise one's public composure"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 09 cites Sunan an-Nasai 1869—'Real patience is at the first blow of calamity'—alongside Nasai 2437 describing patience as an illuminating torch (diya').",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 9"
+  },
+  {
+   "id": "ISL-184",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 2,
+   "stem": "How does Sahih Muslim (2999) cited under 'Grateful vs. Ungrateful' in Lecture 09 describe the unique condition of a believer's affairs across ease and hardship?",
+   "options": [
+    "Only religious judges receive blessings deserving formal gratitude",
+    "A sincere believer never encounters illness, poverty, or loss",
+    "All outcomes are good: gratitude in ease and patience in hardship",
+    "Hardship cancels past gratitude unless wealth returns within seven days"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 09 quotes Muslim 2999 alongside 14:7 and 16:18: whether through gratitude in abundance or patience in trial, the sincere believer always secures spiritual good.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 16"
+  },
+  {
+   "id": "ISL-185",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 3,
+   "stem": "Why does Lecture 09 quote Jami at-Tirmidhi (2013) regarding sparing high-ranking offenders while punishing weaker ones under the pair 'Justice vs. Injustice'?",
+   "options": [
+    "To argue that judges should examine tribal lineage prior to verdicts",
+    "To recommend replacing public courts with private tribal settlement",
+    "To warn that past nations collapsed by sparing elites while punishing the weak",
+    "To justify lighter penalties for respected merchants and nobles"
+   ],
+   "correct_index": 2,
+   "explanation": "Alongside Surah Al-Ma'idah (5:9) and An-Nahl (16:90), Lecture 09 invokes the prophetic warning (Tirmidhi 2013) that selective enforcement protecting elites destroys entire civilizations, whereas impartial rulers stand on thrones of light (Nasai 5379).",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 14"
+  },
+  {
+   "id": "ISL-186",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 3,
+   "stem": "In the Sahih Muslim (4685) definition of true bravery cited in Lecture 09, how is genuine Islamic courage distinguished from reckless aggression or worldly display?",
+   "options": [
+    "By abandoning army discipline in favor of boastful single combat",
+    "By tallying the value of spoils seized during combat",
+    "By rejecting all diplomatic peace offers regardless of justice",
+    "True courage aims sincerely to exalt Allah's word, not fame or rage"
+   ],
+   "correct_index": 3,
+   "explanation": "Under 'Brave vs. Coward', Lecture 09 cites Sahih Muslim 4685 distinguishing true courage—acting sincerely to uphold truth and Allah's word—from fighting out of pride, rage, or show.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 7"
+  },
+  {
+   "id": "ISL-187",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 3,
+   "stem": "How do Surah Aal-Imran (3:159) and An-Nahl (16:125) paired with Sahih al-Bukhari (6927) define the ethical role of Rifq (gentleness) in leadership and da'wah?",
+   "options": [
+    "Harsh speech works better whenever listeners express initial disagreement",
+    "Gentleness belongs strictly to private homes rather than public advice",
+    "Rifq requires ignoring injustice whenever public trade prospers",
+    "Allah grants through gentleness what harshness destroys, warning against hard hearts"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 09 highlights 3:159 (had the Prophet been harsh, hearts would have dispersed), 16:125 (wisdom and fair exhortation), and Bukhari 6927 ('Allah is gentle and loves gentleness in all matters').",
+   "source": "Slides/Week 10/Lecture 09.pdf, slide 13"
+  },
+  {
+   "id": "ISL-188",
+   "topic": "Islamic Ethical Framework: Akhlaq Hasanah vs. Sayyiah",
+   "difficulty": 3,
+   "stem": "According to the HU-101 Course Outline and Lecture 09, how do Tazkiya al-Nafs (inner purification), truthfulness, cooperation (5:2), and modern digital ethics relate?",
+   "options": [
+    "Moral cooperation in righteousness applies solely to joint agricultural contracts",
+    "Tazkiya, Ihsan, guarded speech, and mutual help (5:2) govern both civic and digital life",
+    "Avoiding meddling (Tirmidhi 2318) forbids assisting distressed neighbors or peers",
+    "Modern online conduct lies wholly outside classical Islamic character ethics"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 09 integrates prophetic character (Tirmidhi 2318 avoiding futile meddling yet Tirmidhi 1425 actively relieving others' burdens) with the Course Outline's Week 11-12 synthesis of Tazkiya, Ihsan, and digital/social ethics.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 2, 18; Course Outline.pdf, pp. 2-3 (Weeks 11-12)"
+  },
+  {
+   "id": "ISL-189",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 1,
+   "stem": "According to Lecture 11, where was the earliest educational gathering established by the Prophet Muhammad (SAW) in Makkah before the Hijrah?",
+   "options": [
+    "Dar al-Arqam (house of Hazrat Arqam)",
+    "Bayt al-Hikmat",
+    "Masjid Quba",
+    "The University of Harran"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 11 notes that the foundation of Islamic educational civilization began at the house of Hazrat Arqam (RA) in Makkah, where early Muslims learned the Quran and morality.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 6"
+  },
+  {
+   "id": "ISL-190",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 1,
+   "stem": "What monthly salary did Caliphs Umar (RA) and Uthman (RA) allocate to appointed teachers in Madinah alongside encouraging horse riding and writing instruction?",
+   "options": [
+    "15 dirhams",
+    "50 dinars",
+    "5 dirhams",
+    "100 dirhams"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 11 highlights early state patronage of schooling under the Rashidun Caliphate: Umar and Uthman (RA) fixed teachers' salaries at 15 dirhams in Madinah.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 6"
+  },
+  {
+   "id": "ISL-191",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 1,
+   "stem": "Which Abbasid institution established under Harun al-Rashid and expanded under al-Ma'mun became a renowned hub for translation and scientific research?",
+   "options": [
+    "Bayt al-Hikmat (House of Wisdom)",
+    "Al-Suffah",
+    "Antioch Medical Guild",
+    "Dar al-Arqam"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 11 credits Harun al-Rashid with founding Bayt al-Hikmat and Caliph al-Ma'mun with expanding it into a premier academy where translators like Hunayn ibn Ishaq and Thabit ibn Qurra worked.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 7"
+  },
+  {
+   "id": "ISL-192",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 2,
+   "stem": "How does Lecture 11 use the etymology of 'culture' (from Latin 'cultura' / agriculture) to explain Islam's civilizational transformation of humanity?",
+   "options": [
+    "By arguing that urban astronomy must replace all agricultural work",
+    "Just as farming cultivates soil, Islam cultivated minds from ignorance into knowledge",
+    "By asserting that only river-valley nations ever built public libraries",
+    "By defining human civilization exclusively through stone architectural monuments"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 11 draws on the agricultural root of culture: Islam reformed human thought, ethics, and institutions the way cultivation transforms wild land into productive harmony.",
+   "source": "Slides/Week 14/Lecture 11.pdf, pp. 1-2, 6"
+  },
+  {
+   "id": "ISL-193",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 2,
+   "stem": "Which Umayyad prince first sponsored translations of scientific works into Arabic, laying groundwork before Abbasid translation movements?",
+   "options": [
+    "Al-Mansur",
+    "Khalid ibn Yazid",
+    "Muawiyah ibn Abi Sufyan",
+    "Tariq ibn Ziyad"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 11 identifies Umayyad prince Khalid ibn Yazid as the first major Muslim patron to commission translations of scientific books into Arabic, alongside Umar ibn Abdul Aziz later advancing medical academies at Antioch and Harran.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 6"
+  },
+  {
+   "id": "ISL-194",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 2,
+   "stem": "Which Muslim mathematician's treatise 'Al-Jabr wa al-Muqabala' gave algebra its name and inspired the term 'algorithm', while also championing Hindu-Arabic numerals and zero?",
+   "options": [
+    "Muhammad ibn Musa al-Khwarizmi",
+    "Nasir al-Din al-Tusi",
+    "Omar Khayyam",
+    "Al-Battani"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 11 honors al-Khwarizmi as the pioneer whose book Al-Jabr wa al-Muqabala founded algebra, whose Latinized name gave 'algorithm', and whose numeral treatises popularized zero.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 11"
+  },
+  {
+   "id": "ISL-195",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 2,
+   "stem": "Which pioneering Muslim chemist known as the 'father of chemistry' systematically developed laboratory processes such as distillation, crystallization, and filtration, as well as mineral acids?",
+   "options": [
+    "Ali al-Tabari",
+    "Al-Farabi",
+    "Jabir ibn Hayyan",
+    "Ibn Battuta"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 11 identifies Jabir ibn Hayyan as the founder of experimental chemistry who pioneered distillation, crystallization, filtration, and key acids, complemented by al-Razi's division of substances into organic and inorganic.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 12"
+  },
+  {
+   "id": "ISL-196",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 2,
+   "stem": "Which Muslim polymath famously calculated the Earth's radius and circumference using trigonometry and mountain-horizon measurements, alongside major geographical studies?",
+   "options": [
+    "Hunayn ibn Ishaq",
+    "Al-Kindi",
+    "Al-Biruni",
+    "Al-Razi"
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 11 highlights Abu Rayhan al-Biruni in both astronomy and geography for remarkably accurate measurements of the Earth's radius and circumference alongside al-Battani's solar year work.",
+   "source": "Slides/Week 14/Lecture 11.pdf, pp. 10, 13"
+  },
+  {
+   "id": "ISL-197",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 3,
+   "stem": "How does Lecture 11 present the medical works of Ali al-Tabari, al-Razi, and Ibn Sina as a cumulative advancement in medicine?",
+   "options": [
+    "They confined medical instruction strictly inside tenth-century Makkan guilds",
+    "All three scholars rejected written patient case histories in favor of folklore",
+    "They copied ancient Greek myths verbatim without clinical bedside observation",
+    "Tabari wrote Firdaus al-Hikmah, Razi wrote Kitab al-Mansuri, and Ibn Sina wrote the Canon"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 11 traces cumulative clinical progress across early Muslim physicians: Tabari's medical encyclopedia (Firdaus al-Hikmah), Razi's differential diagnosis of smallpox vs. measles and 10-volume Kitab al-Mansuri, and Ibn Sina's enduring Al-Qanun fi al-Tibb and Kitab al-Shifa.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 8"
+  },
+  {
+   "id": "ISL-198",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 3,
+   "stem": "How does Lecture 11 explain the Abbasid Era's dual shift toward 'conquests of the pen' under rulers like al-Mansur, Harun al-Rashid, and al-Ma'mun?",
+   "options": [
+    "Through Bayt al-Hikmat and scholars like Hunayn, Abbasids translated and advanced science",
+    "Translation bureaus functioned strictly for drafting provincial tax agreements",
+    "Abbasid caliphs prohibited Arabic scholarship in favor of Greek exclusively",
+    "Abbasid researchers rejected empirical astronomical observation as unreliable"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 11 characterizes Abbasid cultural leadership as 'conquests of the pen': state-funded academies attracted diverse scholars (including Hunayn ibn Ishaq and Thabit ibn Qurra) who translated, critiqued, and surpassed classical works.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 7"
+  },
+  {
+   "id": "ISL-199",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 3,
+   "stem": "What honorific title earned by al-Farabi reflects his stature in classical philosophy, and which contributions distinguish him and al-Kindi in Lecture 11?",
+   "options": [
+    "'Father of Surgery', remembered primarily for Firdaus al-Hikmah",
+    "'First Navigator', recognized exclusively for ocean cartography",
+    "'Chief Astronomer', famous solely for cubic polynomial solutions",
+    "'Second Teacher' (Fasous al-Hikam, Siyasat al-Madinah), alongside al-Kindi's cryptography"
+   ],
+   "correct_index": 3,
+   "explanation": "Lecture 11 credits al-Kindi with philosophy, number theory, and early cryptography, while honoring al-Farabi as 'the Second Teacher' and citing his political-philosophical texts Fasous al-Hikam and Siyyat/Siyasat al-Madinah.",
+   "source": "Slides/Week 14/Lecture 11.pdf, p. 9"
+  },
+  {
+   "id": "ISL-200",
+   "topic": "Islamic Civilization and Contributions to Science",
+   "difficulty": 3,
+   "stem": "How do the astronomical and mathematical advances of al-Battani, Omar Khayyam, and Nasir al-Din al-Tusi in Lecture 11 connect to later European astronomy?",
+   "options": [
+    "Al-Battani's solar year, Khayyam's cubics/trigonometry, and the Tusi Couple shaped Copernicus",
+    "Al-Idrisi invented movable-type printing presses inside Abbasid Baghdad",
+    "Muslim scientists studied only lunar eclipses while avoiding planetary geometry",
+    "European astronomers ignored all Arabic trigonometry and planetary models entirely"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 11 links Muslim quantitative breakthroughs directly to global scientific heritage—citing al-Battani's solar calculations, Khayyam's cubic algebra and trigonometry (sine/cosine/tangent), and the geometric Tusi Couple that helped shape Copernican astronomy.",
+   "source": "Slides/Week 14/Lecture 11.pdf, pp. 10-11"
+  }
+ ]
+}

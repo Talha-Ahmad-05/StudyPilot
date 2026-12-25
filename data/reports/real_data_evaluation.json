@@ -1,0 +1,184 @@
+{
+  "seed": 42,
+  "generated_at": "2026-12-22T03:05:22+00:00",
+  "runtime_seconds": 57.206,
+  "datasets": [
+    {
+      "name": "2015_100_skill_builders_main_problems.csv",
+      "schema": "assistments_2015",
+      "label": "ASSISTments 2015",
+      "n_rows": 150000,
+      "n_users": 6134,
+      "n_skills": 40,
+      "train_users": 4294,
+      "test_users": 1840,
+      "n_predictions": 43364,
+      "skills_evaluated": 40,
+      "skills_bkt_beats_skill_mean": 34,
+      "median_params": {
+        "p_init": 0.6,
+        "p_learn": 0.25,
+        "p_guess": 0.3,
+        "p_slip": 0.15
+      },
+      "models": {
+        "bkt": {
+          "accuracy": 0.7328,
+          "auc": 0.6811,
+          "log_loss": 0.5517
+        },
+        "global_mean": {
+          "accuracy": 0.7185,
+          "auc": 0.5,
+          "log_loss": 0.5944
+        },
+        "per_skill_mean": {
+          "accuracy": 0.7185,
+          "auc": 0.6173,
+          "log_loss": 0.5762
+        },
+        "student_running_accuracy": {
+          "accuracy": 0.6863,
+          "auc": 0.6447,
+          "log_loss": 1.6198
+        }
+      },
+      "model_version_id": 6
+    },
+    {
+      "name": "skill_builder_data.csv",
+      "schema": "assistments_2009",
+      "label": "ASSISTments 2009-2010",
+      "n_rows": 150000,
+      "n_users": 1613,
+      "n_skills": 40,
+      "train_users": 1129,
+      "test_users": 484,
+      "n_predictions": 37293,
+      "skills_evaluated": 40,
+      "skills_bkt_beats_skill_mean": 40,
+      "median_params": {
+        "p_init": 0.6,
+        "p_learn": 0.1,
+        "p_guess": 0.3,
+        "p_slip": 0.175
+      },
+      "models": {
+        "bkt": {
+          "accuracy": 0.7807,
+          "auc": 0.7916,
+          "log_loss": 0.4762
+        },
+        "global_mean": {
+          "accuracy": 0.7078,
+          "auc": 0.5,
+          "log_loss": 0.6041
+        },
+        "per_skill_mean": {
+          "accuracy": 0.7065,
+          "auc": 0.647,
+          "log_loss": 0.5753
+        },
+        "student_running_accuracy": {
+          "accuracy": 0.7532,
+          "auc": 0.7621,
+          "log_loss": 1.0015
+        }
+      },
+      "model_version_id": 7
+    },
+    {
+      "name": "STATICS (train+test)",
+      "schema": "statics_2011_3line",
+      "label": "Statics 2011 (3-line)",
+      "n_rows": 149981,
+      "n_users": 299,
+      "n_skills": 40,
+      "train_users": 209,
+      "test_users": 90,
+      "n_predictions": 46434,
+      "skills_evaluated": 40,
+      "skills_bkt_beats_skill_mean": 23,
+      "median_params": {
+        "p_init": 0.6,
+        "p_learn": 0.35,
+        "p_guess": 0.3,
+        "p_slip": 0.125
+      },
+      "models": {
+        "bkt": {
+          "accuracy": 0.7688,
+          "auc": 0.6381,
+          "log_loss": 0.5211
+        },
+        "global_mean": {
+          "accuracy": 0.767,
+          "auc": 0.5,
+          "log_loss": 0.5431
+        },
+        "per_skill_mean": {
+          "accuracy": 0.767,
+          "auc": 0.5947,
+          "log_loss": 0.5291
+        },
+        "student_running_accuracy": {
+          "accuracy": 0.7566,
+          "auc": 0.6457,
+          "log_loss": 0.9635
+        }
+      },
+      "model_version_id": 8
+    }
+  ],
+  "cross_dataset": [
+    {
+      "source": "2015_100_skill_builders_main_problems.csv",
+      "target": "skill_builder_data.csv",
+      "n_predictions": 37293,
+      "accuracy": 0.7765,
+      "auc": 0.7733,
+      "log_loss": 0.525
+    },
+    {
+      "source": "2015_100_skill_builders_main_problems.csv",
+      "target": "STATICS (train+test)",
+      "n_predictions": 46434,
+      "accuracy": 0.7663,
+      "auc": 0.5205,
+      "log_loss": 0.5515
+    },
+    {
+      "source": "skill_builder_data.csv",
+      "target": "2015_100_skill_builders_main_problems.csv",
+      "n_predictions": 43364,
+      "accuracy": 0.7098,
+      "auc": 0.6547,
+      "log_loss": 0.5715
+    },
+    {
+      "source": "skill_builder_data.csv",
+      "target": "STATICS (train+test)",
+      "n_predictions": 46434,
+      "accuracy": 0.7628,
+      "auc": 0.5413,
+      "log_loss": 0.5415
+    },
+    {
+      "source": "STATICS (train+test)",
+      "target": "2015_100_skill_builders_main_problems.csv",
+      "n_predictions": 43364,
+      "accuracy": 0.7185,
+      "auc": 0.6332,
+      "log_loss": 0.5763
+    },
+    {
+      "source": "STATICS (train+test)",
+      "target": "skill_builder_data.csv",
+      "n_predictions": 37293,
+      "accuracy": 0.7078,
+      "auc": 0.7704,
+      "log_loss": 0.5464
+    }
+  ],
+  "skipped": []
+}

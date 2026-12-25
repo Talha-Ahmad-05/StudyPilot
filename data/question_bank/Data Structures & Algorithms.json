@@ -1,0 +1,3135 @@
+{
+ "course": {
+  "name": "Data Structures & Algorithms",
+  "code": "CS-250"
+ },
+ "topics": [
+  {
+   "name": "ADTs, C++ OOP, and Arrays",
+   "weight": 5,
+   "prerequisites": []
+  },
+  {
+   "name": "Pointers, References, and Dynamic Memory",
+   "weight": 7,
+   "prerequisites": [
+    "ADTs, C++ OOP, and Arrays"
+   ]
+  },
+  {
+   "name": "Singly Linked Lists",
+   "weight": 7,
+   "prerequisites": [
+    "Pointers, References, and Dynamic Memory"
+   ]
+  },
+  {
+   "name": "Doubly, Circular, and Specialized Linked Lists",
+   "weight": 6,
+   "prerequisites": [
+    "Singly Linked Lists"
+   ]
+  },
+  {
+   "name": "Recursion and Runtime Stack Frames",
+   "weight": 6,
+   "prerequisites": [
+    "Pointers, References, and Dynamic Memory"
+   ]
+  },
+  {
+   "name": "Stacks, Queues, and Deques",
+   "weight": 8,
+   "prerequisites": [
+    "ADTs, C++ OOP, and Arrays",
+    "Singly Linked Lists"
+   ]
+  },
+  {
+   "name": "Asymptotic Complexity and Algorithm Analysis",
+   "weight": 8,
+   "prerequisites": [
+    "ADTs, C++ OOP, and Arrays",
+    "Recursion and Runtime Stack Frames"
+   ]
+  },
+  {
+   "name": "Trees and Binary Tree Traversals",
+   "weight": 8,
+   "prerequisites": [
+    "Recursion and Runtime Stack Frames",
+    "Stacks, Queues, and Deques"
+   ]
+  },
+  {
+   "name": "Binary Search Trees",
+   "weight": 7,
+   "prerequisites": [
+    "Trees and Binary Tree Traversals"
+   ]
+  },
+  {
+   "name": "AVL Trees and Rotations",
+   "weight": 8,
+   "prerequisites": [
+    "Binary Search Trees"
+   ]
+  },
+  {
+   "name": "Heaps and Priority Queues",
+   "weight": 7,
+   "prerequisites": [
+    "Trees and Binary Tree Traversals",
+    "Stacks, Queues, and Deques"
+   ]
+  },
+  {
+   "name": "Elementary Comparison Sorts",
+   "weight": 7,
+   "prerequisites": [
+    "Asymptotic Complexity and Algorithm Analysis"
+   ]
+  },
+  {
+   "name": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "weight": 8,
+   "prerequisites": [
+    "Recursion and Runtime Stack Frames",
+    "Asymptotic Complexity and Algorithm Analysis"
+   ]
+  },
+  {
+   "name": "Linear-Time Non-Comparison Sorts",
+   "weight": 6,
+   "prerequisites": [
+    "Divide-and-Conquer Sorts: Merge and Quick Sort"
+   ]
+  },
+  {
+   "name": "Hash Tables and Collision Resolution",
+   "weight": 7,
+   "prerequisites": [
+    "Asymptotic Complexity and Algorithm Analysis",
+    "Singly Linked Lists"
+   ]
+  },
+  {
+   "name": "Graphs, Representations, BFS, and DFS",
+   "weight": 8,
+   "prerequisites": [
+    "Stacks, Queues, and Deques",
+    "Trees and Binary Tree Traversals"
+   ]
+  },
+  {
+   "name": "Topological Sort, MST, and Shortest Paths",
+   "weight": 7,
+   "prerequisites": [
+    "Graphs, Representations, BFS, and DFS",
+    "Heaps and Priority Queues"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "DSA-001",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 1,
+   "stem": "According to Niklaus Wirth's well-known formulation cited in the introductory lecture, which two elements combine to form a computer program?",
+   "options": [
+    "Pointers and Virtual Tables",
+    "Compilers and Operating Systems",
+    "Algorithms and Data Structures",
+    "Loops and Conditional Statements"
+   ],
+   "correct_index": 2,
+   "explanation": "Wirth famously summarized software construction with the equation Algorithms + Data Structures = Programs. Both logic and data organization are essential together.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 6"
+  },
+  {
+   "id": "DSA-002",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 1,
+   "stem": "How does an Abstract Data Type (ADT) differ from a concrete data structure?",
+   "options": [
+    "An ADT specifies the data model and permitted operations independently of implementation, whereas a data structure provides a concrete memory layout and code.",
+    "An ADT always requires dynamic heap allocation, whereas a data structure lives only on the stack.",
+    "An ADT can only store primitive types such as int and char, whereas a data structure stores objects.",
+    "An ADT defines CPU instruction timings, whereas a data structure defines syntax rules."
+   ],
+   "correct_index": 0,
+   "explanation": "An ADT describes what operations a type supports and its logical rules without committing to arrays or linked nodes. A concrete data structure implements those operations using specific variables and algorithms.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 8-9"
+  },
+  {
+   "id": "DSA-003",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 1,
+   "stem": "In a C++ class definition, what default access specifier applies to members declared before any explicit public, private, or protected label?",
+   "options": [
+    "public",
+    "protected",
+    "private",
+    "friend"
+   ],
+   "correct_index": 2,
+   "explanation": "In C++, class members are private by default unless explicitly placed under public or protected. By contrast, struct members default to public.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 67"
+  },
+  {
+   "id": "DSA-004",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 2,
+   "stem": "What is the purpose of placing the const keyword at the end of a C++ member function signature, such as int getCapacity() const; in ArrayList?",
+   "options": [
+    "It guarantees the member function will not modify any non-static data members of the object on which it is called.",
+    "It prevents the caller from storing the return value in a non-const variable.",
+    "It forces the compiler to inline the function directly into the header file.",
+    "It allocates the return value in read-only heap memory."
+   ],
+   "correct_index": 0,
+   "explanation": "A const-qualified member function treats the implicit this pointer as pointing to a const object, so the compiler rejects attempts inside it to mutate member variables.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 72; Lab Tasks/Week 01/Lab 01 Tasks (Array List).pdf, page 2"
+  },
+  {
+   "id": "DSA-005",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 2,
+   "stem": "Which rule governs C++ constructors and destructors when designing container classes?",
+   "options": [
+    "Destructors must always be invoked manually with dot notation before an object leaves scope.",
+    "Both constructors and destructors must return bool to report allocation failure.",
+    "A destructor can be overloaded by parameter count, while constructors cannot be overloaded.",
+    "A class may overload constructors with different parameter lists, whereas a class can have only one destructor taking no parameters."
+   ],
+   "correct_index": 3,
+   "explanation": "C++ allows multiple overloaded constructors to initialize objects in different ways, but a class has at most one parameterless destructor named ~ClassName that runs automatically on destruction.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 80-86; Mid Semester Exams (02).jpg, Q1.2"
+  },
+  {
+   "id": "DSA-006",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 2,
+   "stem": "In the Lab 1 ArrayList, the initial capacity is 4 and resize() doubles capacity whenever size equals capacity. If 12 elements are appended starting from an empty list, how many resize operations occur and how many unused slots remain afterward?",
+   "options": [
+    "1 resize; 0 unused slots",
+    "2 resizes; 4 unused slots",
+    "3 resizes; 4 unused slots",
+    "2 resizes; 8 unused slots"
+   ],
+   "correct_index": 1,
+   "explanation": "Capacity starts at 4, doubles to 8 when the 5th element is inserted, and doubles to 16 when the 9th element is inserted, giving 2 resizes and 16 - 12 = 4 unused slots.",
+   "source": "Lab Tasks/Week 01/Lab 01 Tasks (Array List).pdf, pages 2-3"
+  },
+  {
+   "id": "DSA-007",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 2,
+   "stem": "In an array-backed list storing n elements, why does inserting a value at index 0 take O(n) time even when capacity does not need to grow?",
+   "options": [
+    "Because C++ arrays always trigger a heap reallocation on index 0 writes.",
+    "Because locating index 0 requires a linear scan from the end of the array.",
+    "Because all n existing elements must be shifted one position to the right to open index 0.",
+    "Because the compiler zeroes out every element before overwriting index 0."
+   ],
+   "correct_index": 2,
+   "explanation": "Contiguous arrays preserve index order, so making space at index 0 requires copying every existing element from index i-1 to i.",
+   "source": "Lab Tasks/Week 01/Lab 01 Tasks (Solution).docx.txt, lines 137-148; Slides/Week 02/Lecture 02.pdf, slide 39"
+  },
+  {
+   "id": "DSA-008",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 3,
+   "stem": "Look at ArrayList::clear() in Lab 1 which sets size = 0 without freeing or reallocating the underlying data buffer. What is an important consequence of this design?",
+   "options": [
+    "Existing elements remain logically invisible in O(1) time while keeping the allocated capacity ready for reuse without heap churn.",
+    "The array's capacity drops to 0, forcing a resize on the next insertion.",
+    "Subsequent add() calls immediately trigger a null-pointer dereference until the constructor runs again.",
+    "Every element previously stored in data is leaked permanently until the OS reboots."
+   ],
+   "correct_index": 0,
+   "explanation": "Resetting size to 0 hides old entries in constant time while retaining the existing dynamic buffer so future insertions avoid immediate new[]/delete[] overhead; the destructor still frees data[].",
+   "source": "Lab Tasks/Week 01/Lab 01 Tasks (Solution).docx.txt, lines 190-194"
+  },
+  {
+   "id": "DSA-009",
+   "topic": "ADTs, C++ OOP, and Arrays",
+   "difficulty": 3,
+   "stem": "In the Semester Project's custom Dynamic Array, resizing reallocates a 2x capacity buffer. Why does repeated PushBack maintain amortized O(1) cost per element rather than O(n) average cost?",
+   "options": [
+    "Because the OS extends heap blocks in place without ever copying elements.",
+    "Because doubling capacity makes expensive O(k) copies happen at exponentially growing intervals, so total copied elements over n pushes stay bounded by 2n.",
+    "Because placement-new skips constructor calls for all moved objects.",
+    "Because capacity is halved after every third insertion."
+   ],
+   "correct_index": 1,
+   "explanation": "Geometric 2x growth ensures that after copying k elements to grow to 2k, the next k insertions take O(1) each, summing the copy work across n appends to a geometric series bounded by O(n).",
+   "source": "Semester Project/Semester Project Report.docx.txt, lines 109-113"
+  },
+  {
+   "id": "DSA-010",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 1,
+   "stem": "In C++, what does the expression &x evaluate to when x is an ordinary int variable?",
+   "options": [
+    "The memory address of x",
+    "The value stored inside x multiplied by sizeof(int)",
+    "A bitwise complement of x",
+    "A null-terminated string holding x"
+   ],
+   "correct_index": 0,
+   "explanation": "When used as a unary prefix operator on a variable, & is the address-of operator and returns the memory address where that variable is stored.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 16"
+  },
+  {
+   "id": "DSA-011",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 1,
+   "stem": "How does a C++ reference variable differ from an ordinary pointer variable?",
+   "options": [
+    "A reference can be reassigned repeatedly to different objects and initialized to NULL.",
+    "A reference uses the -> operator to access primitive integers.",
+    "A reference always allocates a separate copy on the heap.",
+    "A reference must be initialized at declaration, cannot be null, and cannot be rebound to refer to a different object."
+   ],
+   "correct_index": 3,
+   "explanation": "A C++ reference acts like an alias (effectively a constant pointer that is automatically dereferenced): it must be bound when declared and always refers to that same target.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 29-30"
+  },
+  {
+   "id": "DSA-012",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 1,
+   "stem": "Which C++ operator pair correctly deallocates a single dynamically allocated integer and a dynamically allocated array of integers, respectively?",
+   "options": [
+    "free(p) for both single variables and arrays",
+    "delete p for a single integer and delete[] arr for an array",
+    "delete[] p for a single integer and delete arr for an array",
+    "remove p for a single integer and clear[] arr for an array"
+   ],
+   "correct_index": 1,
+   "explanation": "Memory allocated with new must be released with delete, whereas array blocks allocated with new[] must be released with delete[] to avoid undefined behavior or leaks.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 44-47"
+  },
+  {
+   "id": "DSA-013",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 1,
+   "stem": "Why must a void* pointer in C++ be explicitly cast to a concrete pointer type before dereferencing it?",
+   "options": [
+    "Because void* is always stored in read-only ROM.",
+    "Because void* holds a memory address without knowing the size or type of the object stored there.",
+    "Because void* can only hold stack addresses and not heap addresses.",
+    "Because dereferencing void* automatically converts integers to floating-point numbers."
+   ],
+   "correct_index": 1,
+   "explanation": "A void* pointer records an untyped address, so the compiler does not know how many bytes to read or how to interpret them until you cast it to a typed pointer.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 39"
+  },
+  {
+   "id": "DSA-014",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 2,
+   "stem": "Trace the C++ code: int x = 12, y = 20; int *p = &x, *q = &y; *p = *q + 3; p = q; *p = *p * 2; What are the values of x and y at the end?",
+   "options": [
+    "x = 46, y = 20",
+    "x = 23, y = 40",
+    "x = 23, y = 20",
+    "x = 12, y = 40"
+   ],
+   "correct_index": 1,
+   "explanation": "First *p = *q + 3 sets x = 20 + 3 = 23. Next p = q makes p point to y, so *p = *p * 2 doubles y to 40 while leaving x at 23.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slide 24"
+  },
+  {
+   "id": "DSA-015",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 2,
+   "stem": "Given int a = 8; int *ptr = &a; int &ref = a; *ptr = 14; ref += 6; what does a equal afterward?",
+   "options": [
+    "8",
+    "14",
+    "22",
+    "20"
+   ],
+   "correct_index": 3,
+   "explanation": "Both ptr and ref refer to the same variable a. Setting *ptr = 14 updates a to 14, and ref += 6 adds 6 to a, making a = 20.",
+   "source": "Mid Semester Exams (03).jpg, Q2.I(a)"
+  },
+  {
+   "id": "DSA-016",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 2,
+   "stem": "Given int m = 5, n = 9; const int *p = &m; which operation will fail to compile?",
+   "options": [
+    "*p = 12;",
+    "int k = *p;",
+    "p = &n;",
+    "p++;"
+   ],
+   "correct_index": 0,
+   "explanation": "const int *p declares a non-constant pointer to a constant integer, meaning p can be reassigned to &n or incremented, but modifying *p through p is forbidden.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 31-32; Mid Semester Exams (03).jpg, Q2.I(a)"
+  },
+  {
+   "id": "DSA-017",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 2,
+   "stem": "Why did creating a local array int numbers[1000000] inside a function in Lab 2 cause the program to crash before printing, whereas new int[1000000] succeeded?",
+   "options": [
+    "Local stack arrays cannot hold more than 65,535 elements by C++ syntax.",
+    "4 MB exceeds the typical thread stack limit causing stack overflow, whereas new[] allocates from the much larger heap.",
+    "Stack arrays are initialized asynchronously while heap arrays are synchronous.",
+    "The heap stores integers using 1 byte per element instead of 4 bytes."
+   ],
+   "correct_index": 1,
+   "explanation": "A 1,000,000-element int array occupies roughly 4 MB, which overflows the limited call-stack frame budget; dynamic heap allocation via new[] draws from general virtual memory/RAM.",
+   "source": "Lab Tasks/Week 02/Lab 02 Tasks (Soultion).docx.txt, lines 320-322; Slides/Week 01/Lecture 01.pdf, slides 54-56"
+  },
+  {
+   "id": "DSA-018",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 2,
+   "stem": "Assume sizeof(int) = 4 bytes and sizeof(int*) = 8 bytes. A jagged array has 6 dynamically allocated rows of lengths 5, 10, 15, 20, 25, and 30 ints, stored via int* rows[6]. How many total bytes (row pointers plus data) does it request compared to a rectangular int matrix[6][30]?",
+   "options": [
+    "420 bytes vs. 720 bytes (saves 300 bytes)",
+    "468 bytes vs. 480 bytes (saves 12 bytes)",
+    "520 bytes vs. 640 bytes (saves 120 bytes)",
+    "468 bytes vs. 720 bytes (saves 252 bytes)"
+   ],
+   "correct_index": 3,
+   "explanation": "The jagged array stores 5+10+15+20+25+30 = 105 ints = 420 bytes plus 6 * 8 = 48 pointer bytes = 468 bytes, whereas int[6][30] takes 180 * 4 = 720 bytes, saving 252 bytes.",
+   "source": "Lab Tasks/Week 02/Lab 02 Tasks (Implementation of Pointers & Dynamic Memory Allocation).pdf, pages 3-4"
+  },
+  {
+   "id": "DSA-019",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 3,
+   "stem": "In Lab 2, a loop calls a function 1,000 times that executes int* data = new int[100000]; without freeing it. Which statement explains why process memory climbs continuously and why std::vector or std::unique_ptr prevents this safely?",
+   "options": [
+    "Pointers on the stack are never popped when functions return; vector and unique_ptr avoid using the stack.",
+    "The local pointer data goes out of scope each call while the 400 KB heap block stays reserved; RAII destructors in vector and unique_ptr release it automatically even on exceptions or early returns.",
+    "The heap overwrites adjacent stack variables each call; vector and unique_ptr disable heap fragmentation.",
+    "C++ garbage-collects raw arrays only at program exit, whereas unique_ptr invokes delete every 10 calls."
+   ],
+   "correct_index": 1,
+   "explanation": "Losing the local pointer at function return orphans each heap allocation, leaking roughly 400 MB over 1,000 calls. RAII wrappers tie heap deallocation deterministically to object lifetime.",
+   "source": "Lab Tasks/Week 02/Lab 02 Tasks (Soultion).docx.txt, lines 638-653"
+  },
+  {
+   "id": "DSA-020",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 3,
+   "stem": "Consider a function int* alloc(int n) returning new int[n]. In main(), someone writes: int* p = alloc(4); p = alloc(8); delete p; What TWO distinct memory-management bugs exist here?",
+   "options": [
+    "A stack overflow on alloc(8) and a dangling reference inside alloc().",
+    "A memory leak when reassigning p to alloc(8) without freeing alloc(4), and mismatched scalar delete p instead of delete[] p.",
+    "Double deletion of alloc(4) and out-of-bounds write inside alloc(8).",
+    "Returning a local stack pointer from alloc() and casting void* implicitly."
+   ],
+   "correct_index": 1,
+   "explanation": "Overwriting p leaks the first 4-element heap array, and freeing an array allocated with new[] using scalar delete rather than delete[] violates C++ deallocation rules.",
+   "source": "Mid Semester Exams (03).jpg & (04).jpg, Q2.I(b)"
+  },
+  {
+   "id": "DSA-021",
+   "topic": "Pointers, References, and Dynamic Memory",
+   "difficulty": 3,
+   "stem": "If a C++ character array char word[] = {'D', 'S', 'A'}; is passed to cout << word without an explicit null terminator '\\0', what bug occurs?",
+   "options": [
+    "cout prints past the end of word into adjacent memory until it happens to encounter a 0 byte.",
+    "A compile-time error because single quotes cannot initialize char arrays.",
+    "cout truncates the output to only the first character 'D'.",
+    "The array automatically converts to a std::string of length 3."
+   ],
+   "correct_index": 0,
+   "explanation": "C-style string output reads sequential characters starting from the base address until it encounters a null terminator '\\0'; omitting it causes out-of-bounds reads.",
+   "source": "Slides/Week 01/Lecture 01.pdf, slides 37-38"
+  },
+  {
+   "id": "DSA-022",
+   "topic": "Singly Linked Lists",
+   "difficulty": 1,
+   "stem": "What are the two mandatory fields inside a basic Singly Linked List node?",
+   "options": [
+    "A hash key and a bucket index",
+    "A previous pointer and a parent pointer",
+    "An array capacity integer and a size integer",
+    "A data payload and a pointer to the next node"
+   ],
+   "correct_index": 3,
+   "explanation": "Each node in a singly linked list stores its value alongside a next pointer referencing the successor node (or nullptr at the end).",
+   "source": "Lab Tasks/Week 03/Lab 03 Tasks (Implementing Linked List Operations).pdf, page 2"
+  },
+  {
+   "id": "DSA-023",
+   "topic": "Singly Linked Lists",
+   "difficulty": 1,
+   "stem": "If a singly linked list maintains only a head pointer (and no tail pointer), what is the time complexity to insert a new node at the very beginning vs. at the very end of an n-node list?",
+   "options": [
+    "O(n) at beginning, O(1) at end",
+    "O(1) at both ends",
+    "O(1) at beginning, O(n) at end",
+    "O(log n) at beginning, O(n) at end"
+   ],
+   "correct_index": 2,
+   "explanation": "Prepending at head takes O(1) pointer updates, whereas appending at the end without a tail pointer requires traversing all n nodes to locate the last node whose next is nullptr.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 39, 53-62"
+  },
+  {
+   "id": "DSA-024",
+   "topic": "Singly Linked Lists",
+   "difficulty": 1,
+   "stem": "Why can you NOT perform binary search in O(log n) time on a sorted singly linked list?",
+   "options": [
+    "Linked list nodes cannot store comparable numeric keys.",
+    "Singly linked lists always reject duplicate values.",
+    "Linked lists lack O(1) random index access, so jumping to the middle node takes O(n) pointer hops.",
+    "Binary search requires doubly linked pointers at every node."
+   ],
+   "correct_index": 2,
+   "explanation": "Even though nodes are logically ordered, finding the middle element requires traversing sequentially from head, making lookup O(n) rather than O(log n).",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 39-40"
+  },
+  {
+   "id": "DSA-025",
+   "topic": "Singly Linked Lists",
+   "difficulty": 2,
+   "stem": "Starting from an empty 0-indexed singly linked list, execute: insertAtHead(10), insertAtTail(30), insertAtHead(5), insertAtIndex(2, 20), deleteAtIndex(1). What is the resulting list order from head to tail?",
+   "options": [
+    "5 -> 10 -> 20 -> 30",
+    "10 -> 20 -> 30",
+    "5 -> 20 -> 30",
+    "5 -> 20 -> 10 -> 30"
+   ],
+   "correct_index": 2,
+   "explanation": "After the first three calls the list is [5, 10, 30]; inserting 20 at index 2 yields [5, 10, 20, 30]; deleting index 1 (value 10) leaves [5, 20, 30].",
+   "source": "Lab Tasks/Week 03/Lab 03 Tasks (Solution).docx.txt, lines 269-428; Assignments/Assignment 01 (Problem).pdf"
+  },
+  {
+   "id": "DSA-026",
+   "topic": "Singly Linked Lists",
+   "difficulty": 2,
+   "stem": "When reversing a singly linked list in place using three pointers (newHead = nullptr, head, tmpNext), why must tmpNext = head->next be saved before assigning head->next = newHead?",
+   "options": [
+    "To prevent C++ from calling the Node destructor automatically.",
+    "Because overwriting head->next first would lose the pointer to the rest of the original list.",
+    "Because tmpNext is needed to update the tail pointer on the final node.",
+    "To preserve sorted order during reversal."
+   ],
+   "correct_index": 1,
+   "explanation": "Redirecting head->next to newHead destroys the forward link to the next unreversed node unless that address was stored first in tmpNext.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 44-49"
+  },
+  {
+   "id": "DSA-027",
+   "topic": "Singly Linked Lists",
+   "difficulty": 2,
+   "stem": "During an iterative 3-pointer reversal of [11, 22, 33, 44] starting with newHead = nullptr, what are the lists headed by newHead and head after exactly 2 loop iterations?",
+   "options": [
+    "newHead: 11 -> 22; head: 33 -> 44",
+    "newHead: 22 -> 33; head: 11 -> 44",
+    "newHead: 44 -> 33; head: 22 -> 11",
+    "newHead: 22 -> 11; head: 33 -> 44"
+   ],
+   "correct_index": 3,
+   "explanation": "Iteration 1 detaches 11 so newHead is [11] and head is [22, 33, 44]. Iteration 2 prepends 22 onto newHead giving [22, 11] while head advances to [33, 44].",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 45-49"
+  },
+  {
+   "id": "DSA-028",
+   "topic": "Singly Linked Lists",
+   "difficulty": 2,
+   "stem": "In a Singly Linked List deletion function deleteNode(val), why do we check head->value == val as a special case before running the prev/current traversal loop?",
+   "options": [
+    "Because head->next is always nullptr when the list has multiple nodes.",
+    "Because the first node is always stored on the stack rather than the heap.",
+    "Because deleting the head node changes the data type of the list.",
+    "Because the first node has no predecessor node whose next pointer can be relinked; instead head itself must advance to head->next."
+   ],
+   "correct_index": 3,
+   "explanation": "Deleting a middle or last node updates prev->next = current->next, whereas removing the head node requires updating head itself before freeing the old first node.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 29-33; Lab Tasks/Week 03/Lab 03 Tasks (Solution).docx.txt, lines 404-427"
+  },
+  {
+   "id": "DSA-029",
+   "topic": "Singly Linked Lists",
+   "difficulty": 2,
+   "stem": "In the hospital waiting-room system of Lab 3 (which allows emergency patients at the front and normal patients at the end using a singly linked list with head), which operation can reuse the exact same list logic for adding an emergency arrival?",
+   "options": [
+    "insertAtTail",
+    "deleteLastNode",
+    "insertAtHead",
+    "searchPatient"
+   ],
+   "correct_index": 2,
+   "explanation": "Emergency patients are placed at the very front so they are served next, which is an O(1) insertAtHead operation pointing newNode->next to head and updating head.",
+   "source": "Lab Tasks/Week 03/Lab 03 Tasks (Implementing Linked List Operations).pdf, page 4"
+  },
+  {
+   "id": "DSA-030",
+   "topic": "Singly Linked Lists",
+   "difficulty": 3,
+   "stem": "Suppose a singly linked list maintains both head and tail pointers. Even with a tail pointer, why does deleteFromTail() still require O(n) time?",
+   "options": [
+    "Because freeing tail takes O(n) time in C++.",
+    "Because tail lacks a pointer to its predecessor, so finding the second-to-last node to become the new tail requires traversing from head.",
+    "Because deleting tail requires shifting all node values one slot right.",
+    "Because head must be set to nullptr whenever tail is removed."
+   ],
+   "correct_index": 1,
+   "explanation": "To unlink the last node and set the new tail's next pointer to nullptr, you need the node right before tail, which in a singly linked list can only be reached by scanning from head.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 62-66"
+  },
+  {
+   "id": "DSA-031",
+   "topic": "Singly Linked Lists",
+   "difficulty": 3,
+   "stem": "When deleting the ONLY node in a singly linked list that stores both head and tail pointers, what must happen to avoid a dangling pointer?",
+   "options": [
+    "Only head is set to nullptr; tail stays pointing to the freed node.",
+    "Only tail->next is set to head.",
+    "Both head and tail must be set to nullptr before or after deleting the node.",
+    "A dummy sentinel node must be allocated immediately."
+   ],
+   "correct_index": 2,
+   "explanation": "When the sole node is both head and tail, deleting it without resetting both pointers to nullptr leaves a dangling pointer that crashes subsequent operations.",
+   "source": "Slides/Week 02/Lecture 02.pdf, slides 62-66"
+  },
+  {
+   "id": "DSA-032",
+   "topic": "Singly Linked Lists",
+   "difficulty": 3,
+   "stem": "In a list destructor or clearList(Node*& head) loop, why is storing Node* temp = head; before head = head->next; mandatory before calling delete?",
+   "options": [
+    "Because calling delete head first and then reading head = head->next invokes undefined behavior by dereferencing freed memory.",
+    "Because C++ forbids calling delete on a pointer passed by reference.",
+    "Because delete only frees head->value and leaves head->next intact.",
+    "Because head = head->next runs in O(n) unless copied to temp."
+   ],
+   "correct_index": 0,
+   "explanation": "Once delete frees a node, accessing its next field reads deallocated memory; advancing head using a saved temp pointer avoids use-after-free bugs.",
+   "source": "Lab Tasks/Week 03/Lab 03 Tasks (Solution).docx.txt, lines 442-451"
+  },
+  {
+   "id": "DSA-033",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 1,
+   "stem": "What extra link does each node in a Doubly Linked List store compared to a Singly Linked List node?",
+   "options": [
+    "A pointer to the middle node",
+    "An integer depth field",
+    "A copy of the list tail pointer",
+    "A prev pointer referencing the preceding node"
+   ],
+   "correct_index": 3,
+   "explanation": "Each doubly linked list node stores both next and prev pointers, allowing bidirectional traversal and O(1) deletion given a direct node pointer.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 3-5"
+  },
+  {
+   "id": "DSA-034",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 1,
+   "stem": "In a Circular Singly Linked List represented solely by a single tail pointer (no separate head pointer), how is the first (head) node accessed in O(1) time?",
+   "options": [
+    "Via tail->next",
+    "Via tail->prev",
+    "By scanning backward until nullptr",
+    "By indexing tail[0]"
+   ],
+   "correct_index": 0,
+   "explanation": "Because the last node's next link points back to the first node, maintaining only tail provides O(1) access to both the end (tail) and the front (tail->next).",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 18; Mid Semester Exams (05).jpg, Q2.II(b)"
+  },
+  {
+   "id": "DSA-035",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 1,
+   "stem": "Which real-world scenario from Lab 4 and Lecture 3 naturally matches a Circular Linked List?",
+   "options": [
+    "Evaluating balanced parentheses in arithmetic expressions",
+    "Undo/redo stacks strictly limited to binary trees",
+    "Static lookup tables indexed by hash codes",
+    "Round-robin CPU process scheduling cycling continuously across active processes"
+   ],
+   "correct_index": 3,
+   "explanation": "Round-robin scheduling gives each process a time quantum in cyclic order, returning smoothly from the last process back to the first without hitting NULL.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 17; Lab Tasks/Week 04/Lab 04 Tasks (Doubly & Circular Linked Lists).pdf, page 3"
+  },
+  {
+   "id": "DSA-036",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 2,
+   "stem": "In a Doubly Linked List with head and tail pointers, Node constructor Node(int val, Node* n = nullptr, Node* p = nullptr), how do you append a node when tail != nullptr?",
+   "options": [
+    "head = new Node(val, head, tail); tail = head;",
+    "tail = new Node(val, tail, nullptr); tail->next->prev = tail;",
+    "tail->next = new Node(val, tail, nullptr); tail = tail->next;",
+    "tail = new Node(val, nullptr, tail); tail->prev->next = tail;"
+   ],
+   "correct_index": 3,
+   "explanation": "Passing next=nullptr and prev=old tail links the new node backward to the old tail, updates tail to the new node, and then updates old tail's next (now tail->prev->next) to the new tail.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 7-9; Mid Semester Exams (04).jpg, Q2.II(a)"
+  },
+  {
+   "id": "DSA-037",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 2,
+   "stem": "When inserting a new node N after an existing middle node A (whose current successor is B) in a Doubly Linked List, how many pointer fields among A, B, and N must be updated?",
+   "options": [
+    "2 pointer fields",
+    "3 pointer fields",
+    "4 pointer fields",
+    "6 pointer fields"
+   ],
+   "correct_index": 2,
+   "explanation": "Four pointers change: N->next = B, N->prev = A, A->next = N, and B->prev = N.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 10-12"
+  },
+  {
+   "id": "DSA-038",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 2,
+   "stem": "Four processes P1(5s), P2(4s), P3(3s), P4(6s) enter a circular round-robin scheduler (Lab 4 Task 2) in that order with time quantum q = 2s. In what order do the processes finish execution?",
+   "options": [
+    "P3, P2, P1, P4",
+    "P2, P3, P1, P4",
+    "P2, P1, P3, P4",
+    "P1, P2, P3, P4"
+   ],
+   "correct_index": 1,
+   "explanation": "Round 1 leaves P1=3, P2=2, P3=1, P4=4. Round 2 runs P1(leaves 1), finishes P2 on tick 6, finishes P3 on tick 7, reduces P4=2; Round 3 finishes P1 on tick 9 and P4 on tick 10, so completion order is P2, P3, P1, P4.",
+   "source": "Lab Tasks/Week 04/Lab 04 Tasks (Solution).docx.txt, lines 250-307"
+  },
+  {
+   "id": "DSA-039",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 2,
+   "stem": "In Lab 4 Task 1's BrowserHistory doubly linked list, when the user navigates back two pages and then calls visitPage(newUrl), what must happen to any nodes after current?",
+   "options": [
+    "They are deleted and unlinked so forward history is discarded cleanly without leaking memory.",
+    "They are kept and appended after newUrl.",
+    "They are moved before head.",
+    "They are converted into a circular tail loop."
+   ],
+   "correct_index": 0,
+   "explanation": "Visiting a new page after going back invalidates the old forward branch, so nodes reachable from current->next must be deleted and current->next updated to the new page.",
+   "source": "Lab Tasks/Week 04/Lab 04 Tasks (Doubly & Circular Linked Lists).pdf, pages 2-3"
+  },
+  {
+   "id": "DSA-040",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 3,
+   "stem": "Why did a student's CircList::displayList() using while (temp->next != tail) fail on a circular singly linked list that keeps only tail?",
+   "options": [
+    "Because circular lists cannot use while loops, only recursion.",
+    "Because temp->next is always nullptr in a circular list.",
+    "Because it stops before printing tail (and the node whose next is tail) and crashes when the list has 1 node or skips elements; a do-while starting at tail->next until back at tail->next prints all nodes once.",
+    "Because tail points to the node before head rather than the last node."
+   ],
+   "correct_index": 2,
+   "explanation": "Starting at temp = tail->next and looping while (temp->next != tail) skips the last two nodes (or loops infinitely on a 1-node list); using do { ... temp = temp->next; } while (temp != tail->next) visits every node exactly once.",
+   "source": "Mid Semester Exams (05).jpg, Q2.II(b); Lab Tasks/Week 04/Lab 04 Tasks (Solution).docx.txt, lines 241-247"
+  },
+  {
+   "id": "DSA-041",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 3,
+   "stem": "When unlinking a middle node X from a Doubly Linked List given only the pointer X (neither head nor tail), why can removal complete in O(1) time without searching?",
+   "options": [
+    "Because X shifts subsequent values backward using memcpy.",
+    "Because X already holds direct pointers to both its predecessor (X->prev) and successor (X->next), letting us set X->prev->next = X->next and X->next->prev = X->prev immediately.",
+    "Because doubly linked lists hash node addresses in a table.",
+    "Because X->next->prev always equals head."
+   ],
+   "correct_index": 1,
+   "explanation": "Unlike a singly linked list where finding the predecessor takes O(n), X->prev gives O(1) access to the preceding node so both neighbor links update in constant time.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 13-16; Semester Project/Semester Project Report.docx.txt, line 162"
+  },
+  {
+   "id": "DSA-042",
+   "topic": "Doubly, Circular, and Specialized Linked Lists",
+   "difficulty": 3,
+   "stem": "In Lecture 3, when managing data grouped across a fixed number of categories where each category receives an unpredictable number of items (such as job listings by category), which hybrid structure is recommended?",
+   "options": [
+    "A linked list of fixed-size static matrices",
+    "A stack of queues resized linearly",
+    "A circular singly linked list with no pointers",
+    "An Array of Linked Lists, giving O(1) category lookup by index and dynamic per-category growth"
+   ],
+   "correct_index": 3,
+   "explanation": "An array of linked list heads uses O(1) array indexing for the fixed categories while each category's linked list grows dynamically without wasted slots.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 23-24"
+  },
+  {
+   "id": "DSA-043",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 1,
+   "stem": "Which component MUST every valid recursive function include to avoid infinite recursion?",
+   "options": [
+    "A base case that returns directly without making further recursive calls",
+    "A global loop counter",
+    "At least two pointer parameters",
+    "A void return type"
+   ],
+   "correct_index": 0,
+   "explanation": "A base case halts the chain of recursive calls once the problem reaches a trivial instance, allowing stack frames to unwind back to the caller.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 29-30; Mid Semester Exams (02).jpg, Q1.5"
+  },
+  {
+   "id": "DSA-044",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 1,
+   "stem": "When a recursive function invokes itself, what runtime memory region stores each pending call's parameters, local variables, and return address?",
+   "options": [
+    "The free-list heap segment",
+    "The call stack (activation records / stack frames)",
+    "The CPU instruction cache only",
+    "A circular queue managed by the linker"
+   ],
+   "correct_index": 1,
+   "explanation": "Each active function call pushes an activation record onto the runtime call stack in LIFO order and pops it when that call returns.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 31-35; Slides/Week 04/Lecture 04.pdf, slides 26-29"
+  },
+  {
+   "id": "DSA-045",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 1,
+   "stem": "What is the primary cause of the poor O(2^n) runtime of the naive recursive Fibonacci function fib(n) = fib(n-1) + fib(n-2)?",
+   "options": [
+    "Integer division inside the base case",
+    "Exponentially repeated recomputation of identical smaller subproblems such as fib(2) and fib(1)",
+    "Passing arrays by value on every call",
+    "Dynamic heap fragmentation during return"
+   ],
+   "correct_index": 1,
+   "explanation": "Naive Fibonacci expands two branches per step and solves the same overlapping subproblems (for example, fib(2) three separate times during fib(5)) over and over.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 36-38; Slides/Week 06/Lecture 06.pdf, slide 29"
+  },
+  {
+   "id": "DSA-046",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 2,
+   "stem": "For the naive recursive Fibonacci function where fib(0) = 0 and fib(1) = 1, how many total calls to fib (including fib(5) itself) occur when evaluating fib(5)?",
+   "options": [
+    "9 calls",
+    "13 calls",
+    "15 calls",
+    "31 calls"
+   ],
+   "correct_index": 2,
+   "explanation": "Expanding fib(5) yields a recursion tree with calls: 1x fib(5), 1x fib(4), 2x fib(3), 3x fib(2), 5x fib(1), and 3x fib(0), totaling 15 function calls.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slide 38"
+  },
+  {
+   "id": "DSA-047",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 2,
+   "stem": "Consider recursive fast exponentiation: power(x, n) returns 1 if n == 0, power(x*x, n/2) if n is even, and x * power(x*x, n/2) if n is odd (integer division). How many total calls to power occur for power(2, 13)?",
+   "options": [
+    "4 calls",
+    "5 calls",
+    "13 calls",
+    "14 calls"
+   ],
+   "correct_index": 1,
+   "explanation": "The exponent halves at each step: n = 13 -> 6 -> 3 -> 1 -> 0, making 5 calls total and yielding O(log n) time.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slides 33-34"
+  },
+  {
+   "id": "DSA-048",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 2,
+   "stem": "Consider void h(int n) { if (n > 0) { h(n - 1); print(n); h(n - 1); } }. When h(3) is called, how many total calls to h occur (including h(3)) and what sequence is printed?",
+   "options": [
+    "7 calls; prints 1 2 3 1 2 3",
+    "8 calls; prints 1 2 1 3 2 1",
+    "15 calls; prints 3 2 1 2 3 1 2",
+    "15 calls; prints 1 2 1 3 1 2 1"
+   ],
+   "correct_index": 3,
+   "explanation": "h(n) forms a binary call tree of height n+1, making 2^(3+1) - 1 = 15 calls (including base cases n=0) and printing an inorder-like sequence: 1 2 1 3 1 2 1.",
+   "source": "Mid Semester Exams (03).jpg, Q1.15"
+  },
+  {
+   "id": "DSA-049",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 2,
+   "stem": "In Lab 4 Task 3, a FileSystemNode represents either a FILE (with byte size) or a FOLDER (with children vector). A root folder contains folder Docs (files 450 KB, 850 KB, and subfolder Sub with file 200 KB) and folder Pics (file 1200 KB). What does recursive calculateSize(root) return?",
+   "options": [
+    "1500 KB",
+    "2500 KB",
+    "2900 KB",
+    "2700 KB"
+   ],
+   "correct_index": 3,
+   "explanation": "The base case returns each file's size; Sub returns 200, Docs returns 450 + 850 + 200 = 1500, Pics returns 1200, and root returns 1500 + 1200 = 2700 KB.",
+   "source": "Lab Tasks/Week 04/Lab 04 Tasks (Solution).docx.txt, lines 357-409"
+  },
+  {
+   "id": "DSA-050",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 3,
+   "stem": "For void h(int n) { if (n > 0) { h(n - 1); print(n); h(n - 1); } }, how many total calls occur for h(4), and what is the 6th integer printed?",
+   "options": [
+    "31 calls; 6th value is 2",
+    "31 calls; 6th value is 1",
+    "16 calls; 6th value is 3",
+    "30 calls; 6th value is 4"
+   ],
+   "correct_index": 0,
+   "explanation": "Total calls equal 2^(4+1) - 1 = 31. The output sequence begins 1, 2, 1, 3, 1, 2, ..., so the 6th printed number is 2.",
+   "source": "Mid Semester Exams (03).jpg, Q1.15"
+  },
+  {
+   "id": "DSA-051",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 3,
+   "stem": "Lecture 6 warns about a subtle performance pitfall when writing recursive power as return (n % 2 == 0) ? powBad(x, n/2) * powBad(x, n/2) : x * powBad(x, n/2) * powBad(x, n/2). What is the asymptotic time complexity of powBad(x, n)?",
+   "options": [
+    "O(log n), because the exponent divides by 2 at each level",
+    "O(n), because making two identical recursive calls at every level turns the tree into roughly n leaves",
+    "O(n log n), because each level takes linear multiplication time",
+    "O(2^n), because there are two branches regardless of base cases"
+   ],
+   "correct_index": 1,
+   "explanation": "Solving T(n) = 2*T(n/2) + O(1) expands to 2^(log2 n) = n leaf calls, completely losing the speedup unless the half-result is stored once or x*x is passed.",
+   "source": "Slides/Week 06/Lecture 06.pdf, slides 32-34"
+  },
+  {
+   "id": "DSA-052",
+   "topic": "Recursion and Runtime Stack Frames",
+   "difficulty": 3,
+   "stem": "When comparing recursion against an explicit iterative loop for computing a problem such as factorial or power, which trade-off accurately reflects how C++ executes both?",
+   "options": [
+    "Recursion always uses O(1) extra space due to automatic compiler heap allocation, whereas iteration uses O(n) space.",
+    "Recursion avoids creating local variables inside stack frames.",
+    "Iteration is incapable of expressing tree or folder-hierarchy traversals even with an explicit stack.",
+    "Recursion often yields cleaner divide-and-conquer code, but each pending frame consumes call-stack space and call overhead, risking stack overflow on deep inputs."
+   ],
+   "correct_index": 3,
+   "explanation": "Recursive calls allocate activation records on the runtime stack until hitting the base case, giving higher memory and function-call overhead than an equivalent loop.",
+   "source": "Slides/Week 03/Lecture 03.pdf, slides 41-48"
+  },
+  {
+   "id": "DSA-053",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 1,
+   "stem": "Which discipline governs insertion and removal in a Stack ADT?",
+   "options": [
+    "First-In, First-Out (FIFO)",
+    "Highest-Priority-First",
+    "Last-In, First-Out (LIFO)",
+    "Random Indexed Retrieval"
+   ],
+   "correct_index": 2,
+   "explanation": "A Stack inserts (push) and removes (pop) items from the same end (top), so the most recently pushed item is removed first.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 3-5"
+  },
+  {
+   "id": "DSA-054",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 1,
+   "stem": "In a standard array-based Stack where top is initialized to -1 for an empty stack of capacity MAX, what happens when push(x) runs cleanly?",
+   "options": [
+    "top is decremented and x is placed at arr[MAX - 1]",
+    "x is stored at arr[0] and all existing elements shift right",
+    "top is incremented first and x is stored at arr[top]",
+    "arr[top] is read and then top is incremented"
+   ],
+   "correct_index": 2,
+   "explanation": "With top = -1 denoting empty, a non-full push increments top (++top) to the next free index and assigns arr[top] = x.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 7-9"
+  },
+  {
+   "id": "DSA-055",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 1,
+   "stem": "In a standard Queue ADT, at which ends do enqueue and dequeue take place?",
+   "options": [
+    "Both enqueue and dequeue happen at the front.",
+    "Enqueue inserts at the front and dequeue removes from the rear.",
+    "Enqueue inserts at the rear and dequeue removes from the front.",
+    "Both enqueue and dequeue happen at the middle index."
+   ],
+   "correct_index": 2,
+   "explanation": "A Queue preserves First-In, First-Out arrival order by appending new elements at the rear and removing the oldest element from the front.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 31-33; Lab Tasks/Week 05/Lab 05 Tasks (Stacks & Queues).pdf, page 4"
+  },
+  {
+   "id": "DSA-056",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 1,
+   "stem": "What distinguishes a Double-Ended Queue (Deque) from a standard FIFO Queue?",
+   "options": [
+    "A Deque automatically sorts elements by key on every insertion.",
+    "A Deque stores only boolean priority flags.",
+    "A Deque doubles capacity only after dequeue.",
+    "A Deque supports insertion and deletion at both the front and the rear ends."
+   ],
+   "correct_index": 3,
+   "explanation": "A Deque generalizes stacks and queues by allowing insertFront, insertRear, deleteFront, and deleteRear operations.",
+   "source": "Slides/Week 05/Lecture 05.pdf, slide 20; Lab Tasks/Week 06/Lab 06 Tasks (Priority & Double Deques).pdf, pages 2-3"
+  },
+  {
+   "id": "DSA-057",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 2,
+   "stem": "Consider a Circular Queue of SIZE = 5 initialized with front = -1 and rear = -1 (using wraparound rear = (rear + 1) % SIZE and front = (front + 1) % SIZE). Execute: enqueue(15), enqueue(25), enqueue(35), dequeue(), enqueue(45), enqueue(55), enqueue(65), dequeue(), enqueue(75). What are front, rear, and items[0..4] afterward?",
+   "options": [
+    "front = 1, rear = 0; items = [65, 25, 35, 45, 55]",
+    "front = 3, rear = 1; items = [65, 75, 15, 45, 55]",
+    "front = 2, rear = 1; items = [75, 65, 35, 45, 55]",
+    "front = 2, rear = 1; items = [65, 75, 35, 45, 55]"
+   ],
+   "correct_index": 3,
+   "explanation": "The first three enqueues put 15, 25, 35 at indices 0..2; dequeue moves front to 1; enqueuing 45, 55, 65 places them at 3, 4, 0; second dequeue moves front to 2 (returning 25); enqueuing 75 places it at index 1, leaving front=2, rear=1 and items=[65, 75, 35, 45, 55].",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 43-50; Mid Semester Exams (05).jpg & (06).jpg, Q3(a)"
+  },
+  {
+   "id": "DSA-058",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 2,
+   "stem": "Suppose the integers 1, 2, 3, 4 are pushed onto an initially empty Stack in strictly increasing order, with pop operations permitted at any moment. Which output sequence is IMPOSSIBLE to obtain?",
+   "options": [
+    "2, 4, 3, 1",
+    "1, 4, 2, 3",
+    "3, 2, 4, 1",
+    "4, 3, 2, 1"
+   ],
+   "correct_index": 1,
+   "explanation": "To print 1 first we push and pop 1; to print 4 next we must push 2, 3, and 4, leaving 3 on top of 2 in the stack, so 3 must be popped before 2 (making 1, 4, 2, 3 impossible).",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 5-12"
+  },
+  {
+   "id": "DSA-059",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 2,
+   "stem": "When implementing a Stack using a Singly Linked List with only a top (head) pointer, why are push() and pop() placed at the head rather than at the tail of the list?",
+   "options": [
+    "Because head insertion keeps elements sorted.",
+    "Because singly linked list nodes cannot store values at the tail.",
+    "Because popping from head automatically frees the entire list.",
+    "Because inserting and deleting at the head run in O(1) without needing a predecessor pointer when popping."
+   ],
+   "correct_index": 3,
+   "explanation": "Both push and pop at the head require updating only top = newNode or top = top->next in O(1) time, whereas popping the tail requires O(n) traversal to find the preceding node.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 13-16"
+  },
+  {
+   "id": "DSA-060",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 2,
+   "stem": "In Lab 6 Task 1's array-backed circular Deque of capacity MAX_SIZE = 6, why does deleteRear() compute rear = (rear - 1 + MAX_SIZE) % MAX_SIZE instead of simply (rear - 1) % MAX_SIZE?",
+   "options": [
+    "To skip slot 0 when traversing backward",
+    "To double the capacity before deleting",
+    "To avoid negative indices in C++ modulo when rear wraps backward past 0",
+    "To swap front and rear automatically"
+   ],
+   "correct_index": 2,
+   "explanation": "In C++, (-1) % 6 evaluates to -1 rather than 5; adding MAX_SIZE before taking % MAX_SIZE ensures rear wraps cleanly from index 0 to index MAX_SIZE - 1.",
+   "source": "Lab Tasks/Week 06/Lab 06 Tasks (Solution).docx.txt, lines 128-140"
+  },
+  {
+   "id": "DSA-061",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 2,
+   "stem": "In Lab 6 Task 2's Priority Queue (larger number = higher priority, FIFO order preserved for ties), passengers arrive in order: Ali(2), Sara(5), Ahmed(3), Hina(5), Usman(1), Fatima(4). What is the exact boarding order?",
+   "options": [
+    "Hina, Sara, Fatima, Ahmed, Ali, Usman",
+    "Usman, Ali, Ahmed, Fatima, Sara, Hina",
+    "Sara, Fatima, Hina, Ahmed, Ali, Usman",
+    "Sara, Hina, Fatima, Ahmed, Ali, Usman"
+   ],
+   "correct_index": 3,
+   "explanation": "Highest priority 5 boards first, with Sara ahead of Hina by arrival order; then priority 4 (Fatima), 3 (Ahmed), 2 (Ali), and 1 (Usman).",
+   "source": "Slides/Week 05/Lecture 05.pdf, slide 18; Lab Tasks/Week 06/Lab 06 Tasks (Solution).docx.txt, lines 216-284"
+  },
+  {
+   "id": "DSA-062",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 3,
+   "stem": "In a linear (non-circular) array Queue that advances front++ on dequeue and checks isFull() with (rear == MAX_SIZE - 1), as in Lab 5 Task 2, what limitation arises after MAX_SIZE enqueues and dequeues?",
+   "options": [
+    "The queue reports Queue Overflow when rear reaches MAX_SIZE - 1 even though freed slots at indices 0..front-1 are empty.",
+    "isEmpty() falsely returns false even when all elements are dequeued.",
+    "dequeue() returns the most recently enqueued element instead of the oldest.",
+    "Every enqueue shifts all items left in O(n) time."
+   ],
+   "correct_index": 0,
+   "explanation": "Sliding front and rear linearly without shifting or circular wraparound permanently abandons slots before front, causing false fullness once rear hits MAX_SIZE - 1.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 37-42; Lab Tasks/Week 05/Lab 05 Tasks (Solution).docx.txt, lines 327-350"
+  },
+  {
+   "id": "DSA-063",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 3,
+   "stem": "Why did a buggy bracket-matching function bool isBalanced(string expr) fail when it pushed opening brackets onto stack<char> and immediately set balanced = true upon seeing any closing bracket?",
+   "options": [
+    "It never checked whether the stack was empty before popping, whether the popped opening bracket matched the closing bracket type (e.g., '(' vs. ']'), or whether unclosed opening brackets remained on the stack at the end.",
+    "Stacks cannot store char values in C++.",
+    "Closing brackets should be pushed first and opening brackets popped.",
+    "It ran in O(n^2) instead of O(n)."
+   ],
+   "correct_index": 0,
+   "explanation": "Correct bracket balancing requires pushing openers, verifying !st.empty() and exact pair matching on each closer before popping, and returning st.empty() after scanning the entire string.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 18-20; Mid Semester Exams (06).jpg, Q3(b)"
+  },
+  {
+   "id": "DSA-064",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 3,
+   "stem": "In the Semester Project's winsock networking layer, why was a fixed-capacity Circular Queue chosen over a growing Linked List Queue for storing the last 16 UDP world snapshots?",
+   "options": [
+    "A Circular Queue automatically sorts snapshots by PlayerId in O(1).",
+    "A Circular Queue provides bounded O(K) memory and O(1) overwrite of the oldest snapshot when full without dynamic heap allocations.",
+    "Linked Lists cannot store structs containing timestamps.",
+    "A Circular Queue guarantees TCP reliable delivery over UDP sockets."
+   ],
+   "correct_index": 1,
+   "explanation": "Fixed ring buffers avoid per-tick heap allocations and unbounded memory growth by wrapping around and overwriting the oldest slot once capacity K = 16 is reached.",
+   "source": "Semester Project/Semester Project Report.docx.txt, lines 122-125, 162"
+  },
+  {
+   "id": "DSA-065",
+   "topic": "Stacks, Queues, and Deques",
+   "difficulty": 3,
+   "stem": "In Lecture 4's recursive activation-record trace of Func(int a, int b) where Func(a, b) returns a + Func(a, b - 1) for b > 1 and a for b == 1, what value does Func(5, 2) compute and why?",
+   "options": [
+    "10, because Func(5, 2) pushes a=5 and waits for Func(5, 1)=5, then sums 5 + 5 on return.",
+    "7, because each recursive step adds b to a.",
+    "25, because b controls exponential squaring.",
+    "5, because b == 1 overrides all previous frames."
+   ],
+   "correct_index": 0,
+   "explanation": "Func(5, 2) pushes frame (a=5, b=2) and calls Func(5, 1) which returns 5; the suspended frame pops and computes 5 + 5 = 10.",
+   "source": "Slides/Week 04/Lecture 04.pdf, slides 28-29"
+  },
+  {
+   "id": "DSA-066",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 1,
+   "stem": "Which essential property requires that every step of an algorithm have one clear, unambiguous meaning and terminate after finitely many steps?",
+   "options": [
+    "Polymorphism and encapsulation",
+    "Worst-case quadratic growth",
+    "Empirical hardware dependence",
+    "Definiteness (unambiguity) and finiteness"
+   ],
+   "correct_index": 3,
+   "explanation": "As outlined in Lecture 5, an algorithm must consist of well-defined, unambiguous concrete operations and must terminate in a finite number of steps.",
+   "source": "Slides/Week 05/Lecture 05.pdf, slides 26-30"
+  },
+  {
+   "id": "DSA-067",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 1,
+   "stem": "What do the asymptotic notations O(g(n)), Omega(g(n)), and Theta(g(n)) represent respectively?",
+   "options": [
+    "Best case, average case, and worst case",
+    "Asymptotic upper bound, asymptotic lower bound, and asymptotically tight bound",
+    "Stack memory, heap memory, and disk space",
+    "Constant factor, base case, and recursion depth"
+   ],
+   "correct_index": 1,
+   "explanation": "Big-O bounds growth from above, Big-Omega bounds growth from below, and Big-Theta indicates both upper and lower bounds match up to constant factors (applicable to whichever input case is specified).",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 3-9; Lab Tasks/Week 07/Lab 07 Tasks (Complexity Analysis).pdf, page 2"
+  },
+  {
+   "id": "DSA-068",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 1,
+   "stem": "Rank the following asymptotic growth functions in strictly INCREASING order of growth rate as n -> infinity: n^3, n log n, 3^n, log n, n.",
+   "options": [
+    "n, log n, n log n, n^3, 3^n",
+    "log n, n log n, n, n^3, 3^n",
+    "log n, n, n log n, n^3, 3^n",
+    "log n, n, n^3, n log n, 3^n"
+   ],
+   "correct_index": 2,
+   "explanation": "Logarithmic growth is slower than linear, which is slower than linearithmic (n log n), which is slower than polynomial cubic (n^3), while exponential (3^n) grows fastest.",
+   "source": "Slides/Week 05/Lecture 05.pdf, slides 51-57; Quizzes/Quiz 03 (Problem).jpg"
+  },
+  {
+   "id": "DSA-069",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 1,
+   "stem": "In the Lecture 5-6 RAM model, why is asymptotic analysis preferred over purely timing two compiled programs on different computers?",
+   "options": [
+    "Because asymptotic analysis measures exact nanosecond CPU cache misses.",
+    "Because asymptotic analysis removes the need to verify correctness.",
+    "Because empirical wall-clock timings depend on hardware speed, compiler optimizations, and small-n test inputs, whereas Big-O isolates growth rate independent of machine constants.",
+    "Because two O(n) algorithms always finish in the exact same millisecond."
+   ],
+   "correct_index": 2,
+   "explanation": "Experimental benchmarks conflate hardware speed and input selection with algorithm scaling; asymptotic analysis reveals how work grows as n becomes arbitrarily large regardless of processor.",
+   "source": "Slides/Week 05/Lecture 05.pdf, slides 32-38"
+  },
+  {
+   "id": "DSA-070",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 2,
+   "stem": "Consider the nested C++ loop: for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) pairs++; If n = 100, what exact value does pairs reach, and what is the loop's tight asymptotic bound?",
+   "options": [
+    "5000; Theta(n log n)",
+    "4950; Theta(n^2)",
+    "9900; Theta(n^2)",
+    "10000; O(n^2) and Omega(n)"
+   ],
+   "correct_index": 1,
+   "explanation": "Every unique pair (i, j) with i < j runs once: n*(n-1)/2 = 100*99/2 = 4950 iterations, which always executes both loops fully in Theta(n^2) time.",
+   "source": "Lab Tasks/Week 07/Lab 07 Tasks (Complexity Analysis).pdf, pages 4-5; Mid Semester Exams (02).jpg, Q1.9"
+  },
+  {
+   "id": "DSA-071",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 2,
+   "stem": "Consider the loop: for (int i = 1; i < n; i *= 2) for (int j = 0; j < n; j++) cnt++; What exact count does cnt reach when n = 32, and what is the tight Big-O bound in general?",
+   "options": [
+    "1024; O(n^2)",
+    "192; O(n^2)",
+    "32; O(n)",
+    "160; O(n log n)"
+   ],
+   "correct_index": 3,
+   "explanation": "The outer loop takes i = 1, 2, 4, 8, 16 (5 iterations = log2(32)) and for each i the inner loop runs 32 times, giving 5 * 32 = 160 increments and O(n log n) complexity.",
+   "source": "Mid Semester Exams (02).jpg, Q1.13; Quizzes/Quiz 03 (Problem).jpg"
+  },
+  {
+   "id": "DSA-072",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 2,
+   "stem": "An algorithm takes 2 milliseconds when N = 100. Assuming negligible lower-order terms, approximately how long will it take when N = 500 if its complexity is O(n^2) vs. if its complexity is O(n^3)?",
+   "options": [
+    "50 ms for O(n^2); 250 ms for O(n^3)",
+    "10 ms for O(n^2); 50 ms for O(n^3)",
+    "25 ms for O(n^2); 125 ms for O(n^3)",
+    "50 ms for O(n^2); 125 ms for O(n^3)"
+   ],
+   "correct_index": 0,
+   "explanation": "Scaling input size by factor 5 multiplies runtime by 5^2 = 25 (2 * 25 = 50 ms) for O(n^2) and by 5^3 = 125 (2 * 125 = 250 ms) for O(n^3).",
+   "source": "Quizzes/Quiz 03 (Problem).jpg"
+  },
+  {
+   "id": "DSA-073",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 2,
+   "stem": "What is the tightest Big-O complexity of: for (int i = 0; i < n; i++) cnt++; followed sequentially by for (int j = 0; j < n; j++) for (int k = 0; k < n; k++) cnt++; ?",
+   "options": [
+    "O(n^3)",
+    "O(n)",
+    "O(n log n)",
+    "O(n^2)"
+   ],
+   "correct_index": 3,
+   "explanation": "Sequential blocks add their complexities: O(n) + O(n^2) = O(n + n^2), and dropping lower-order terms leaves O(n^2).",
+   "source": "Slides/Week 06/Lecture 06.pdf, slides 16-20; Mid Semester Exams (07).jpg, Q3(c)"
+  },
+  {
+   "id": "DSA-074",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 3,
+   "stem": "Why does Lab 7 emphasize that Big-O and Big-Omega are NOT synonymous with worst-case and best-case running time?",
+   "options": [
+    "Because Big-O applies only to memory usage while Big-Omega applies only to CPU cycles.",
+    "Because Big-O and Big-Omega are upper and lower asymptotic bounds that can each be applied to any chosen case (for instance, linear search's worst case is Theta(n), bounded both above by O(n) and below by Omega(n)).",
+    "Because Big-Omega is always O(1) for every terminating algorithm.",
+    "Because worst-case time can never be expressed using Theta notation."
+   ],
+   "correct_index": 1,
+   "explanation": "Case selection (best, average, worst) defines which inputs of size n are examined, while O, Omega, and Theta describe asymptotic bounding directions on that chosen cost function.",
+   "source": "Lab Tasks/Week 07/Lab 07 Tasks (Complexity Analysis).pdf, page 2"
+  },
+  {
+   "id": "DSA-075",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 3,
+   "stem": "Algorithm A performs f(n) = 5000n primitive operations and Algorithm B performs g(n) = 5n^2 operations. At what input size n do their operation counts cross over so Algorithm A begins performing strictly fewer operations for all larger n?",
+   "options": [
+    "n = 100",
+    "n = 1000",
+    "n = 500",
+    "n = 5000"
+   ],
+   "correct_index": 1,
+   "explanation": "Setting 5000n = 5n^2 yields n = 1000 (for n > 0). Below n = 1000, the smaller-constant quadratic 5n^2 wins; for all n > 1000, linear 5000n is strictly smaller.",
+   "source": "Slides/Week 05/Lecture 05.pdf, slides 37-38; Slides/Week 07/Lecture 07.pdf, slides 6-7"
+  },
+  {
+   "id": "DSA-076",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 2,
+   "stem": "In Lecture 6's RAM primitive-operation analysis of arrayMax(A, n) scanning indices 1..n-1 with curMax = A[0], how many primitive operations execute in the worst case (when every A[i] > curMax)?",
+   "options": [
+    "3n + 1",
+    "7n - 1",
+    "5n + 3",
+    "n^2 - 1"
+   ],
+   "correct_index": 1,
+   "explanation": "Lecture 6 counts 7n - 1 worst-case primitive operations for arrayMax (3 before the loop, 7 per iteration in 1..n-1 minus offset, plus 2 exit steps), still yielding Theta(n).",
+   "source": "Slides/Week 06/Lecture 06.pdf, slides 6-11"
+  },
+  {
+   "id": "DSA-077",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 2,
+   "stem": "In Lab 7 Task 3, hasCriticalEvent stops as soon as severity 5 is found, whereas countCriticalEvents scans all n events to tally every severity-5 event. Which complexity summary is accurate?",
+   "options": [
+    "hasCriticalEvent has best case Theta(n) and worst case Theta(1); countCriticalEvents has Theta(n).",
+    "Both functions have tight bound Theta(1) when severity 5 is at index 0.",
+    "hasCriticalEvent has best case Omega(1) and worst case O(n); countCriticalEvents has tight bound Theta(n).",
+    "countCriticalEvents has best case Theta(1) and worst case Theta(n)."
+   ],
+   "correct_index": 2,
+   "explanation": "Early exit finishes in 1 comparison if index 0 matches (Omega(1)) and n comparisons if absent or last (O(n)), whereas full counting always inspects all n items (Theta(n)).",
+   "source": "Lab Tasks/Week 07/Lab 07 Tasks (Solution).docx.txt, lines 210-215"
+  },
+  {
+   "id": "DSA-078",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 3,
+   "stem": "Consider: if (n % 2 == 0) { for (int i = 0; i < n; i++) sum += i; } else { sum = 1; }. What is the tightest Big-O upper bound on this code fragment as a function of n?",
+   "options": [
+    "O(1), because half of all integers are odd",
+    "O(n/2) as a distinct Big-O class smaller than O(n)",
+    "O(n), because if-else complexity is bounded by the maximum of the two branches",
+    "O(n^2), because parity modulo forces a loop"
+   ],
+   "correct_index": 2,
+   "explanation": "Big-O captures worst-case asymptotic upper growth over large n; taking the slower branch (the O(n) loop for even n) yields O(n).",
+   "source": "Slides/Week 06/Lecture 06.pdf, slide 21; Mid Semester Exams (07).jpg, Q3(c)"
+  },
+  {
+   "id": "DSA-079",
+   "topic": "Asymptotic Complexity and Algorithm Analysis",
+   "difficulty": 3,
+   "stem": "Using the formal definition of Big-O, why is 100n + 100000 in O(n) even though for n = 5 it evaluates to 100500, far larger than n?",
+   "options": [
+    "Because Big-O ignores small n: choosing c = 101 and n0 = 100000 guarantees 100n + 100000 <= c*n for all n >= n0.",
+    "Because Big-O requires f(n) <= g(n) strictly for n = 1.",
+    "Because constants under 10^6 are replaced by 0 before counting operations.",
+    "Because 100000 grows logarithmically with n."
+   ],
+   "correct_index": 0,
+   "explanation": "By definition, f(n) is O(g(n)) if constants c > 0 and n0 >= 1 exist such that f(n) <= c*g(n) for every n >= n0; small-n offsets are absorbed for large n.",
+   "source": "Slides/Week 05/Lecture 05.pdf, slides 49-50; Slides/Week 07/Lecture 07.pdf, slides 4-7"
+  },
+  {
+   "id": "DSA-080",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 1,
+   "stem": "In a rooted tree, what is a node that has zero children called?",
+   "options": [
+    "An internal node",
+    "A sibling node",
+    "A leaf (external) node",
+    "An ancestor node"
+   ],
+   "correct_index": 2,
+   "explanation": "Nodes with at least one child are internal nodes, whereas nodes with no children (empty left and right subtrees in a binary tree) are leaves.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 16-20"
+  },
+  {
+   "id": "DSA-081",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 1,
+   "stem": "Which data structure is used to implement breadth-first (level-order) traversal of a binary tree iteratively?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Max-Heap",
+    "Hash table"
+   ],
+   "correct_index": 0,
+   "explanation": "Level-order traversal visits nodes layer by layer from the root downward by enqueuing discovered left and right children into a FIFO queue.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 41-42; Mid Semester Exams (02).jpg, Q1.6"
+  },
+  {
+   "id": "DSA-082",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 1,
+   "stem": "In a binary tree stored in a 1-indexed array (root at index 1), where are the left child, right child, and parent of a node at index i located?",
+   "options": [
+    "Left: 2i, Right: 2i + 1, Parent: floor(i / 2)",
+    "Left: 2i + 1, Right: 2i + 2, Parent: (i - 1) / 2",
+    "Left: i - 1, Right: i + 1, Parent: i / 2",
+    "Left: i^2, Right: i^2 + 1, Parent: sqrt(i)"
+   ],
+   "correct_index": 0,
+   "explanation": "With 1-based indexing, a node at position i has children at 2i and 2i + 1, and its parent is at floor(i / 2).",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 35; Mid Semester Exams (02).jpg, Q1.10"
+  },
+  {
+   "id": "DSA-083",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 1,
+   "stem": "In what order does Postorder (LRV) DFS traversal process any subtree rooted at node V?",
+   "options": [
+    "Traverse Left subtree, traverse Right subtree, visit V",
+    "Traverse Left subtree, visit V, traverse Right subtree",
+    "Visit V, traverse Left subtree, traverse Right subtree",
+    "Traverse Right subtree, visit V, traverse Left subtree"
+   ],
+   "correct_index": 0,
+   "explanation": "Postorder traversal (Left-Right-Visit) finishes both child subtrees before visiting the root V itself.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 43-49"
+  },
+  {
+   "id": "DSA-084",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 2,
+   "stem": "Using Lecture 7's convention (empty tree height = 0, single node height = 1, root at level 1), what is the maximum number of total nodes and maximum number of leaves in a binary tree of height 4?",
+   "options": [
+    "15 total nodes and 8 leaves",
+    "16 total nodes and 8 leaves",
+    "31 total nodes and 16 leaves",
+    "15 total nodes and 7 leaves"
+   ],
+   "correct_index": 0,
+   "explanation": "At level k (1 to 4) there are at most 2^(k-1) nodes; a full binary tree of height 4 has 1 + 2 + 4 + 8 = 2^4 - 1 = 15 nodes total and 2^(4-1) = 8 leaves.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 20-26"
+  },
+  {
+   "id": "DSA-085",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 2,
+   "stem": "How does a Full binary tree differ from a Complete binary tree as defined in Lecture 7?",
+   "options": [
+    "A Full binary tree must have left keys smaller than right keys; a Complete tree does not.",
+    "A Complete binary tree can have nodes with 3 children, whereas a Full tree has at most 2.",
+    "In a Full binary tree every non-leaf level is completely filled and all leaves lie at the bottom level; a Complete binary tree allows the bottom level to be partially filled strictly from left to right.",
+    "Every Complete binary tree is Skewed, whereas a Full binary tree is never balanced."
+   ],
+   "correct_index": 2,
+   "explanation": "Full (perfect) binary trees fill every slot down to the maximum depth, while Complete binary trees fill all upper levels and pack bottom-level leaves consecutively on the left.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 24-27"
+  },
+  {
+   "id": "DSA-086",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 2,
+   "stem": "A binary tree has Preorder traversal M B A K G R T S and Inorder traversal A B G K M R S T. What is its Postorder traversal?",
+   "options": [
+    "A G K B S T R M",
+    "A K G B S R T M",
+    "A B G K R S T M",
+    "G K A B S T R M"
+   ],
+   "correct_index": 0,
+   "explanation": "Preorder root M splits Inorder into left subtree {A,B,G,K} (root B -> left A, right K -> left G) and right subtree {R,S,T} (root R -> right T -> left S), giving Postorder A G K B S T R M.",
+   "source": "Mid Semester Exams (07).jpg, Q4(a)"
+  },
+  {
+   "id": "DSA-087",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 2,
+   "stem": "For the binary tree reconstructed from Preorder M B A K G R T S and Inorder A B G K M R S T (height convention: empty = 0, single node = 1), what is its height and how many nodes have EXACTLY one child?",
+   "options": [
+    "Height 3; 2 nodes",
+    "Height 4; 2 nodes",
+    "Height 4; 3 nodes",
+    "Height 5; 3 nodes"
+   ],
+   "correct_index": 2,
+   "explanation": "The longest root-to-leaf paths (M-B-K-G and M-R-T-S) contain 4 nodes (height 4), and three nodes have exactly one child: K (left child G), R (right child T), and T (left child S).",
+   "source": "Mid Semester Exams (07).jpg, Q4(a); Slides/Week 07/Lecture 07.pdf, slide 20"
+  },
+  {
+   "id": "DSA-088",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 2,
+   "stem": "Consider the arithmetic expression ((A + B) * (C - D)) / E represented as a binary expression tree. What are its Prefix (preorder) and Postfix (postorder) strings?",
+   "options": [
+    "Prefix: / * + A B - C D E; Postfix: A B + C D - * E /",
+    "Prefix: * / + A B - C D E; Postfix: A B C D + - * E /",
+    "Prefix: / + A B * - C D E; Postfix: A + B C - D * E /",
+    "Prefix: / * + A B C - D E; Postfix: A B + C D - E * /"
+   ],
+   "correct_index": 0,
+   "explanation": "Root '/' has left subtree '*' (with '+' on A, B and '-' on C, D) and right child E. Preorder yields / * + A B - C D E and postorder yields A B + C D - * E /.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 44-49"
+  },
+  {
+   "id": "DSA-089",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 2,
+   "stem": "In Lecture 7's iterative stack-based Preorder traversal of a binary tree, when node p is popped and visited, which child must be pushed onto the stack FIRST so the left subtree is processed before the right subtree?",
+   "options": [
+    "Push p->left first, then p->right",
+    "Push p->right first, then p->left",
+    "Push p again before either child",
+    "Push neither child until the stack becomes empty"
+   ],
+   "correct_index": 1,
+   "explanation": "Because a Stack is LIFO, pushing p->right before p->left guarantees p->left sits on top and is popped and visited first.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 50-51"
+  },
+  {
+   "id": "DSA-090",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 3,
+   "stem": "Why do Preorder and Postorder traversals ALONE fail to uniquely determine an arbitrary binary tree when nodes have single children, whereas Preorder + Inorder uniquely reconstruct it (assuming distinct keys)?",
+   "options": [
+    "Preorder and Postorder identify roots and subtrees' sizes only when every internal node has 2 children; for a single child X under root R, both Preorder [R, X] and Postorder [X, R] are identical whether X is R's left or right child, whereas Inorder distinguishes left vs. right.",
+    "Preorder and Postorder only visit leaf nodes.",
+    "Postorder cannot run on trees with height > 3.",
+    "Inorder traversal reverses the parent-child hierarchy."
+   ],
+   "correct_index": 0,
+   "explanation": "Inorder places every left descendant before the root and every right descendant after it, resolving left-vs-right ambiguity on single-child nodes that Preorder + Postorder cannot tell apart.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 45-49; Mid Semester Exams (07).jpg, Q4(a)"
+  },
+  {
+   "id": "DSA-091",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 3,
+   "stem": "In an iterative Inorder traversal iterativeInorder(BTNode* root) using an explicit stack<BTNode*> with no recursion, what is the correct loop logic?",
+   "options": [
+    "Push current while advancing curr = curr->left until nullptr; then pop node p, visit(p), and set curr = p->right, repeating while curr != nullptr or !stack.empty().",
+    "Push root, pop it, visit left, visit right, then visit root.",
+    "Enqueue root, dequeue p, push p->left then p->right.",
+    "Push all right descendants first, pop one node, and return."
+   ],
+   "correct_index": 0,
+   "explanation": "Iterative Inorder descends as far left as possible pushing ancestors onto the stack, then pops to visit each node before switching curr to its right subtree.",
+   "source": "Mid Semester Exams (08).jpg, Q4(b); Slides/Week 07/Lecture 07.pdf, slide 50"
+  },
+  {
+   "id": "DSA-092",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 3,
+   "stem": "In Lecture 7's contiguous 1-indexed array representation of a binary tree of depth d (root at depth 0, array size 2^(d+1) - 1), when does this array layout waste an exponential amount of memory?",
+   "options": [
+    "When the tree is a Full binary tree",
+    "When every internal node has 2 children",
+    "When the tree is Complete and stored as a heap",
+    "When the tree is a Skewed (degenerate) tree of n nodes, requiring 2^n - 1 array slots mostly left empty"
+   ],
+   "correct_index": 3,
+   "explanation": "A right-skewed chain of n nodes reaches depth n - 1, forcing index gaps up to 2^n - 1 even though only n slots hold real nodes.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 28, 35-38"
+  },
+  {
+   "id": "DSA-093",
+   "topic": "Trees and Binary Tree Traversals",
+   "difficulty": 3,
+   "stem": "Lecture 7 defines two binary trees as Similar vs. Identical. What distinguishes Similar trees from Identical trees?",
+   "options": [
+    "Similar trees share the exact same node values at all positions regardless of structure; Identical trees share structure regardless of values.",
+    "There is no difference; both terms are synonyms.",
+    "Similar trees have equal heights; Identical trees have equal leaf counts only.",
+    "Similar trees have the exact same branching shape/structure (possibly different node values), whereas Identical trees match in both structure and every node's value."
+   ],
+   "correct_index": 3,
+   "explanation": "According to Lecture 7, Similar trees share the same topological structure, while Identical trees have identical structure and identical corresponding node values.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 29-30"
+  },
+  {
+   "id": "DSA-094",
+   "topic": "Binary Search Trees",
+   "difficulty": 1,
+   "stem": "What ordering invariant defines a Binary Search Tree (BST) at every node N?",
+   "options": [
+    "N's value is greater than or equal to every value in both left and right subtrees.",
+    "N's left child always equals N->key / 2.",
+    "All keys in N's left subtree are strictly less than N's key, and all keys in N's right subtree are strictly greater than N's key (assuming distinct keys).",
+    "Both subtrees of N have identical heights."
+   ],
+   "correct_index": 2,
+   "explanation": "The BST invariant places smaller keys to the left and larger keys to the right recursively for every node in the tree.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 54-56"
+  },
+  {
+   "id": "DSA-095",
+   "topic": "Binary Search Trees",
+   "difficulty": 1,
+   "stem": "Which binary tree traversal visits all keys of a valid Binary Search Tree in ascending sorted order?",
+   "options": [
+    "Inorder",
+    "Preorder",
+    "Postorder",
+    "Level-order"
+   ],
+   "correct_index": 0,
+   "explanation": "Visiting left subtree (smaller keys), then root, then right subtree (larger keys) produces keys in sorted non-decreasing order.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 54-56; Mid Semester Exams (02).jpg, Q1.4"
+  },
+  {
+   "id": "DSA-096",
+   "topic": "Binary Search Trees",
+   "difficulty": 1,
+   "stem": "Where are the minimum and maximum keys located inside a non-empty Binary Search Tree?",
+   "options": [
+    "Minimum is always at the root; maximum is at the rightmost leaf.",
+    "Minimum is the shallowest leaf; maximum is the deepest leaf.",
+    "Minimum is found by following left pointers as far as possible; maximum is found by following right pointers as far as possible.",
+    "Minimum and maximum are always direct children of the root."
+   ],
+   "correct_index": 2,
+   "explanation": "Because smaller values always go left and larger values always go right, the leftmost node holds the minimum key and the rightmost node holds the maximum key.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slide 60; Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, lines 397-409"
+  },
+  {
+   "id": "DSA-097",
+   "topic": "Binary Search Trees",
+   "difficulty": 2,
+   "stem": "Keys [50, 30, 70, 20, 40, 60, 80, 35, 45] are inserted in that order into an initially empty BST. If key 30 is then deleted using standard inorder-successor replacement, what is the Preorder traversal of the resulting BST?",
+   "options": [
+    "50, 35, 20, 40, 45, 70, 60, 80",
+    "50, 40, 20, 35, 45, 70, 60, 80",
+    "50, 20, 40, 35, 45, 70, 60, 80",
+    "50, 35, 20, 45, 40, 70, 60, 80"
+   ],
+   "correct_index": 0,
+   "explanation": "30 has two children (20 and subtree rooted at 40). Its inorder successor is the minimum of its right subtree, which is 35. Copying 35 into 30's slot and removing the leaf 35 gives Preorder 50, 35, 20, 40, 45, 70, 60, 80.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 65-72; Slides/Week 08/Lecture 08.pdf, slides 3-7"
+  },
+  {
+   "id": "DSA-098",
+   "topic": "Binary Search Trees",
+   "difficulty": 2,
+   "stem": "What is the time complexity of searching for a key in an n-node Binary Search Tree in the best/balanced case versus the worst case?",
+   "options": [
+    "O(1) best; O(log n) worst",
+    "O(log n) balanced; O(n) worst (skewed chain)",
+    "O(n) balanced; O(n^2) worst",
+    "O(log n) in both balanced and skewed cases"
+   ],
+   "correct_index": 1,
+   "explanation": "Search cost is proportional to tree height h: a balanced BST has height O(log n), whereas inserting sorted keys forms a degenerate chain of height n, degrading search to O(n).",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 16-18; Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, line 226"
+  },
+  {
+   "id": "DSA-099",
+   "topic": "Binary Search Trees",
+   "difficulty": 2,
+   "stem": "In Lab 8 Task 1's library Catalog BST, the function listRange(lo, hi) prints books with ISBN in [lo, hi] using BST pruning. Which subtrees may safely be skipped at a node whose ISBN is k?",
+   "options": [
+    "Skip both left and right subtrees whenever k < lo.",
+    "Skip the left subtree only if k > hi.",
+    "Skip the left subtree if k <= lo (no keys in left can be >= lo), and skip the right subtree if k >= hi (no keys in right can be <= hi).",
+    "Skip the right subtree whenever k is odd."
+   ],
+   "correct_index": 2,
+   "explanation": "All left descendants have keys < k, so if k <= lo nothing left can reach lo; symmetrically, if k >= hi nothing in the right subtree can be <= hi.",
+   "source": "Lab Tasks/Week 08/Lab 08 Tasks (Implementing BST & AVL Tree).pdf, page 3"
+  },
+  {
+   "id": "DSA-100",
+   "topic": "Binary Search Trees",
+   "difficulty": 3,
+   "stem": "For keys [50, 30, 70, 20, 40, 60, 80, 35, 45] inserted into an empty BST, running pruned listRange(38, 65) recurses into left only when node > 38 and right only when node < 65. Which keys are visited, and which nodes are pruned away?",
+   "options": [
+    "Prunes out 40 and 60; visits 50, 30, 70, 20, 80",
+    "Prunes out 30 and 70; visits only 50, 40, 45, 60",
+    "Prunes out 20 and 80 (along with 35's left if any); visits 50, 30, 40, 35, 45, 70, 60",
+    "Visits every single node including 20 and 80"
+   ],
+   "correct_index": 2,
+   "explanation": "At 30 (< 38), left subtree (20) is pruned because all its keys are < 30 < 38; at 70 (> 65), right subtree (80) is pruned because all its keys exceed 70 > 65.",
+   "source": "Lab Tasks/Week 08/Lab 08 Tasks (Implementing BST & AVL Tree).pdf, page 3"
+  },
+  {
+   "id": "DSA-101",
+   "topic": "Binary Search Trees",
+   "difficulty": 2,
+   "stem": "When deleting a node X that has ONLY one child (say, only a right child R and left == nullptr) from a Binary Search Tree, how is the tree re-linked?",
+   "options": [
+    "Replace X's parent link directly with R and delete X.",
+    "Replace X with the minimum key of the entire tree.",
+    "Rotate X left and then convert R into a leaf.",
+    "Delete the entire subtree rooted at R along with X."
+   ],
+   "correct_index": 0,
+   "explanation": "A single-child node is spliced out in O(1) link updates by connecting its parent directly to its sole existing child R before freeing X.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 66-68; Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, lines 136-148"
+  },
+  {
+   "id": "DSA-102",
+   "topic": "Binary Search Trees",
+   "difficulty": 3,
+   "stem": "When node X in a BST has NO right subtree (X->right == nullptr), how is X's inorder successor located using parent pointers or root-down traversal (Lecture 8)?",
+   "options": [
+    "It is the maximum node inside X's left subtree.",
+    "It is the lowest ancestor of X whose left child is also an ancestor of X (equivalently, walk up until moving from a left child to its parent).",
+    "It is X's immediate left child.",
+    "X has no inorder successor whenever X->right is nullptr."
+   ],
+   "correct_index": 1,
+   "explanation": "If X lacks a right subtree, the next larger key in inorder traversal is the first ancestor above X from which X lies in the left subtree.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 8-13"
+  },
+  {
+   "id": "DSA-103",
+   "topic": "Binary Search Trees",
+   "difficulty": 3,
+   "stem": "Why can copying the inorder successor's key into a two-child BST node N and deleting the successor node never trigger another two-child deletion recursively?",
+   "options": [
+    "Because the inorder successor is the leftmost node of N->right, meaning its left child is guaranteed to be nullptr (at most one child).",
+    "Because the root of the right subtree is always a leaf.",
+    "Because the inorder successor is always the maximum of the whole tree.",
+    "Because the inorder successor always has height >= 2."
+   ],
+   "correct_index": 0,
+   "explanation": "Since the inorder successor is the minimum of N->right, it has no left child; therefore deleting it from N->right falls into the 0-child or 1-child case cleanly.",
+   "source": "Slides/Week 07/Lecture 07.pdf, slides 69-72; Slides/Week 08/Lecture 08.pdf, slides 3-6"
+  },
+  {
+   "id": "DSA-104",
+   "topic": "Binary Search Trees",
+   "difficulty": 3,
+   "stem": "Consider a plain BST into which 1,000 distinct prices 100.00, 100.01, ..., 109.99 are inserted in strictly ascending order (Lab 8 Task 1 vs. Task 2). What happens to tree height and insertion time complexity?",
+   "options": [
+    "Height stays around 10; insertion stays O(log n).",
+    "Duplicate clamping compresses the height to 1.",
+    "Every key appends to the left chain, giving height 500.",
+    "Every key appends to the rightmost chain, producing a degenerate tree of height 1000 (empty=0, node=1) and O(n^2) total build time."
+   ],
+   "correct_index": 3,
+   "explanation": "Sorted insertion into an unbalanced BST produces a single right-leaning chain of length n, making each i-th insertion traverse i - 1 nodes for O(n) per operation and O(n^2) total.",
+   "source": "Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, lines 225-226, 459"
+  },
+  {
+   "id": "DSA-105",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 1,
+   "stem": "What balance condition must hold at every node in a valid AVL tree (under standard height convention where height(leaf) = 1, height(nullptr) = 0)?",
+   "options": [
+    "The absolute difference between left subtree height and right subtree height must be at most 1.",
+    "Every node must have strictly two children or zero children.",
+    "The left subtree must always contain strictly more nodes than the right subtree.",
+    "All leaves must lie at the exact same depth."
+   ],
+   "correct_index": 0,
+   "explanation": "An AVL tree maintains the invariant |height(left) - height(right)| <= 1 at every node, keeping tree height bounded by O(log n).",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 19-21; Slides/Week 08/AVL Tree.cpp, lines 24-26"
+  },
+  {
+   "id": "DSA-106",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 1,
+   "stem": "What worst-case time complexity does an AVL tree guarantee for search, insertion, and deletion on n keys?",
+   "options": [
+    "O(n)",
+    "O(1)",
+    "O(log n)",
+    "O(n log n)"
+   ],
+   "correct_index": 2,
+   "explanation": "Self-balancing rotations keep AVL height O(log n) even under sorted inputs, guaranteeing O(log n) worst-case time for lookup, insert, and delete.",
+   "source": "Lab Tasks/Week 08/Lab 08 Tasks (Implementing BST & AVL Tree).pdf, page 3; Slides/Week 08/Lecture 08.pdf, slide 20"
+  },
+  {
+   "id": "DSA-107",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 1,
+   "stem": "Which two AVL imbalance cases require a DOUBLE rotation (two single rotations) to restore balance?",
+   "options": [
+    "LL and RR",
+    "LL and RL",
+    "LR and RL",
+    "RR and LR"
+   ],
+   "correct_index": 2,
+   "explanation": "Left-Left (LL) and Right-Right (RR) zig-zig cases fix imbalance with one single rotation, whereas Left-Right (LR) and Right-Left (RL) zig-zag cases require two opposite rotations.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 28-35"
+  },
+  {
+   "id": "DSA-108",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 2,
+   "stem": "Starting from an empty AVL tree, insert keys 40, 20, and 30 in that order. Using balance factor BF = height(left) - height(right), which imbalance case occurs at root 40 and what is the resulting Preorder traversal?",
+   "options": [
+    "LL case -> single right rotation; Preorder 20, 30, 40",
+    "RR case -> single left rotation; Preorder 30, 20, 40",
+    "RL case -> right then left rotation; Preorder 30, 20, 40",
+    "LR case -> left rotation on 20 then right rotation on 40; Preorder 30, 20, 40"
+   ],
+   "correct_index": 3,
+   "explanation": "Inserting 20 (left of 40) then 30 (right of 20) makes 40 left-heavy (BF = +2) while its left child 20 is right-heavy (BF = -1): this is the LR case, fixed by rotating left at 20 then right at 40, putting 30 at the root (Preorder 30, 20, 40).",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 32-33; Slides/Week 08/AVL Tree.cpp, lines 97-101"
+  },
+  {
+   "id": "DSA-109",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 2,
+   "stem": "Using the AVL tree implementation from AVL Tree.cpp (BF = height(left) - height(right)), insert the sequence {30, 20, 10, 25, 28, 40, 50} into an empty tree. What is the Preorder traversal of the final AVL tree?",
+   "options": [
+    "28, 20, 10, 25, 40, 30, 50",
+    "30, 20, 10, 25, 28, 40, 50",
+    "25, 20, 10, 28, 40, 30, 50",
+    "28, 25, 20, 10, 40, 30, 50"
+   ],
+   "correct_index": 0,
+   "explanation": "Tracing AVL rotations across {30, 20, 10, 25, 28, 40, 50} performs LL(30), LR(30), RR(20), and RR(30), yielding root 28 with left subtree (20 -> 10, 25) and right subtree (40 -> 30, 50).",
+   "source": "Slides/Week 08/AVL Tree.cpp, lines 142-154"
+  },
+  {
+   "id": "DSA-110",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 2,
+   "stem": "In Lab 8 Task 2 and AVL Tree.cpp, rightRotate(Node* z) promotes y = z->left to become the new subtree root and moves T3 = y->right to z->left. In what order MUST node heights be updated afterward?",
+   "options": [
+    "Update y's height first, then z's height.",
+    "Only update y's height; z's height stays unchanged.",
+    "Update T3's height first, ignoring z and y.",
+    "Update z's height (the demoted child) first, then y's height (the new parent root)."
+   ],
+   "correct_index": 3,
+   "explanation": "After rotation, z becomes y's right child, so y's new height depends on z's recomputed height; updating z before y prevents y from reading a stale height.",
+   "source": "Slides/Week 08/AVL Tree.cpp, lines 38-41; Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, lines 291-294"
+  },
+  {
+   "id": "DSA-111",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 2,
+   "stem": "In Lab 8 Task 2's stock-exchange OrderBook benchmark, 1,000 rising prices (100.00 to 109.99) are inserted into an AVL tree (where null = 0, leaf = 1). Approximately what is the final AVL tree height compared to a plain BST on the same data?",
+   "options": [
+    "AVL height = 10 vs. BST height = 1000",
+    "AVL height = 100 vs. BST height = 1000",
+    "AVL height = 500 vs. BST height = 1000",
+    "AVL height = 10 vs. BST height = 10"
+   ],
+   "correct_index": 0,
+   "explanation": "Sorted keys force a plain BST to height 1000, while AVL rotations maintain an almost-complete structure of height 10 (around log2 1000).",
+   "source": "Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, lines 452-460"
+  },
+  {
+   "id": "DSA-112",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 2,
+   "stem": "Suppose keys 15, 25, 20, 5, 10 are inserted into an initially empty AVL tree in that order. How many single rotation calls occur in total (counting each RL or LR double rotation as 2 single rotations)?",
+   "options": [
+    "4 rotations",
+    "3 rotations",
+    "2 rotations",
+    "1 rotation"
+   ],
+   "correct_index": 0,
+   "explanation": "Inserting 15, 25, 20 triggers an RL double rotation (2 rotations) putting 20 at root with children 15 and 25; then inserting 5 and 10 makes 15 left-heavy (LR case), triggering an LR double rotation (2 more rotations), totaling 4 single rotations.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 28-39"
+  },
+  {
+   "id": "DSA-113",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 3,
+   "stem": "An AVL tree (height null=0, leaf=1, BF = left - right) contains root 30, left child 15 (with left child 10), and right child 50 (with left child 40 and right child 60, where 60 has left child 55). If leaf 10 is deleted, which node first becomes unbalanced, what rotation fixes it, and what is the new Preorder?",
+   "options": [
+    "Node 30 becomes RL-unbalanced; RL rotation puts 40 at the root: 40, 30, 15, 50, 60, 55.",
+    "Node 15 becomes unbalanced (BF = -2); rightRotate(15) yields 30, 15, 50, 40, 60, 55.",
+    "Node 30 becomes right-heavy (BF = -2) with right child 50 having BF = -1 (RR case); leftRotate(30) yields Preorder 50, 30, 15, 40, 60, 55.",
+    "Node 50 becomes unbalanced (BF = +2); rightRotate(50) yields 30, 15, 40, 50, 60, 55."
+   ],
+   "correct_index": 2,
+   "explanation": "Removing 10 drops 15's height from 2 to 1, giving node 30 left height 1 and right height 3 (BF = -2). Since right child 50 has left height 1 and right height 2 (BF = -1 <= 0), a single RR left rotation at 30 promotes 50 and moves 40 to 30->right.",
+   "source": "Mid Semester Exams (09).jpg, Q3.II; Lab Tasks/Week 08/Lab 08 Tasks (Solution).docx.txt, lines 325-395"
+  },
+  {
+   "id": "DSA-114",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 3,
+   "stem": "Why can AVL insertion always restore global balance with at most ONE single or double rotation at the lowest unbalanced ancestor z, whereas AVL deletion may require O(log n) rotations climbing back to the root?",
+   "options": [
+    "Insertion never updates heights above z, whereas deletion skips height updates at z.",
+    "After rotating z on an insert, z's subtree returns to the exact height it had before insertion, so all higher ancestors' balance factors revert; after deleting, rotating z can decrease z's subtree height by 1, potentially unbalancing higher ancestors.",
+    "Deletion turns an AVL tree into a heap requiring repeated heapify.",
+    "Single rotations on deletion reverse the BST ordering invariant."
+   ],
+   "correct_index": 1,
+   "explanation": "Rebalancing an insertion shrinks the grown subtree back to its pre-insert height, preserving ancestor balance factors; deletion rebalancing may shorten the subtree further, propagating imbalance upward toward the root.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 38-45; Lab Tasks/Week 08/Lab 08 Tasks (Implementing BST & AVL Tree).pdf, page 4"
+  },
+  {
+   "id": "DSA-115",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 3,
+   "stem": "In handleRL(Node* z), when z has BF < -1 and its right child y = z->right has BF > 0 (meaning y is left-heavy), what happens if you mistakenly call leftRotate(z) directly WITHOUT first calling rightRotate(z->right)?",
+   "options": [
+    "The tree remains completely valid and balanced anyway.",
+    "The middle node x = y->left ends up on the wrong side or z stays unbalanced (flipping BF = -2 into BF = +2 without reducing height).",
+    "A segmentation fault occurs unless z->left is non-null.",
+    "It transforms the RL case into a valid LR case."
+   ],
+   "correct_index": 1,
+   "explanation": "A single left rotation at z swings y's taller left subtree x onto z->right, leaving z unbalanced in the opposite direction instead of decreasing subtree height; y must be rotated right first.",
+   "source": "Mid Semester Exams (09).jpg, Q3.I; Slides/Week 08/AVL Tree.cpp, lines 97-110"
+  },
+  {
+   "id": "DSA-116",
+   "topic": "AVL Trees and Rotations",
+   "difficulty": 3,
+   "stem": "How does changing the balance factor sign convention from Lecture 8 slide 21 (BF = right - left) to AVL Tree.cpp (BF = left - right) affect the LR rotation trigger?",
+   "options": [
+    "The AVL invariant changes from |BF| <= 1 to |BF| <= 2.",
+    "LR must switch to calling rotateRight(z->right) then rotateLeft(z).",
+    "LR becomes a single rotation under right-minus-left.",
+    "LR still needs rotateLeft(z->left) then rotateRight(z), except the heavy-child condition checks BF(z) > 1 and BF(z->left) < 0 under left-minus-right rather than BF(z) < -1 and BF(z->left) > 0 under right-minus-left."
+   ],
+   "correct_index": 3,
+   "explanation": "Flipping the subtraction direction negates all balance factor signs, so left-heavy becomes negative in right-minus-left instead of positive in left-minus-right, while the structural tree rotation stays identical.",
+   "source": "Slides/Week 08/Lecture 08.pdf, slides 21, 26; Slides/Week 08/AVL Tree.cpp, lines 24-26, 97-101"
+  },
+  {
+   "id": "DSA-117",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 1,
+   "stem": "Which structural shape property must a binary heap satisfy in addition to the heap-order property?",
+   "options": [
+    "All leaves must lie on the rightmost branch.",
+    "It must satisfy left < parent < right like a BST.",
+    "Every internal node must have height difference 0.",
+    "It must be a nearly complete binary tree (all levels filled except possibly the last, filled from left to right)."
+   ],
+   "correct_index": 3,
+   "explanation": "A binary heap is a nearly complete binary tree so it maps cleanly without gaps onto a contiguous array.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 4-7"
+  },
+  {
+   "id": "DSA-118",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 1,
+   "stem": "In a 0-indexed array implementation of MaxHeap (as in Lab 9), for a node at index i, what are the formulas for its parent, left child, and right child?",
+   "options": [
+    "parent = i / 2, left = 2i, right = 2i + 1",
+    "parent = (i - 1) / 2, left = 2i + 1, right = 2i + 2",
+    "parent = (i + 1) / 2, left = 2i - 1, right = 2i",
+    "parent = i - 1, left = i + 1, right = i + 2"
+   ],
+   "correct_index": 1,
+   "explanation": "When the root starts at index 0, node i's children reside at 2i + 1 and 2i + 2, and its parent is at integer division (i - 1) / 2.",
+   "source": "Lab Tasks/Week 10/Lab 09 Tasks (Working With Heaps & Priority Queues).pdf, page 4"
+  },
+  {
+   "id": "DSA-119",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 1,
+   "stem": "In a Max-Heap of n elements, where does the largest key always reside, and what is the time complexity of HEAP-MAXIMUM?",
+   "options": [
+    "At the rightmost leaf; O(log n)",
+    "At the root (first array element); O(1)",
+    "At index n / 2; O(n)",
+    "At the parent of the smallest leaf; O(log n)"
+   ],
+   "correct_index": 1,
+   "explanation": "Because every parent in a Max-Heap is >= its children, the global maximum is always at the root and can be read in O(1) time.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 7, 34-35"
+  },
+  {
+   "id": "DSA-120",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 1,
+   "stem": "If a Max-Heap holds n elements in a 1-indexed array A[1..n], which slice of indices holds all the leaves of the heap?",
+   "options": [
+    "A[floor(n / 2) + 1 .. n]",
+    "A[1 .. floor(n / 2)]",
+    "A[1 .. n / 4]",
+    "Only A[n]"
+   ],
+   "correct_index": 0,
+   "explanation": "Nodes with index > floor(n / 2) have left child 2i > n, so they are all leaves and already trivially satisfy the heap property.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 19-20"
+  },
+  {
+   "id": "DSA-121",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 2,
+   "stem": "Run BUILD-MAX-HEAP bottom-up on the 0-indexed array [4, 10, 3, 5, 1, 15, 8] (Lab 9 Task 1 test data). What is the resulting Max-Heap array?",
+   "options": [
+    "[15, 10, 8, 5, 1, 3, 4]",
+    "[15, 10, 8, 5, 1, 4, 3]",
+    "[15, 8, 10, 5, 4, 3, 1]",
+    "[15, 10, 4, 5, 1, 3, 8]"
+   ],
+   "correct_index": 0,
+   "explanation": "Heapify(2) swaps 3 with 15 -> [4,10,15,5,1,3,8]; heapify(1) keeps 10; heapify(0) swaps 4 with 15 then sinks 4 below 8, yielding [15, 10, 8, 5, 1, 3, 4].",
+   "source": "Lab Tasks/Week 10/Lab 09 Tasks (Working With Heaps & Priority Queues).pdf, page 4"
+  },
+  {
+   "id": "DSA-122",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 2,
+   "stem": "Run BUILD-MAX-HEAP bottom-up on [4, 1, 3, 2, 16, 9, 10, 14, 8, 7]. What is the resulting array?",
+   "options": [
+    "[16, 14, 10, 8, 7, 9, 3, 2, 4, 1]",
+    "[16, 14, 10, 8, 7, 3, 9, 2, 4, 1]",
+    "[16, 14, 9, 10, 7, 8, 3, 2, 4, 1]",
+    "[16, 10, 14, 8, 7, 9, 3, 2, 1, 4]"
+   ],
+   "correct_index": 0,
+   "explanation": "Sifting down non-leaves from index 4 down to 0 promotes 16, 14, and 10 into upper levels, yielding [16, 14, 10, 8, 7, 9, 3, 2, 4, 1].",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 20-26"
+  },
+  {
+   "id": "DSA-123",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 2,
+   "stem": "Starting with the 0-indexed Max-Heap [50, 30, 40, 10, 20, 15, 35], execute HEAP-EXTRACT-MAX once, and then execute HEAP-INCREASE-KEY(index=3, newKey=45). What is the final heap array?",
+   "options": [
+    "[45, 30, 40, 35, 20, 15]",
+    "[45, 40, 35, 30, 20, 15]",
+    "[40, 45, 35, 30, 20, 15]",
+    "[45, 40, 30, 35, 20, 15]"
+   ],
+   "correct_index": 1,
+   "explanation": "Extracting 50 moves 35 to root and sifts down -> [40, 30, 35, 10, 20, 15]. Increasing index 3 (key 10) to 45 swaps up with parent 30 (index 1) then root 40 (index 0), yielding [45, 40, 35, 30, 20, 15].",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 36-41; Lab Tasks/Week 10/Lab 09 Tasks (Solution).docx.txt, lines 169-192"
+  },
+  {
+   "id": "DSA-124",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 2,
+   "stem": "Why does HEAPSORT build a MAX-Heap (rather than a Min-Heap) when sorting an array in ASCENDING order in place?",
+   "options": [
+    "Because a Min-Heap cannot support extract operations in O(log n).",
+    "Because swapping the Max-Heap root with A[heapSize - 1] places the largest remaining element directly into its final rightmost ascending slot in place.",
+    "Because Build-Min-Heap takes O(n log n) while Build-Max-Heap takes O(n).",
+    "Because Max-Heaps require twice as much array space."
+   ],
+   "correct_index": 1,
+   "explanation": "Repeatedly swapping the largest key at index 0 to the end of the shrinking active prefix fills positions n-1 down to 1 from largest to smallest, leaving the array sorted ascending without extra memory.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 28-31; Lab Tasks/Week 10/Lab 09 Tasks (Working With Heaps & Priority Queues).pdf, page 4"
+  },
+  {
+   "id": "DSA-125",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 3,
+   "stem": "Why is the tight asymptotic time complexity of BUILD-MAX-HEAP O(n) rather than O(n log n) even though it calls MAX-HEAPIFY O(n) times?",
+   "options": [
+    "Because MAX-HEAPIFY runs in O(1) for every node including the root.",
+    "Because half the nodes are leaves (height 0), and the sum of heights sum(h * ceil(n / 2^(h+1))) converges linearly to O(n).",
+    "Because BUILD-MAX-HEAP skips every odd index.",
+    "Because comparisons are performed in parallel on the array."
+   ],
+   "correct_index": 1,
+   "explanation": "Most nodes sit near the bottom of the heap with tiny heights (0, 1, 2), and summing (nodes at height h) * O(h) gives a convergent series bounded by O(n).",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 26-27; Lab Tasks/Week 10/Lab 09 Tasks (Working With Heaps & Priority Queues).pdf, page 2"
+  },
+  {
+   "id": "DSA-126",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 2,
+   "stem": "In Lab 9 Task 2 (EmergencyPriorityQueue built on a Max-Heap), a student calls displayQueue() to inspect the internal array and is surprised the patients are not sorted descending from index 0 to n-1. Why is this normal?",
+   "options": [
+    "A Max-Heap only guarantees each parent is >= its children (so index 0 is the maximum), not a total sorted ordering across siblings or subtrees.",
+    "displayQueue() reverses the array before printing.",
+    "MAX-HEAP-INSERT appends new patients at the end without restoring heap order.",
+    "Heap arrays keep minimum elements in even slots and maximum elements in odd slots."
+   ],
+   "correct_index": 0,
+   "explanation": "Heap order is partial (parent >= children along paths); fully sorted order only emerges when repeatedly extracting from the root.",
+   "source": "Lab Tasks/Week 10/Lab 09 Tasks (Working With Heaps & Priority Queues).pdf, page 7"
+  },
+  {
+   "id": "DSA-127",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 3,
+   "stem": "Lecture 9 compares a Max-Heap Priority Queue against an unsorted array/linked-list Priority Queue and a sorted list Priority Queue. Which comparison accurately reflects their extract-max vs. insert costs?",
+   "options": [
+    "Sorted list: O(1) for both insert and extract-max; Max-Heap: O(n) insert.",
+    "Unsorted list: O(log n) insert, O(1) extract-max; Max-Heap: O(n) for both.",
+    "Unsorted list: O(1) insert, O(n) extract-max; Sorted list: O(n) insert, O(1) extract-max; Max-Heap: O(log n) for both insert and extract-max.",
+    "Max-Heap takes O(n log n) per insert and O(1) per extract-max."
+   ],
+   "correct_index": 2,
+   "explanation": "Flat lists sacrifice either insertion or extraction to O(n) linear scans/shifts, whereas a binary heap balances both operations at O(log n) (with O(1) peek).",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 32-47"
+  },
+  {
+   "id": "DSA-128",
+   "topic": "Heaps and Priority Queues",
+   "difficulty": 3,
+   "stem": "In MAX-HEAPIFY(i) on an array heap, why must the largest among i, left(i), and right(i) be chosen BEFORE recursing downward instead of swapping with the first larger child?",
+   "options": [
+    "Because choosing the smaller child puts the array in ascending order.",
+    "Because MAX-HEAPIFY cannot recurse on right(i) indices.",
+    "Because left(i) is always larger than right(i) in a valid heap.",
+    "Because swapping with the smaller of the two larger children would immediately violate the heap property between the new parent and the other larger child."
+   ],
+   "correct_index": 3,
+   "explanation": "Promoting the larger of the two children ensures the new root of that subtree is >= both its sibling and the demoted parent, restoring the local heap invariant.",
+   "source": "Slides/Week 10/Lecture 09.pdf, slides 11-16; Lab Tasks/Week 10/Lab 09 Tasks (Solution).docx.txt, lines 127-141"
+  },
+  {
+   "id": "DSA-129",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 1,
+   "stem": "What two elementary operation counts are traditionally tracked separately when evaluating internal sorting algorithms (Lecture 10)?",
+   "options": [
+    "Number of key comparisons and number of data movements (swaps or shifts)",
+    "Recursion calls and hash collisions",
+    "Stack allocations and heap deallocations",
+    "Pointer dereferences and modulo divisions"
+   ],
+   "correct_index": 0,
+   "explanation": "Lecture 10 evaluates sorting algorithms using both comparison count (often dominant for complex keys) and data movement count (critical when records are large structs).",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 6-7"
+  },
+  {
+   "id": "DSA-130",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 1,
+   "stem": "Which elementary sort performs at most n - 1 total swaps in the worst case (O(n) data movements), regardless of how scrambled the array is?",
+   "options": [
+    "Bubble Sort",
+    "Insertion Sort",
+    "Selection Sort",
+    "Merge Sort"
+   ],
+   "correct_index": 2,
+   "explanation": "Selection Sort scans for the extreme element in each pass and swaps it once into its final position, capping total swaps at n - 1 even in the worst case.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 15-21"
+  },
+  {
+   "id": "DSA-131",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 1,
+   "stem": "What is the best-case time complexity of Insertion Sort when the input array of size n is already sorted in target order?",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n^2)",
+    "O(n)"
+   ],
+   "correct_index": 3,
+   "explanation": "On an already sorted array, each of the n - 1 outer steps compares the key once against its left neighbor and shifts 0 items, finishing in n - 1 comparisons = O(n).",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 29-31"
+  },
+  {
+   "id": "DSA-132",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 1,
+   "stem": "What modification enables Bubble Sort to achieve an O(n) best-case running time on an already sorted array instead of O(n^2)?",
+   "options": [
+    "Switching inner loop direction from right-to-left",
+    "Adding a swapped boolean flag that exits early after any pass making zero swaps",
+    "Replacing adjacent swaps with a random pivot",
+    "Using a Min-Heap for the outer loop"
+   ],
+   "correct_index": 1,
+   "explanation": "Without an early-exit flag, standard nested Bubble Sort still inspects all n(n-1)/2 pairs; tracking whether any swap occurred allows stopping after 1 linear pass on sorted input.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 9-14"
+  },
+  {
+   "id": "DSA-133",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 2,
+   "stem": "Standard ascending Bubble Sort (outer i = 0..n-2, inner j = 0..n-i-2 swapping if a[j] > a[j+1]) and Selection Sort both run on [29, 10, 14, 37, 13, 25]. After exactly 2 outer passes, what are their respective array states?",
+   "options": [
+    "Bubble: [10, 14, 13, 25, 29, 37]; Selection: [10, 13, 14, 37, 29, 25]",
+    "Bubble: [10, 13, 14, 25, 29, 37]; Selection: [10, 14, 13, 37, 29, 25]",
+    "Bubble: [10, 14, 29, 13, 25, 37]; Selection: [10, 13, 37, 14, 29, 25]",
+    "Bubble: [10, 14, 13, 29, 25, 37]; Selection: [10, 13, 14, 25, 29, 37]"
+   ],
+   "correct_index": 0,
+   "explanation": "Two Bubble passes bubble the two largest values (37, 29) to the right end leaving [10, 14, 13, 25, 29, 37]; two Selection passes place the two smallest values (10, 13) at indices 0..1 giving [10, 13, 14, 37, 29, 25].",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 9-21; Quizzes/Quiz 04 (Problem).jpg"
+  },
+  {
+   "id": "DSA-134",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 2,
+   "stem": "Trace ascending Insertion Sort on [29, 10, 14, 37, 13, 25] through 3 outer passes (inserting index 1, index 2, and index 3). What is the array state right after pass 3?",
+   "options": [
+    "[10, 13, 14, 29, 37, 25]",
+    "[13, 10, 14, 29, 37, 25]",
+    "[10, 14, 13, 29, 25, 37]",
+    "[10, 14, 29, 37, 13, 25]"
+   ],
+   "correct_index": 3,
+   "explanation": "Pass 1 inserts 10 -> [10, 29, 14, ...]; pass 2 inserts 14 -> [10, 14, 29, 37, 13, 25]; pass 3 checks 37 >= 29 (stays in place), leaving [10, 14, 29, 37, 13, 25] while 13 and 25 remain untouched.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 23-28, 37"
+  },
+  {
+   "id": "DSA-135",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 2,
+   "stem": "Using Lecture 10's exact operation formulas for Insertion Sort on reverse-sorted input of size n = 10 (where saving key, each shift, and placing key each count as 1 data movement), how many comparisons and data movements occur?",
+   "options": [
+    "45 comparisons and 63 movements",
+    "55 comparisons and 63 movements",
+    "45 comparisons and 45 movements",
+    "9 comparisons and 18 movements"
+   ],
+   "correct_index": 0,
+   "explanation": "Worst-case Insertion Sort performs n(n-1)/2 = 45 comparisons and (n^2 + 3n - 4)/2 = (100 + 30 - 4)/2 = 63 data movements.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 30-34"
+  },
+  {
+   "id": "DSA-136",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 2,
+   "stem": "A sorting algorithm inspects the array [38, -3, 47, 55, 1, 58, 16, 96, -84, 7] and after several passes produces [-84, -3, 1, 7, 16, 58, 47, 96, 38, 55]. Which elementary algorithm MUST have produced this intermediate snapshot?",
+   "options": [
+    "Insertion Sort (because the sorted prefix occupies the left side)",
+    "Bubble Sort (because the largest keys have settled at the right end)",
+    "Counting Sort",
+    "Selection Sort (because the 5 smallest keys -84, -3, 1, 7, 16 are in final sorted order at the front while remaining elements 58, 47, 96, 38, 55 include unsorted entries smaller than 58)"
+   ],
+   "correct_index": 3,
+   "explanation": "The first 5 elements are the global 5 smallest keys in final order, whereas the remaining items were not drawn from the initial prefix (unlike Insertion Sort) and the right end is not sorted (unlike Bubble Sort)—a hallmark of Selection Sort.",
+   "source": "Quizzes/Quiz 04 (Problem).jpg"
+  },
+  {
+   "id": "DSA-137",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 3,
+   "stem": "Why is standard array-based Selection Sort considered UNSTABLE (not guaranteed to preserve relative order of equal keys), whereas Insertion Sort with strict > shifting is stable?",
+   "options": [
+    "Because Selection Sort compares elements randomly.",
+    "Because Selection Sort uses O(n) extra array space.",
+    "Because Selection Sort can swap the element at position i past a duplicate copy of itself across a long distance to place the minimum into index i, whereas Insertion Sort shifts adjacent items and stops on equality.",
+    "Because Insertion Sort runs in O(n log n) time."
+   ],
+   "correct_index": 2,
+   "explanation": "In [2_a, 2_b, 1], Selection Sort swaps 2_a with 1, jumping 2_a behind 2_b and inverting their original relative order; Insertion Sort only swaps/shifts when strictly out of order.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 15-28; Lab Tasks/Week 11/Lab 10 Tasks (Solution).docx.txt, lines 112-191"
+  },
+  {
+   "id": "DSA-138",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 3,
+   "stem": "Run ascending Bubble Sort and Selection Sort on [29, 10, 14, 37, 13, 25]. How do their TOTAL element swap counts compare across the full sort?",
+   "options": [
+    "Bubble Sort: 4 swaps; Selection Sort: 4 swaps",
+    "Bubble Sort: 7 swaps; Selection Sort: 3 swaps",
+    "Bubble Sort: 15 swaps; Selection Sort: 5 swaps",
+    "Bubble Sort: 3 swaps; Selection Sort: 7 swaps"
+   ],
+   "correct_index": 1,
+   "explanation": "The array [29, 10, 14, 37, 13, 25] has 7 inversions, so Bubble Sort executes exactly 7 adjacent swaps, whereas Selection Sort performs only 3 swaps total.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 9-21; Lab Tasks/Week 11/Lab 10 Tasks (Bubble, Selection, Insertion Sort).pdf, pages 3-4"
+  },
+  {
+   "id": "DSA-139",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 3,
+   "stem": "Which statement accurately explains why Selection Sort is 'insensitive to input ordering' regarding comparison count, yet still valuable when swapping large structs without pointer indirection?",
+   "options": [
+    "It always executes n(n-1)/2 comparisons even on sorted arrays (Theta(n^2) best and worst case), but executes at most n-1 data swaps, minimizing costly record writes.",
+    "It exits after n comparisons on sorted arrays and executes O(n^2) swaps.",
+    "It skips inner comparisons whenever a[j] >= a[minIndex].",
+    "It uses binary search to find minIndex in O(n log n) total comparisons."
+   ],
+   "correct_index": 0,
+   "explanation": "Selection Sort's inner minimum scan runs unconditionally across all n(n-1)/2 pairs, yet moves elements at most once per outer iteration.",
+   "source": "Slides/Week 11/Lecture 10.pdf, slides 19-21, 35"
+  },
+  {
+   "id": "DSA-140",
+   "topic": "Elementary Comparison Sorts",
+   "difficulty": 3,
+   "stem": "Suppose an intermediate snapshot of sorting [38, -3, 47, 55, 1, 58, 16, 96, -84, 7] is [-3, 1, 38, 47, 55, 58, 16, 96, -84, 7]. Which algorithm produced this snapshot and how many elements has it processed?",
+   "options": [
+    "Selection Sort after 5 passes",
+    "Bubble Sort after 1 pass",
+    "Insertion Sort after 5 passes (the first 6 elements [-3, 1, 38, 47, 55, 58] are those original 6 prefixes sorted, while the last 4 elements [16, 96, -84, 7] remain completely untouched)",
+    "Quicksort after 1 Lomuto partition"
+   ],
+   "correct_index": 2,
+   "explanation": "Notice the suffix [16, 96, -84, 7] matches the input's last 4 elements verbatim, while the prefix [38, -3, 47, 55, 1, 58] has been rearranged into sorted order—characteristic of Insertion Sort after i = 5.",
+   "source": "Quizzes/Quiz 04 (Problem).jpg; Slides/Week 11/Lecture 10.pdf, slide 37"
+  },
+  {
+   "id": "DSA-141",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 1,
+   "stem": "Which algorithmic paradigm underpins both Merge Sort and Quick Sort?",
+   "options": [
+    "Greedy local choice",
+    "Dynamic programming memoization",
+    "Divide-and-Conquer (divide, recursively solve subproblems, combine)",
+    "Non-comparative digit bucketing"
+   ],
+   "correct_index": 2,
+   "explanation": "Both algorithms recursively split the array into smaller subarrays—Merge Sort splits at the midpoint and merges sorted halves, while Quick Sort partitions around a pivot and recurses.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 4-6"
+  },
+  {
+   "id": "DSA-142",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 1,
+   "stem": "What are the best-case, average-case, and worst-case time complexities of Merge Sort on an array of n elements?",
+   "options": [
+    "O(n), O(n log n), O(n^2)",
+    "O(n log n), O(n log n), O(n^2)",
+    "O(n), O(n), O(n log n)",
+    "O(n log n), O(n log n), O(n log n)"
+   ],
+   "correct_index": 3,
+   "explanation": "Because Merge Sort always divides the range evenly at mid = (left + right)/2 and merges in Theta(n) per level across log2 n levels, all cases run in Theta(n log n).",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 29-33; Assignments/Assignment 02 (Solution).docx.txt, lines 59-63"
+  },
+  {
+   "id": "DSA-143",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 1,
+   "stem": "Which comparison holds between Merge Sort and Quick Sort regarding auxiliary memory on arrays?",
+   "options": [
+    "Merge Sort is strictly in-place (O(1) stack and auxiliary space); Quick Sort requires O(n) temporary arrays.",
+    "Neither uses any stack space or heap buffer.",
+    "Both require O(n^2) extra heap space.",
+    "Merge Sort typically requires O(n) auxiliary buffer space for merging, whereas Quick Sort partitions in place using only O(log n) average (O(n) worst) call-stack space."
+   ],
+   "correct_index": 3,
+   "explanation": "Merge Sort allocates temporary left and right subarrays (O(n) space) during merge, while Quick Sort swaps elements directly inside the array.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 30-35; Lab Tasks/Week 12/Lab 11 Tasks (Solution).docx.txt, lines 387-389"
+  },
+  {
+   "id": "DSA-144",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 1,
+   "stem": "In the Lomuto partition scheme (Lecture 11 and Lab 11) where the last element A[high] is chosen as the pivot, what condition causes Quick Sort to hit its worst-case Theta(n^2) performance?",
+   "options": [
+    "Every partition splits the subarray roughly in half.",
+    "All elements are generated uniformly at random.",
+    "The array is already sorted or reverse-sorted (or all elements are equal with <= comparison), making every pivot produce an empty or 1-element partition vs. an (n-1)-element partition.",
+    "The array length is an exact power of 2."
+   ],
+   "correct_index": 2,
+   "explanation": "Always selecting A[high] on sorted or reverse-sorted data puts the extreme element at pivot index high or low, causing O(n) recursion depth with O(n) partition work per level.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 58-61; Lab Tasks/Week 12/Lab 11 Tasks (Solution).docx.txt, lines 383-384"
+  },
+  {
+   "id": "DSA-145",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 2,
+   "stem": "Apply standard ascending Lomuto PARTITION (using last element 21 as pivot, moving elements <= pivot to the left) to [18, 25, 11, 29, 14, 21]. What is the resulting array and pivot index (0-based)?",
+   "options": [
+    "[18, 11, 14, 21, 29, 25]; pivot at index 3",
+    "[18, 11, 14, 21, 25, 29]; pivot at index 3",
+    "[11, 14, 18, 21, 25, 29]; pivot at index 3",
+    "[18, 14, 11, 21, 25, 29]; pivot at index 2"
+   ],
+   "correct_index": 1,
+   "explanation": "Scanning j=0..4 swaps 11 with 25 (giving [18, 11, 25, 29, 14, 21]) and 14 with 25 (giving [18, 11, 14, 29, 25, 21]); finally swapping pivot 21 with 29 places 21 at index 3 in [18, 11, 14, 21, 25, 29].",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 43-57; Lab Tasks/Week 12/Lab 11 Tasks (Solution).docx.txt, lines 229-245"
+  },
+  {
+   "id": "DSA-146",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 2,
+   "stem": "When Merge Sort runs on an array of n = 7 distinct elements [38, 27, 43, 3, 9, 82, 10], how many times is the merge() function executed in total?",
+   "options": [
+    "3 times",
+    "14 times",
+    "7 times",
+    "6 times"
+   ],
+   "correct_index": 3,
+   "explanation": "Each merge call reduces the number of active sorted runs by 1, starting from n = 7 single-element runs down to 1 sorted run, so merge() executes n - 1 = 6 times.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 10-28"
+  },
+  {
+   "id": "DSA-147",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 2,
+   "stem": "Why does standard Merge Sort preserve stability during merge() when left[i] == right[j], and which comparison must be used to keep it stable in ascending order?",
+   "options": [
+    "Use left[i] < right[j] so the right subarray's element is emitted first.",
+    "Insert sentinel -infinity at the end of both halves.",
+    "Swap left[i] and right[j] before copying.",
+    "Use left[i] <= right[j] so the element from the earlier left subarray is copied to the output first on ties."
+   ],
+   "correct_index": 3,
+   "explanation": "All elements in the left half preceded all elements in the right half originally; picking left[i] when left[i] <= right[j] preserves original relative order on equal keys.",
+   "source": "Semester Project/Semester Project Report.docx.txt, line 166; Slides/Week 12/Lecture 11.pdf, slides 14-27"
+  },
+  {
+   "id": "DSA-148",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 2,
+   "stem": "In Lab 11's empirical benchmark of 10,000 products/students, Quick Sort (15.9 ms) beat Merge Sort (42.6 ms) on random data, yet exploded to ~3100 ms while Merge Sort stayed ~27 ms on already-sorted data. What explains BOTH results?",
+   "options": [
+    "Quick Sort is parallelized by the compiler only on random inputs.",
+    "Merge Sort uses a worst-case pivot on random arrays and switches to Insertion Sort on sorted arrays.",
+    "On random data, in-place Quick Sort avoids per-merge temporary vector heap allocations and has better cache locality; on sorted data, last-element pivot triggers O(n^2) skewed partitions while Merge Sort always stays O(n log n).",
+    "Merge Sort performs O(n^2) comparisons on random data."
+   ],
+   "correct_index": 2,
+   "explanation": "Avoiding heap buffer allocations makes in-place Quick Sort faster on random inputs, while sorted data forces Lomuto's last-element pivot into O(n) unbalanced recursion depth.",
+   "source": "Lab Tasks/Week 12/Lab 11 Tasks (Solution).docx.txt, lines 360-391"
+  },
+  {
+   "id": "DSA-149",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 3,
+   "stem": "Suppose Quick Sort consistently produces a lopsided 9-to-1 split at every level (T(n) = T(9n/10) + T(n/10) + Theta(n)) as analyzed in Lecture 11. What is its asymptotic running time?",
+   "options": [
+    "Theta(n log n), because every constant-fraction split leaves recursion depth O(log_{10/9} n) = O(log n) with O(n) work per full level",
+    "Theta(n^2), because any uneven split produces quadratic time",
+    "Theta(n), because one side shrinks by 90%",
+    "Theta(n (log n)^2)"
+   ],
+   "correct_index": 0,
+   "explanation": "Any fixed proportional split yields maximum recursion depth log_{10/9}(n) = Theta(log n) and at most cn work per level, giving Theta(n log n) overall.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 64-68"
+  },
+  {
+   "id": "DSA-150",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 3,
+   "stem": "According to Lecture 11, why do C++ standard libraries often favor Quicksort-style in-place partitioning while Java's object sort favors Mergesort?",
+   "options": [
+    "C++ forbids recursive merging; Java forbids in-place array indexing.",
+    "Quicksort is strictly stable in C++ and unstable in Java.",
+    "In C++, copying/moving whole objects into temporary buffers can be expensive while inline comparisons are fast (favoring in-place Quicksort); in Java, arrays hold lightweight object references (cheap moves) while comparator calls are virtual methods (favoring Mergesort's fewer comparisons and stability).",
+    "Java arrays have no stack frames for Quicksort."
+   ],
+   "correct_index": 2,
+   "explanation": "Lecture 11 notes that C++ templates inline comparisons cheaply while object swaps stay in-place; in Java, moving references is cheap while dynamic method comparisons cost more, making Merge Sort's lower comparison count and stability attractive.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 74-77"
+  },
+  {
+   "id": "DSA-151",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 2,
+   "stem": "In the Semester Project (Iceberg Brawler), why did the team choose Merge Sort for final match/round leaderboard ranking while using in-place Quick Sort on outgoing network snapshots?",
+   "options": [
+    "Merge Sort guarantees O(n log n) time and stability so tied scores preserve deterministic fallback order, while median-of-three Quick Sort avoids extra heap allocations on live snapshot packets.",
+    "Merge Sort runs in O(n) time on tied integers, while Quick Sort sorts strings only.",
+    "Quick Sort is guaranteed O(n log n) in all worst-case inputs while Merge Sort is O(n^2).",
+    "Merge Sort is in-place O(1) while Quick Sort requires O(n) auxiliary space."
+   ],
+   "correct_index": 0,
+   "explanation": "Stability in Merge Sort keeps equal-score players deterministically ordered, and worst-case O(n log n) bounds latency, while median-of-three Quick Sort sorts snapshot entries by PlayerId in place.",
+   "source": "Semester Project/Semester Project Report.docx.txt, lines 144-153, 166"
+  },
+  {
+   "id": "DSA-152",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 3,
+   "stem": "In Lecture 11's Lomuto partition loop (with <= pivot moving left), what happens if ALL n elements in the input array are identical and the last element is picked as pivot?",
+   "options": [
+    "All n - 1 earlier elements satisfy <= pivot, so pivot moves to index high (an (n-1) vs. 0 split), causing Theta(n^2) total time unless a 3-way partition or Hoare partition is used.",
+    "Every iteration swaps and splits the array right at the midpoint n / 2.",
+    "Partition immediately aborts in O(1) time.",
+    "The array splits evenly into n / 2 equal pairs."
+   ],
+   "correct_index": 0,
+   "explanation": "With <= pivot in Lomuto partitioning, every duplicate passes to the left region, placing the pivot at the very end every call and degrading Quick Sort to Theta(n^2).",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 44-61; Lab Tasks/Week 12/Lab 11 Tasks (Solution).docx.txt, lines 221-245"
+  },
+  {
+   "id": "DSA-153",
+   "topic": "Divide-and-Conquer Sorts: Merge and Quick Sort",
+   "difficulty": 3,
+   "stem": "In Merge Sort's textbook merge() procedure (Lecture 11), why are sentinel infinity values placed at the ends of temporary left and right subarrays, and what alternative does Lab 11's C++ implementation use?",
+   "options": [
+    "Sentinels mark hash collisions; Lab 11 uses a circular queue instead.",
+    "Sentinels avoid checking whether either subarray has run empty inside the main merge loop; without sentinels (as in Lab 11), two cleanup while-loops copy any leftover tail elements.",
+    "Sentinels reduce auxiliary space from O(n) to O(1).",
+    "Sentinels force Quick Sort to become stable."
+   ],
+   "correct_index": 1,
+   "explanation": "Placing +infinity sentinels stops exhausted halves from winning comparisons until both reach their sentinels; Lab 11 avoids sentinels (safe for arbitrary types) by appending leftover elements after the main comparison loop.",
+   "source": "Slides/Week 12/Lecture 11.pdf, slides 14-18; Lab Tasks/Week 12/Lab 11 Tasks (Merge & Quick Sort).pdf, page 3"
+  },
+  {
+   "id": "DSA-154",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 1,
+   "stem": "What is the theoretical asymptotic lower bound for ANY general comparison-based sorting algorithm sorting n arbitrary keys in the worst case?",
+   "options": [
+    "Omega(n)",
+    "Omega(log n)",
+    "Omega(n^2)",
+    "Omega(n log n)"
+   ],
+   "correct_index": 3,
+   "explanation": "Decision-tree analysis proves that sorting n elements using only pairwise comparisons requires at least log2(n!) = Omega(n log n) comparisons in the worst case.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 3-4"
+  },
+  {
+   "id": "DSA-155",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 1,
+   "stem": "How do Counting Sort and Radix Sort break past the Omega(n log n) comparison sorting lower bound?",
+   "options": [
+    "By comparing three elements simultaneously in one CPU instruction",
+    "By using key values or individual digits/characters directly to index counting buckets rather than comparing keys pairwise",
+    "By storing elements inside an AVL tree first",
+    "By discarding duplicate keys during partitioning"
+   ],
+   "correct_index": 1,
+   "explanation": "Non-comparison sorts exploit numeric range or fixed-width digit structure to compute output positions directly via bucket counts instead of pairwise < comparisons.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 4-8; Lab Tasks/Week 13/Lab 12 Tasks (Solution).docx.txt, line 104"
+  },
+  {
+   "id": "DSA-156",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 1,
+   "stem": "In standard Least Significant Digit (LSD) Radix Sort on decimal integers, in what order are the digit positions processed?",
+   "options": [
+    "From the leftmost (most significant) digit to the units digit",
+    "From the units (least significant) digit upward toward the most significant digit",
+    "In random digit order per pass",
+    "Only even-indexed digits are sorted"
+   ],
+   "correct_index": 1,
+   "explanation": "LSD Radix Sort makes passes from the rightmost units digit upward to the most significant digit, relying on a stable inner sort at every digit position.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 16-22; Lab Tasks/Week 13/Lab 12 Tasks (Counting & Radix Sort).pdf, page 7"
+  },
+  {
+   "id": "DSA-157",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 2,
+   "stem": "Ascending Counting Sort runs on A = [2, 0, 3, 2, 1, 3, 0, 2] (indices 0..7, key range 0..3). After computing cumulative counts [2, 3, 6, 8], the output array of length 8 is filled by scanning A from RIGHT TO LEFT (indices 7, 6, 5). What is the partially filled output array right after placing the first 3 elements (A[7], A[6], A[5])?",
+   "options": [
+    "[0, _, _, _, _, 2, _, 3]",
+    "[_, 0, 1, _, _, 2, _, _]",
+    "[_, 0, _, _, _, 2, _, 3]",
+    "[0, _, _, _, 2, _, 3, _]"
+   ],
+   "correct_index": 2,
+   "explanation": "A[7]=2 decrements cum[2] 6->5 placing 2 at index 5; A[6]=0 decrements cum[0] 2->1 placing 0 at index 1; A[5]=3 decrements cum[3] 8->7 placing 3 at index 7, giving [_, 0, _, _, _, 2, _, 3].",
+   "source": "Quizzes/Quiz 05 (Problem).jpg; Slides/Week 13/Lecture 12.pdf, slides 5-9"
+  },
+  {
+   "id": "DSA-158",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 2,
+   "stem": "Execute LSD Radix Sort in base 10 on [329, 457, 657, 839, 436, 720, 355]. What is the array order immediately AFTER pass 1 (units digit) and immediately AFTER pass 2 (tens digit)?",
+   "options": [
+    "After pass 1: [720, 329, 436, 839, 355, 457, 657]; After pass 2: [329, 355, 436, 457, 657, 720, 839]",
+    "After pass 1: [720, 355, 436, 457, 657, 329, 839]; After pass 2: [720, 329, 436, 839, 355, 457, 657]",
+    "After pass 1: [720, 355, 436, 657, 457, 839, 329]; After pass 2: [329, 720, 436, 839, 355, 457, 657]",
+    "After pass 1: [329, 355, 436, 457, 657, 720, 839]; After pass 2: [720, 355, 436, 457, 657, 329, 839]"
+   ],
+   "correct_index": 1,
+   "explanation": "Units digits 0,5,6,7,7,9,9 preserve 457 before 657 and 329 before 839. Tens digits 2,2,3,3,5,5,5 then keep 720 before 329, 436 before 839, and 355, 457, 657 in order.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 17-20; Quizzes/Quiz 05 (Problem).jpg"
+  },
+  {
+   "id": "DSA-159",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 2,
+   "stem": "What are the time and auxiliary-space complexities of Counting Sort on n records whose integer keys span a range of size k (from MIN to MAX, inclusive)?",
+   "options": [
+    "Time Theta(n + k), Space Theta(n + k)",
+    "Time Theta(n log k), Space Theta(k)",
+    "Time Theta(n * k), Space Theta(1)",
+    "Time Theta(k log n), Space Theta(n)"
+   ],
+   "correct_index": 0,
+   "explanation": "Counting Sort makes O(n) passes over input and output of size n alongside O(k) passes over the count array of length k, requiring Theta(n + k) time and Theta(n + k) extra space.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 8-12; Lab Tasks/Week 13/Lab 12 Tasks (Solution).docx.txt, lines 106-107"
+  },
+  {
+   "id": "DSA-160",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 2,
+   "stem": "Suppose we run Counting Sort on just 4 integers: [1, 2, 1, 10000]. Why does Lecture 12 warn against using Counting Sort directly here?",
+   "options": [
+    "Because Counting Sort cannot handle duplicate numbers like 1.",
+    "Because even though n = 4 is tiny, the count array must allocate k = 10001 buckets and zero/accumulate all 10001 entries, wasting huge time and RAM relative to n.",
+    "Because Counting Sort shifts values into negative indices.",
+    "Because 10000 overflows 64-bit integers."
+   ],
+   "correct_index": 1,
+   "explanation": "Counting Sort scales with k = max - min + 1 rather than solely n; sparse huge ranges like arbitrary 32-bit integers make O(n + k) impractical in both memory and time.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 11-12; Lab Tasks/Week 13/Lab 12 Tasks (Solution).docx.txt, line 111"
+  },
+  {
+   "id": "DSA-161",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 3,
+   "stem": "Why MUST each digit-level counting-sort pass inside LSD Radix Sort be stable (often achieved by iterating input RIGHT TO LEFT)?",
+   "options": [
+    "Unstable counting passes reverse base-10 digits into base-2.",
+    "Without stability, Counting Sort drops duplicate tracking codes completely.",
+    "Stability guarantees O(1) auxiliary memory across passes.",
+    "Without stability, a pass on a higher-order digit (like tens or hundreds) would scramble the sorted ordering already established across lower-order digits among keys sharing the same higher digit."
+   ],
+   "correct_index": 3,
+   "explanation": "When two keys tie on the current digit (e.g., 457 and 436 when sorting by hundreds), stability preserves their relative order from earlier units/tens passes (436 before 457).",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 18-22; Lab Tasks/Week 13/Lab 12 Tasks (Solution).docx.txt, lines 109, 192"
+  },
+  {
+   "id": "DSA-162",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 3,
+   "stem": "In Assignment 2, how did the IEEE-754 Radix Sort overload sort arbitrary positive and negative 32-bit floats in O(d * n) linear time WITHOUT precision loss from decimal scaling?",
+   "options": [
+    "By multiplying every float by 10^9 and casting to int.",
+    "By mapping raw 32-bit patterns to sortable uint32_t keys (inverting all 32 bits for negatives, flipping only the sign bit for non-negatives, normalizing -0.0f to +0.0f), running four 8-bit LSD passes, and reversing the bit map.",
+    "By sorting exponent and mantissa strings using Quick Sort.",
+    "By discarding negative signs before sorting and merging later."
+   ],
+   "correct_index": 1,
+   "explanation": "IEEE-754 floats are lexicographically ordered in sign-magnitude representation; flipping the sign bit on non-negatives and bitwise-inverting negatives produces monotone uint32_t keys sorted cleanly in 4 byte passes.",
+   "source": "Assignments/Assignment 02 (Solution).docx.txt, lines 37-42"
+  },
+  {
+   "id": "DSA-163",
+   "topic": "Linear-Time Non-Comparison Sorts",
+   "difficulty": 3,
+   "stem": "According to Lecture 12, why might an asymptotic Theta(n) Radix Sort (d fixed-width decimal passes over base b = 10) still run SLOWER in wall-clock time than tuned in-place Quicksort on moderately large RAM arrays, and what if k is around log_d n digits?",
+   "options": [
+    "Radix Sort is Theta(n^2) when k is constant.",
+    "Quicksort never executes more than n comparisons.",
+    "Radix Sort makes multiple O(n) copying passes with poor spatial cache locality and O(n + b) extra buffers (and becomes Theta(n log_b n) if key bit-length grows as log n), whereas in-place Quicksort exploits CPU caches heavily.",
+    "Radix Sort requires building a BST between digit passes."
+   ],
+   "correct_index": 2,
+   "explanation": "Each digit pass allocates/writes an auxiliary buffer and scatters writes across buckets, giving higher constant factors and worse cache locality than in-place Quicksort unless d is tiny relative to log n.",
+   "source": "Slides/Week 13/Lecture 12.pdf, slides 23-29; Lab Tasks/Week 13/Lab 12 Tasks (Solution).docx.txt, line 198"
+  },
+  {
+   "id": "DSA-164",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 1,
+   "stem": "What is a hash collision in a hash table?",
+   "options": [
+    "When the hash function returns a negative array index",
+    "When a search key is absent from the hash table",
+    "When two distinct keys map to the exact same slot index in the hash table",
+    "When an array resize fails with bad_alloc"
+   ],
+   "correct_index": 2,
+   "explanation": "Because the key universe usually vastly exceeds table capacity m, the pigeonhole principle ensures different keys can hash to the same index, causing a collision.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 15-17; Lab Tasks/Week 14/Lab 13 Tasks (Hash Tables & Basic Graphs).pdf, page 2"
+  },
+  {
+   "id": "DSA-165",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 1,
+   "stem": "In the Lab 13 separate-chaining HashTable (table[TABLE_SIZE] using std::list<StudentRecord>), what are the expected AVERAGE-case vs. WORST-case lookup complexities when n records are stored in m buckets?",
+   "options": [
+    "O(log n) average; O(n) worst case",
+    "O(1) average (under uniform hashing and bounded load factor n/m); O(n) worst case (if all n keys collide into one bucket)",
+    "O(1) average; O(log n) worst case",
+    "O(n) average; O(n^2) worst case"
+   ],
+   "correct_index": 1,
+   "explanation": "With a good hash function and small constant load factor, each chain has O(1) expected length; if every key hashes to the same bucket, searching degenerates to scanning a single list of length n.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 43-47; Semester Project/Semester Project Report.docx.txt, line 116"
+  },
+  {
+   "id": "DSA-166",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 1,
+   "stem": "Which collision-resolution technique resolves collisions by storing all keys that hash to the same bucket index inside a linked list attached to that bucket?",
+   "options": [
+    "Linear probing",
+    "Quadratic probing",
+    "Double hashing",
+    "Separate chaining"
+   ],
+   "correct_index": 3,
+   "explanation": "Separate chaining (open hashing) keeps an array of linked lists (buckets), appending colliding items to the bucket's chain rather than probing other slots in the main table.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 41-46; Lab Tasks/Week 14/Lab 13 Tasks (Hash Tables & Basic Graphs).pdf, page 3"
+  },
+  {
+   "id": "DSA-167",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 1,
+   "stem": "When choosing TABLE_SIZE for a division-method hash function h(key) = key % TABLE_SIZE (such as 701 in Lecture 13), what property is preferred to minimize collisions on patterned keys?",
+   "options": [
+    "An exact power of 2 such as 512",
+    "An even multiple of 10",
+    "A prime number not close to a power of 2",
+    "A number strictly smaller than the number of inserted keys"
+   ],
+   "correct_index": 2,
+   "explanation": "Using a prime divisor avoids aligning with regular strides or low-order bit/decimal patterns in keys (unlike powers of 2 or multiples of 10), distributing keys more uniformly across buckets.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 9-12"
+  },
+  {
+   "id": "DSA-168",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 2,
+   "stem": "In Lab 13 Task 1, TABLE_SIZE = 10 and hashFunction(id) = id % 10. If student IDs [101, 111, 121, 205, 305, 405, 512, 622] are inserted sequentially into an initially empty separate-chaining table, how many collisions occur in total (counting each insert into a non-empty bucket as 1 collision)?",
+   "options": [
+    "3 collisions",
+    "4 collisions",
+    "6 collisions",
+    "5 collisions"
+   ],
+   "correct_index": 3,
+   "explanation": "Buckets 1, 5, and 2 are first occupied by 101, 205, and 512 (0 collisions). Subsequent keys 111, 121 (bucket 1), 305, 405 (bucket 5), and 622 (bucket 2) hit occupied buckets, producing 2 + 2 + 1 = 5 collisions.",
+   "source": "Lab Tasks/Week 14/Lab 13 Tasks (Hash Tables & Basic Graphs).pdf, page 3"
+  },
+  {
+   "id": "DSA-169",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 2,
+   "stem": "A hash table of size m = 11 uses h(k) = k % 11 with Linear Probing (wrapping modulo 11). Insert keys [22, 1, 13, 11, 24, 33, 18] in that order into an empty table. At what final slot index is key 33 stored, and how many slots did key 33 probe?",
+   "options": [
+    "Slot 0; 1 probe",
+    "Slot 6; 7 probes",
+    "Slot 4; 5 probes",
+    "Slot 5; 6 probes"
+   ],
+   "correct_index": 3,
+   "explanation": "22->0, 1->1, 13->2; 11 hashes to 0 -> probes 0,1,2 -> lands at 3; 24 hashes to 2 -> probes 2,3 -> lands at 4; 33 hashes to 0 -> probes 0,1,2,3,4,5 (6 probes) and lands at slot 5.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 19-28"
+  },
+  {
+   "id": "DSA-170",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 2,
+   "stem": "A hash table of size m = 11 uses quadratic probing with probe sequence (h(k) + i^2) % 11 for i = 0, 1, 2, ... where h(k) = k % 11. Keys [10, 21, 32, 43, 54] are inserted in order. At what slot indices do keys 32, 43, and 54 land respectively?",
+   "options": [
+    "32 at slot 1; 43 at slot 4; 54 at slot 9",
+    "32 at slot 3; 43 at slot 8; 54 at slot 4",
+    "32 at slot 2; 43 at slot 3; 54 at slot 4",
+    "32 at slot 3; 43 at slot 7; 54 at slot 5"
+   ],
+   "correct_index": 1,
+   "explanation": "All five keys hash to h0 = 10. 10 takes (10+0)%11=10; 21 takes (10+1)%11=0; 32 takes (10+4)%11=3; 43 takes (10+9)%11=8; 54 takes (10+16)%11=4.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 34-36"
+  },
+  {
+   "id": "DSA-171",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 2,
+   "stem": "What structural issue specifically degrades Linear Probing performance as the table fills, and how does Quadratic Probing alleviate it?",
+   "options": [
+    "Linear probing wastes pointers per node; quadratic probing omits all pointers.",
+    "Linear probing suffers from primary clustering (contiguous runs of occupied slots merge and lengthen probe chains); quadratic probing steps by i^2 to scatter colliding probes across non-adjacent slots.",
+    "Linear probing fails modulo prime table sizes; quadratic probing requires even sizes.",
+    "Linear probing cannot use tombstones on deletion."
+   ],
+   "correct_index": 1,
+   "explanation": "Because linear probing checks slots h, h+1, h+2, keys hashing anywhere inside a contiguous block extend that same cluster; quadratic steps prevent primary clustering (leaving only secondary clustering on identical initial hashes).",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 29-37"
+  },
+  {
+   "id": "DSA-172",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 3,
+   "stem": "In an open-addressing hash table (Lecture 13 and Semester Project HashMap), why must deleting a key mark its slot as DELETED (a tombstone) instead of simply resetting the slot to EMPTY?",
+   "options": [
+    "Tombstones automatically compact the array back to index 0.",
+    "EMPTY slots cannot be overwritten by future insertions.",
+    "Resetting to EMPTY breaks probe chains for keys inserted earlier that collided at or passed over that slot, causing find() to stop prematurely and falsely report missing keys.",
+    "C++ forbids assigning nullptr to array cells after insertion."
+   ],
+   "correct_index": 2,
+   "explanation": "Search terminates upon hitting an EMPTY slot; if a deleted intermediate slot became EMPTY instead of a tombstone, keys lying further along that probe chain would become unreachable.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 24-28; Semester Project/Semester Project Report.docx.txt, line 160"
+  },
+  {
+   "id": "DSA-173",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 3,
+   "stem": "Under Quadratic Probing (h(k) + i^2) % m, what two table conditions guarantee an insertion will always find an empty slot when at least half the table is empty (Lecture 13)?",
+   "options": [
+    "m is a prime number and the load factor is <= 0.5 (table at most half full).",
+    "m is a power of 2 and the load factor is <= 0.9.",
+    "m is a multiple of 10 and tombstones are forbidden.",
+    "Keys must be inserted in sorted ascending order."
+   ],
+   "correct_index": 0,
+   "explanation": "When table size m is prime and load factor <= 0.5, the first ceil(m/2) quadratic offsets (h + i^2) % m are guaranteed to probe distinct indices without failing prematurely.",
+   "source": "Slides/Week 14/Lecture 13.pdf, slides 36-39"
+  },
+  {
+   "id": "DSA-174",
+   "topic": "Hash Tables and Collision Resolution",
+   "difficulty": 3,
+   "stem": "In the Semester Project's open-addressing HashMap, why does the rehash trigger check (occupied + tombstones) > 0.7 * capacity rather than counting ONLY currently occupied active entries?",
+   "options": [
+    "Because tombstones are treated as empty during lookups, speeding up searches.",
+    "Because linear probing forbids more than 1 tombstone per table.",
+    "Because tombstones occupy twice as many bytes as active keys.",
+    "Because both active entries and tombstones force search/probe chains to keep stepping rather than stopping; excessive tombstones degrade lookups toward O(n) unless cleared by rehashing."
+   ],
+   "correct_index": 3,
+   "explanation": "Unlike EMPTY slots, tombstones do not halt an unsuccessful search; tracking occupied + tombstones ensures load-factor triggers clear stale tombstones before probe lengths explode.",
+   "source": "Semester Project/Semester Project Report.docx.txt, lines 115, 160"
+  },
+  {
+   "id": "DSA-175",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 1,
+   "stem": "In an Adjacency List representation of an undirected graph with |V| vertices and |E| edges, how is each undirected edge (u, v) stored (as in Lab 13 and Lab 14)?",
+   "options": [
+    "Only v is stored inside adj[u].",
+    "u and v are merged into a single vertex.",
+    "An |V| x |V| boolean matrix stores 1 at (u, v) only.",
+    "v is appended to adj[u] AND u is appended to adj[v], storing 2|E| edge entries across all lists."
+   ],
+   "correct_index": 3,
+   "explanation": "Two-way connectivity in an undirected graph places neighbor v in adj[u] and neighbor u in adj[v], giving total list entries equal to the sum of degrees = 2|E|.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 29-31; Lab Tasks/Week 14/Lab 13 Tasks (Hash Tables & Basic Graphs).pdf, page 6"
+  },
+  {
+   "id": "DSA-176",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 1,
+   "stem": "What space complexity does an Adjacency Matrix require to represent a graph of |V| vertices and |E| edges?",
+   "options": [
+    "Theta(|V|^2)",
+    "Theta(|V| + |E|)",
+    "Theta(|E| log |V|)",
+    "Theta(|V| * |E|)"
+   ],
+   "correct_index": 0,
+   "explanation": "An adjacency matrix allocates a |V| by |V| table storing every vertex pair regardless of how few edges exist, taking Theta(|V|^2) space.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 23-28"
+  },
+  {
+   "id": "DSA-177",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 1,
+   "stem": "Which data structure drives Breadth-First Search (BFS) on a graph, and which drives iterative/recursive Depth-First Search (DFS)?",
+   "options": [
+    "BFS uses a Stack; DFS uses a Queue.",
+    "BFS uses a hash table; DFS uses a circular buffer.",
+    "Both BFS and DFS require a Max-Heap.",
+    "BFS uses a FIFO Queue; DFS uses recursion (call stack) or an explicit Stack."
+   ],
+   "correct_index": 3,
+   "explanation": "BFS explores distance layers outward using a FIFO queue, while DFS plunges down paths using the call stack or an explicit stack.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 43-60; Quizzes/Quiz 06 (Problem).jpg"
+  },
+  {
+   "id": "DSA-178",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 1,
+   "stem": "In a simple undirected graph, what does the Handshaking Lemma say about the sum of degrees across all vertices?",
+   "options": [
+    "The sum equals |V| - 1.",
+    "The sum equals |E| / 2.",
+    "The sum equals |V|^2.",
+    "The sum equals 2 * |E| (twice the number of edges)."
+   ],
+   "correct_index": 3,
+   "explanation": "Each undirected edge contributes 1 to the degree of both its endpoints, so summing vertex degrees yields 2|E|.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 7-9, 31"
+  },
+  {
+   "id": "DSA-179",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 2,
+   "stem": "For an undirected graph represented by an Adjacency List, in Lab 14 Task 1's campus map (vertices 1..8, edges (1,2),(1,3),(2,4),(3,4),(3,5),(4,6),(5,6),(6,7),(7,8) stored in ascending neighbor order), run BFS starting at vertex 1. What is the shortest hop distance to vertex 8 and the BFS discovery visit order?",
+   "options": [
+    "Distance 4; visit order 1, 2, 4, 6, 7, 8, 3, 5",
+    "Distance 5; visit order 1, 3, 5, 6, 7, 8, 2, 4",
+    "Distance 5; visit order 1, 2, 3, 4, 5, 6, 7, 8",
+    "Distance 6; visit order 1, 2, 3, 4, 6, 5, 7, 8"
+   ],
+   "correct_index": 2,
+   "explanation": "BFS visits layer 0: [1], layer 1: [2, 3], layer 2: [4, 5], layer 3: [6], layer 4: [7], layer 5: [8], yielding visit order 1,2,3,4,5,6,7,8 and minimum edge count 5 to vertex 8.",
+   "source": "Lab Tasks/Week 15/Lab 14 Tasks (Graph Traversal).pdf, pages 2-3"
+  },
+  {
+   "id": "DSA-180",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 2,
+   "stem": "In Lab 14 Task 2's directed dependency graph (1->2, 2->3, 2->4, 3->7, 4->7, 5->6, 6->8, 7->8, 8->5), starting DFS at service 1 reaches all 8 services in order 1, 2, 3, 7, 8, 5, 6, 4. If service 7 fails and DFS ignores vertex 7, which services become unreachable from service 1?",
+   "options": [
+    "Only service 7",
+    "Services 4, 5, 6, 7, and 8",
+    "Services 3, 4, and 7",
+    "Services 5, 6, 7, and 8"
+   ],
+   "correct_index": 3,
+   "explanation": "Without node 7, DFS still reaches 1 -> 2 -> 3 and 2 -> 4, but both 3 and 4 only enter the {5, 6, 8} cycle through 7, so 5, 6, 7, and 8 become unreachable.",
+   "source": "Lab Tasks/Week 15/Lab 14 Tasks (Graph Traversal).pdf, pages 4-5; Lab Tasks/Week 15/Lab 14 Tasks (Solution).docx.txt, lines 290-308"
+  },
+  {
+   "id": "DSA-181",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 2,
+   "stem": "When comparing Adjacency Matrix vs. Adjacency List representations for a graph with |V| vertices and |E| edges, when does the matrix representation become competitive or preferable in Assignment 3?",
+   "options": [
+    "When the graph is very sparse (|E| = O(|V|))",
+    "When the graph is dense (e.g., |E| > |V|^2 / 4) and O(1) edge-existence queries (u, v) matter more than memory",
+    "Whenever vertex labels are strings rather than integers",
+    "When performing BFS on a disconnected tree"
+   ],
+   "correct_index": 1,
+   "explanation": "Adjacency Lists use Theta(|V| + |E|) space ideal for sparse graphs, whereas dense graphs fill most of the |V|^2 matrix and benefit from O(1) edge-lookup without pointer/vector scanning.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 23-32; Assignments/Assignment 03 (Solution).docx.txt, lines 20, 54-58"
+  },
+  {
+   "id": "DSA-182",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 2,
+   "stem": "In Lecture 14's BFS and DFS algorithms using adjacency lists, what is the tight asymptotic running time across a graph with |V| vertices and |E| edges?",
+   "options": [
+    "O(|V|^2)",
+    "O(|V| * |E|)",
+    "O(|V| + |E|)",
+    "O(|E| log |V|)"
+   ],
+   "correct_index": 2,
+   "explanation": "Each reachable vertex is enqueued or discovered once (O(|V|)) and its adjacency list is scanned once (O(|E|) directed or 2|E| undirected), yielding O(|V| + |E|) overall.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 48-50, 62-63"
+  },
+  {
+   "id": "DSA-183",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 2,
+   "stem": "How does Lecture 14 define a Directed Acyclic Graph (DAG) and a Clique in an undirected graph?",
+   "options": [
+    "A DAG has undirected cycles; a Clique has no edges.",
+    "A DAG requires weighted negative edges; a Clique is a bipartite graph.",
+    "A DAG is a directed graph containing no directed cycles; a Clique is a complete subgraph where every pair of vertices is directly connected by an edge.",
+    "A DAG is always disconnected; a Clique is a rooted tree."
+   ],
+   "correct_index": 2,
+   "explanation": "A DAG is a directed graph without any directed cycles (modeling dependencies/schedules), while a Clique is a subset of vertices with all possible pairwise undirected edges present.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 13-21"
+  },
+  {
+   "id": "DSA-184",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 3,
+   "stem": "During DFS on a directed graph with vertices colored WHITE (unvisited), GRAY (on active recursion stack), and BLACK (finished), encountering an edge (u, v) to a GRAY vertex vs. a BLACK vertex classifies (u, v) as what edge types?",
+   "options": [
+    "GRAY -> Tree edge; BLACK -> Back edge",
+    "GRAY -> Forward edge; BLACK -> Back edge",
+    "GRAY -> Cross edge; BLACK -> Tree edge",
+    "GRAY -> Back edge; BLACK -> Forward edge (if d[u] < d[v]) or Cross edge (if d[u] > d[v])"
+   ],
+   "correct_index": 3,
+   "explanation": "Reaching an active GRAY ancestor closes a directed cycle (Back edge). Reaching an already finished BLACK vertex is a Forward edge if v is a descendant (d[u] < d[v]) or a Cross edge otherwise.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 64-73"
+  },
+  {
+   "id": "DSA-185",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 3,
+   "stem": "Run DFS from vertex A (time starting at 1, neighbors visited in listed order) on directed graph A:[B,D], B:[C], C:[A,D], D:[E], E:[C]. What are the discovery/finish timestamps of A and D, and how is edge (A, D) classified when A scans its second neighbor?",
+   "options": [
+    "A: (1, 10), D: (4, 7); edge (A, D) is a Back edge",
+    "A: (1, 8), D: (2, 5); edge (A, D) is a Tree edge",
+    "A: (1, 10), D: (4, 7); edge (A, D) is a Forward edge",
+    "A: (1, 10), D: (5, 6); edge (A, D) is a Cross edge"
+   ],
+   "correct_index": 2,
+   "explanation": "DFS walks A(1)->B(2)->C(3)->D(4)->E(5), finishes E(6), D(7), C(8), B(9), then checks A's second neighbor D which is already BLACK with d[A]=1 < d[D]=4, making (A, D) a Forward edge before A finishes at 10.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 60-73"
+  },
+  {
+   "id": "DSA-186",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 3,
+   "stem": "What fundamental theorem in Lecture 14 links DFS edge classification to directed cycles?",
+   "options": [
+    "A directed graph is a DAG if and only if BFS discovers no cross edges.",
+    "A directed graph has a cycle if and only if it has any forward edges.",
+    "A directed graph is acyclic (a DAG) if and only if a DFS of the graph produces NO back edges.",
+    "Every edge in a DAG must be a back edge."
+   ],
+   "correct_index": 2,
+   "explanation": "A back edge leads from a vertex u to a currently active GRAY ancestor v, forming a directed cycle v ~> u -> v; absence of back edges guarantees no cycles exist.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 74-78"
+  },
+  {
+   "id": "DSA-187",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 3,
+   "stem": "Why does standard BFS always yield the shortest path in number of edges (hops) from source s on an UNWEIGHTED graph, yet fail on general weighted graphs?",
+   "options": [
+    "Because BFS refuses to inspect weighted adjacency lists.",
+    "Because BFS visits vertices in strictly non-decreasing edge-count layers (distance 0, 1, 2, ...), whereas a path with MORE edges can have a SMALLER total weight sum than a 1-edge path.",
+    "Because BFS only visits one vertex per distance layer.",
+    "Because BFS runs in O(V^2) on weighted edges."
+   ],
+   "correct_index": 1,
+   "explanation": "When every edge costs 1, layer-by-layer queue expansion discovers minimum-hop paths first; with arbitrary weights, a 2-hop path of weights 1+1 beats a 1-hop path of weight 10.",
+   "source": "Slides/Week 14/Lecture 14.pdf, slides 43-51; Lab Tasks/Week 16/Lab 15 Tasks (Open Ended Lab).pdf, pages 2, 6"
+  },
+  {
+   "id": "DSA-188",
+   "topic": "Graphs, Representations, BFS, and DFS",
+   "difficulty": 3,
+   "stem": "In Assignment 3's bfsAndBipartiteCheck, how does BFS test whether an undirected graph is bipartite in O(V + E) time?",
+   "options": [
+    "By checking whether every vertex has even degree",
+    "By checking whether the graph has fewer than V edges",
+    "By 2-coloring vertices with alternating colors on every discovered edge (u, v) and returning false if an edge connects two vertices already assigned the same color (indicating an odd-length cycle)",
+    "By running Kruskal's MST and checking edge count"
+   ],
+   "correct_index": 2,
+   "explanation": "A graph is bipartite iff it contains no odd-length cycles; assigning opposite colors across each BFS edge detects any same-color conflict immediately.",
+   "source": "Assignments/Assignment 03 (Solution).docx.txt, lines 20, 50-53, 102"
+  },
+  {
+   "id": "DSA-189",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 1,
+   "stem": "For which class of graphs is a Topological Sort defined?",
+   "options": [
+    "Any connected undirected graph",
+    "Directed Acyclic Graphs (DAGs)",
+    "Complete weighted graphs with negative cycles",
+    "Undirected trees only"
+   ],
+   "correct_index": 1,
+   "explanation": "A topological ordering places every edge u -> v with u before v, which is impossible if a directed cycle exists, so it applies exclusively to DAGs.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 3-6"
+  },
+  {
+   "id": "DSA-190",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 1,
+   "stem": "How many edges does EVERY Spanning Tree of a connected undirected graph with |V| vertices contain?",
+   "options": [
+    "|V| - 1",
+    "|V|",
+    "|V| + 1",
+    "2 * |V| - 1"
+   ],
+   "correct_index": 0,
+   "explanation": "A spanning tree connects all |V| vertices without cycles, so it always contains exactly |V| - 1 edges.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 19-21"
+  },
+  {
+   "id": "DSA-191",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 1,
+   "stem": "What condition must edge weights satisfy for Dijkstra's greedy shortest-path algorithm to guarantee optimal paths from a single source?",
+   "options": [
+    "All edge weights must be identical.",
+    "All edge weights must be non-negative (>= 0).",
+    "All edge weights must be prime integers.",
+    "The graph must be a DAG with no cycles."
+   ],
+   "correct_index": 1,
+   "explanation": "Dijkstra greedily assumes extending a settled path never decreases its total cost, which holds only when every edge weight is >= 0.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 55-57; Assignments/Assignment 03 (Problem).pdf"
+  },
+  {
+   "id": "DSA-192",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 2,
+   "stem": "Apply Kahn's topological sort (breaking ties by choosing the smallest vertex ID among zero-in-degree vertices) to the 6-vertex DAG with edges: 5->2, 5->0, 4->0, 4->1, 2->3, 3->1. What is the resulting ordering?",
+   "options": [
+    "5, 4, 2, 3, 0, 1",
+    "0, 1, 2, 3, 4, 5",
+    "4, 5, 2, 0, 3, 1",
+    "4, 5, 0, 2, 3, 1"
+   ],
+   "correct_index": 3,
+   "explanation": "Initially indegree-0 vertices are {4, 5}; picking 4 (no decrements reduce to 0 yet) leaves {5}; picking 5 drops 0 and 2 to 0 -> available {0, 2}; pick 0 -> {2} -> pick 2 -> {3} -> pick 3 -> {1} -> pick 1.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 7-11; Assignments/Assignment 03 (Solution).docx.txt, lines 90-93"
+  },
+  {
+   "id": "DSA-193",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 2,
+   "stem": "How does the DFS-based method in Lecture 15 construct a valid Topological Sort of a DAG in Theta(|V| + |E|) time?",
+   "options": [
+    "Run DFS and prepend each vertex to the front of a linked list (or push onto a stack to pop later) as soon as it finishes (in decreasing order of finish time u.f).",
+    "Emit vertices in increasing discovery time u.d.",
+    "Sort vertices by out-degree descending.",
+    "Run BFS and reverse the queue."
+   ],
+   "correct_index": 0,
+   "explanation": "In a DAG, for every edge u -> v, DFS finishes v before finishing u (u.f > v.f), so ordering vertices by decreasing finish time guarantees u precedes v.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 12-16"
+  },
+  {
+   "id": "DSA-194",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 2,
+   "stem": "Run Kruskal's MST algorithm on an undirected graph with vertices {A,B,C,D,E,F} and weighted edges: (B,C,1), (A,C,2), (D,E,2), (E,F,3), (A,B,4), (B,D,5), (D,F,6), (C,D,8), (C,E,10). Which edge of weight 4 is rejected, and what is the total MST weight?",
+   "options": [
+    "Edge (A, B) is accepted; total MST weight = 15.",
+    "Edge (E, F) is rejected; total MST weight = 14.",
+    "Edge (B, D) is rejected; total MST weight = 12.",
+    "Edge (A, B) is rejected because A and B are already connected via C; total MST weight = 13."
+   ],
+   "correct_index": 3,
+   "explanation": "Kruskal adds (B,C,1), (A,C,2), (D,E,2), and (E,F,3). Next is (A,B,4), which closes cycle A-C-B and is skipped! Then (B,D,5) connects the two components, finishing 5 edges with total weight 1 + 2 + 2 + 3 + 5 = 13.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 24-48"
+  },
+  {
+   "id": "DSA-195",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 2,
+   "stem": "Trace Dijkstra's shortest-path algorithm from source S on the directed weighted graph: S->A(4), S->B(2), B->A(1), B->C(5), A->C(2), A->D(6), C->D(3), B->D(10). What are the final shortest distances to A, B, C, D?",
+   "options": [
+    "A=3, B=2, C=5, D=8",
+    "A=4, B=2, C=6, D=9",
+    "A=3, B=2, C=7, D=10",
+    "A=4, B=2, C=5, D=8"
+   ],
+   "correct_index": 0,
+   "explanation": "Settle S(0) -> A=4, B=2. Settle B(2) -> improves A to 2+1=3, C=7, D=12. Settle A(3) -> improves C to 3+2=5, D to 3+6=9. Settle C(5) -> improves D to 5+3=8. Settle D(8).",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 58-73"
+  },
+  {
+   "id": "DSA-196",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 2,
+   "stem": "In Lab 15 (Islamabad flood-relief simulation), edge (7, 2) closes at t = 30 min due to flash flooding while a truck routes from warehouse 0 to G-11 (node 2) via edge weights = time (0-7:10, 7-2:12, 7-8:8, 8-3:10, 2-3:9). How do path and travel time change before vs. after t = 30?",
+   "options": [
+    "Before t=30: 0->7->2 (12 min); After t=30: 0->7->8->2 (20 min)",
+    "Before t=30: 0->7->2 (22 min); After t=30: node 2 becomes completely unreachable",
+    "Before t=30: 0->7->8->3->2 (35 min); After t=30: 0->7->2 (22 min)",
+    "Before t=30: 0->7->2 (22 min); After t=30: reroutes via 0->7->8->3->2 (37 min)"
+   ],
+   "correct_index": 3,
+   "explanation": "Initially 0->7->2 takes 10+12 = 22 min; once 7-2 closes at t=30, ScoutAgent marks the edge closed and Dijkstra reroutes along 0->7->8->3->2 costing 10 + 8 + 10 + 9 = 37 min.",
+   "source": "Lab Tasks/Week 16/Lab 15 Tasks (Open Ended Lab).pdf, pages 3, 5-6"
+  },
+  {
+   "id": "DSA-197",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 3,
+   "stem": "In Assignment 3, Kruskal's MST uses a Disjoint Set Union (DSU) with Path Compression and Union by Rank, taking O(E log E) overall. Why does Kruskal's runtime slow down compared to Dijkstra on dense graphs with E = 2,000,000 and V = 100,000?",
+   "options": [
+    "Because DSU find() takes O(V) per edge with path compression.",
+    "Because Dijkstra uses an O(V) bucket instead of a priority queue.",
+    "Because Kruskal must sort all 2,000,000 edges upfront (and process edges until V-1 tree edges), whereas Dijkstra's min-heap terminates once all 100,000 vertices are settled.",
+    "Because Kruskal must inspect every negative cycle in the graph."
+   ],
+   "correct_index": 2,
+   "explanation": "Global sorting over O(E) edges dominates Kruskal when E is large (20*V), whereas Dijkstra scales as O((V+E) log V) with quick array/heap operations.",
+   "source": "Assignments/Assignment 03 (Solution).docx.txt, lines 74-83, 176-185; Slides/Week 15/Lecture 15.pdf, lines 28-31"
+  },
+  {
+   "id": "DSA-198",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 3,
+   "stem": "Give a concrete 3-vertex directed graph proving why Dijkstra's algorithm fails with a negative edge weight: edges S->A (weight 5), S->B (weight 2), and A->B (weight -4). What happens when standard Dijkstra settles B first?",
+   "options": [
+    "Dijkstra settles B at distance 2 (smaller than A's 5), marks B finalized, then settles A at 5 and either ignores the relaxation A->B (reporting B = 2 instead of true shortest distance 1) or never re-propagates past B.",
+    "Dijkstra enters an infinite loop even though there is no negative cycle.",
+    "Dijkstra gives S->A = 1 and S->B = 2.",
+    "Dijkstra refuses to inspect S->B because 2 is smaller than 5."
+   ],
+   "correct_index": 0,
+   "explanation": "Because 2 < 5, greedy selection locks in dist[B] = 2 before exploring S->A->B = 5 + (-4) = 1; unlike Bellman-Ford (which relaxes all edges |V|-1 times), Dijkstra misses the negative-edge shortcut.",
+   "source": "Slides/Week 15/Lecture 15.pdf, slides 55-57; Assignments/Assignment 03 (Solution).docx.txt, lines 64-68"
+  },
+  {
+   "id": "DSA-199",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 3,
+   "stem": "In Assignment 3 and Lecture 15, how does Bellman-Ford (O(V * E)) detect a reachable negative-weight cycle, and why does Kahn's topological sort detect any directed cycle in O(V + E)?",
+   "options": [
+    "Both algorithms detect cycles by sorting edge weights descending.",
+    "Bellman-Ford stops if V-1 iterations do zero relaxations to signal a negative cycle; Kahn's detects a cycle when all in-degrees start at 0.",
+    "Bellman-Ford runs an extra V-th relaxation pass and detects a cycle if any distance still decreases; Kahn's counts popped vertices and detects a cycle if fewer than V vertices reach in-degree 0.",
+    "Bellman-Ford checks for self-loops only; Kahn's uses Kruskal's DSU."
+   ],
+   "correct_index": 2,
+   "explanation": "Shortest simple paths have at most V-1 edges, so any further relaxation on pass V proves a negative cycle; similarly, vertices inside a directed cycle can never drop to in-degree 0 in Kahn's queue.",
+   "source": "Assignments/Assignment 03 (Solution).docx.txt, lines 21-23, 89-93; Slides/Week 15/Lecture 15.pdf, slides 7-11, 74"
+  },
+  {
+   "id": "DSA-200",
+   "topic": "Topological Sort, MST, and Shortest Paths",
+   "difficulty": 3,
+   "stem": "How does Assignment 3's A* heuristic search f(u) = g(u) + h(u) (using Euclidean distance h(u) to target t) preserve exact shortest-path optimality while expanding 82.3% fewer queue states than Dijkstra in benchmarks?",
+   "options": [
+    "Because h(u) = sqrt((x_u - x_t)^2 + (y_u - y_t)^2) overestimates true road distance, forcing A* directly toward t greedily.",
+    "Because Euclidean straight-line distance satisfies admissibility (h(u) <= true distance d*(u, t)), prioritizing goal-directed paths without missing the true optimum.",
+    "Because A* skips maintaining a visited/distance array.",
+    "Because A* turns undirected edges into a DAG."
+   ],
+   "correct_index": 1,
+   "explanation": "An admissible heuristic never overestimates remaining shortest distance (h(u) <= d*(u, t)), focusing priority-queue pops toward t while guaranteeing the first settled path to t is optimal.",
+   "source": "Assignments/Assignment 03 (Solution).docx.txt, lines 40-42, 111-124"
+  }
+ ]
+}
